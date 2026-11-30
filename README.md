@@ -1,3 +1,45 @@
-# transaction-risk-lab
+# Transaction Risk Lab
 
-A standalone engineering portfolio project using only synthetic data.
+A synthetic authorization experiment for one decision: **which cases should a risk analyst review under a 0.5% validation false-positive budget?** Reconstruct what was knowable at authorization time, compare two ML representations to velocity baselines, and inspect what failed after the threshold was locked.
+
+## Two-minute walkthrough
+
+```sh
+# Python 3.12 on Linux x86-64; CPU-only. No secrets or service accounts.
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-linux-cpu.lock
+PYTHON=.venv/bin/python ./demo.sh
+```
+
+Open `build/risk-desk.html` in a browser. Pick each model, compare validation FPR with held-out FPR, then replay illustrative cases from the held-out fixture. No HTTP server is needed. To view the recorded run without installing ML dependencies, use `python3 demo.py` from this checkout and open the same file.
+
+## What was observed
+
+Seed 904 generated 100,000 authorizations. Held-out 17,500 included 218 mature positives and 17,282 negatives. All models met the limit in validation (0.499% FPR); the unchanged thresholds yielded these **test** values:
+
+| Model | TP | FP | Recall | FPR |
+|---|---:|---:|---:|---:|
+| Velocity rule | 38 | 87 | 17.431% | 0.503% |
+| XGBoost account + amount | 30 | 91 | 13.761% | 0.527% |
+| XGBoost plus graph summaries | 52 | 106 | 23.853% | 0.613% |
+| PyTorch account sequence GRU | 39 | 89 | 17.890% | 0.515% |
+
+**Decision: hold rollout.** Validation picked the graph model on recall at the cap. On test it caught 14 additional positives versus the rule but flagged 19 more legitimate attempts, and all four observed FPR point estimates exceed 0.5%. Report confidence intervals rather than treating small differences as proof of drift. Do not tune on test. Compare a revised policy on a new mature cohort before allocating review capacity.
+
+## The architecture
+
+- **Authorizations** carry invented account, device and merchant tokens, event time, history-availability time, and integer minor-unit amount. The authorized request is visible immediately for its own decision; its later visibility to other requests is modeled separately. **Outcomes** are a separate timestamped table. Generator burst flags and identifiers never enter model matrices.
+- **Feature cut** admits only prior events already observed in the historical store. A missing device uses empty graph signals plus a missingness indicator, not an invented shared identity. A 7-day device/identity view coexists with 1-hour transaction velocity. The GRU receives the last eight available same-account attempts within seven days, including padded masks.
+- **Time cohorts** use days `[0,70)` for training (outcomes visible by day 100), `[100,135)` for validation (by 165), and `[165,200)` for test (by 235). Intervening unlabeled authorizations can supply previously observed history but never fit the model. Missing and late outcomes are omitted, not relabeled. All comparisons use the same cohorts. Validation selection uses recall at a locked FPR cap, with ties favoring the simpler model.
+- **Evidence** includes confusion counts, alerts per 10,000, average precision (as the PR-AUC summary), new vs established account counts, 200 account-cluster bootstrap replicates for fixed-threshold recall/FPR, estimator artifact size, and raw single-row CPU prediction timings. Prediction timing excludes feature retrieval, transport, and request serialization.
+
+[Architecture decision](docs/ADR-001-point-in-time.md) · [Failure drill](docs/FAILURE-DRILL.md) · [Recorded scorecard](artifacts/report.json) · [Timing samples and machine](artifacts/benchmark.json)
+
+```sh
+.venv/bin/python -m unittest discover -s tests -v
+.venv/bin/python verify_report.py build/report.json
+```
+
+## Limits
+
+Synthetic labels and device relationships show how the method behaves, not how any real payment network performs. The GRU ablation changes both representation and classifier family; it is not a pure causal estimate for the sequence. No pretrained/frozen encoder, GNN, feature store, live data, or production SLA is claimed. No calibrated fraud probability, automated rejection, or real customer decision. The separate holdout is reused for reporting only. A real review workflow also needs drift, cohort impact, label quality and audit controls.

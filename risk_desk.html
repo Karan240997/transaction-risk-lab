@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Authorization Risk Desk</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1521;--panel:#142233;--edge:#35465b;--muted:#bbcede;--accent:#89eed4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#eff7fc;font:1rem/1.6 system-ui,sans-serif}
+main{max-width:72rem;padding:clamp(1rem,3vw,3rem);margin:auto}header{max-width:50rem}
+h1{font-size:clamp(2rem,7vw,4rem);line-height:1.05;margin:.6rem 0}.tag{color:var(--accent);letter-spacing:.12em;font-weight:750;font-size:.85rem}
+p{color:var(--muted)}section{background:var(--panel);padding:clamp(.8rem,2vw,1.5rem);margin:1rem 0;border:1px solid var(--edge);border-radius:1rem}
+section h2{margin-top:0}select{color:inherit;background:#182b40;border:1px solid var(--muted);border-radius:.3rem;padding:.55rem;font:inherit;max-width:100%}label{display:flex;flex-wrap:wrap;gap:.65rem;align-items:center}
+:focus-visible{outline:3px solid #ffce80;outline-offset:3px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(10rem,100%),1fr));gap:.6rem}.cards>div{padding:.65rem;border:1px solid var(--edge);border-radius:.5rem}.cards strong{display:block;color:var(--accent);font-size:1.25rem}
+details{margin-top:1rem} summary{cursor:pointer} ul{padding-left:1.3rem} .warning{border-left:4px solid #ffce80;padding-left:.65rem} output{font-weight:650;color:var(--accent)}
+.cid{font-variant-numeric:tabular-nums}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="tag">PORTFOLIO LAB · SYNTHETIC AUTHORIZATIONS</div>
+<h1>Authorization Risk Desk</h1>
+<p>Inspect a locked review threshold, compare time-separated evaluation cohorts, then replay a real row from this lab’s synthetic test set.</p>
+<noscript>JavaScript is needed to switch models and cases. See report.json for the underlying data.</noscript>
+</header>
+<section aria-labelledby="compare">
+<h2 id="compare">False-positive budget</h2>
+<label for="model">Model <select id="model"></select></label>
+<p id="budget" class="warning"></p>
+<div class="cards" id="cards" aria-live="polite"></div>
+<p id="counts"></p>
+<p id="selection"></p>
+</section>
+<section aria-labelledby="cases">
+<h2 id="cases">Case replay</h2>
+<p>These illustrative cases were selected across decision/outcome cells, not randomly. Model scores are not calibrated fraud probabilities. The label is visible here only after maturity.</p>
+<label for="case">Case <select id="case"></select></label>
+<p>Locked decision: <output id="decision" aria-live="polite"></output></p>
+<details><summary>Inspect point-in-time features and prior attempts</summary><ul id="casefeatures"></ul><p id="attempts"></p></details>
+</section>
+<footer><p id="foot"></p></footer>
+</main>
+<script type="application/json" id="data">__REPORT__</script>
+<script>
+"use strict";
+const report=JSON.parse(document.getElementById("data").textContent);
+const el=(id)=>document.getElementById(id);
+const fmt=(n)=>n.toLocaleString("en-US");
+const pct=(v)=>v==null?"Not available":(100*v).toFixed(3)+"%";
+const num=(v)=>Number(v.toFixed(4)).toString();
+const labels={velocity:"Velocity rule", xgboost_base:"XGBoost · account signals",xgboost_graph:"XGBoost · graph features",pytorch_sequence:"PyTorch · account sequence"};
+const add=(node,tag,txt)=>{const next=document.createElement(tag);next.textContent=txt;node.append(next);return next};
+for (const name of Object.keys(report.models)){const opt=add(el("model"),"option",labels[name]);opt.value=name}
+el("model").value=report.selection;
+for (const c of report.illustrative_cases){const opt=add(el("case"),"option",c.id+" · day "+c.day);opt.value=c.id}
+function render(){
+  const key=el("model").value;const m=report.models[key], t=m.test;
+  el("cards").replaceChildren();
+  for (const [label,value] of [["Validation false positives",pct(m.validation.fpr)],["Held-out false positives",pct(t.fpr)],["Held-out recall",pct(t.recall)],["Alerts / 10,000",t.alerts_per_10000.toFixed(1)]]){
+     const card=add(el("cards"),"div",label);add(card,"strong",value);
+  }
+  el("budget").textContent="Threshold tuned only on validation at ≤ "+pct(report.validation_fpr_cap)+" FPR; held-out "+(t.fpr>report.validation_fpr_cap?"exceeds":"stays within")+" that budget. No retuning on test.";
+  el("counts").textContent=fmt(t.n)+" held-out · "+[["TP",t.tp],["FP",t.fp],["TN",t.tn],["FN",t.fn]].map(([k,v])=>k+" "+fmt(v)).join(" · ");
+  el("selection").textContent="Validation selects "+labels[report.selection]+". Deployment requires a separate review of test budget drift.";
+  const c=report.illustrative_cases.find(c=>c.id===el("case").value);
+  if(c){
+    const d=c.decisions[key];el("decision").textContent=(d.review?"Review":"Do not review")+" · score "+num(d.score)+" · threshold "+num(m.threshold)+" · matured outcome "+(c.mature_outcome?"positive":"negative");
+    el("casefeatures").replaceChildren();
+    for(const [k,v] of Object.entries(c.features)){add(el("casefeatures"),"li",k.replaceAll("_"," ")+" · "+num(v))}
+    el("attempts").textContent=c.visible_sequence.filter(step=>step[2]).length+" prior available attempts in selected sequence (up to 8). "+(c.features.device_missing?"Device missing; account-history fallback applies.":"Device supplied.");
+  }
+}
+el("model").addEventListener("change",render);el("case").addEventListener("change",render);
+el("foot").textContent=fmt(report.fixture_size)+" invented attempts · seed "+report.seed+" · "+report.maturity_days+"-day maturity · no network, no real transactions";
+render();
+</script>
+</body>
+</html>
