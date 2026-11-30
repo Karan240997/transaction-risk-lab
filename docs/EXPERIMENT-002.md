@@ -1,0 +1,9 @@
+# Experiment 002: prospective review threshold
+
+This protocol is fixed before generating the follow-up evaluation labels for issue #1. The historical seed-904 scorecard stays intact.
+
+- Use the unchanged 100,000-event simulator and its 30-day outcome maturity. Fit the existing XGBoost graph configuration on seed 904, days [0,70), outcomes observed by day 100. Learn thresholds on seed 904 days [100,135), outcomes available by day 165. Never use the historical test fold.
+- Preselect development FPR targets of 0.20%, 0.30%, and 0.40%. Among thresholds with at most 75 alerts per 10,000 purchases on development, choose highest fraud recall, then fewest alerts, then highest threshold. If all fail, abstain from rollout. Carry forward the existing velocity comparator at its original 0.50% validation cap.
+- Generate one fresh synthetic population with seed 905 and 100,000 authorizations. Its identity and account namespaces are separate from seed 904. Shift all event and availability times forward by 250 days. Build history across this separate fixture without cross-seed records. Use its relative days [165,200), or absolute [415,450), with labels observed by absolute day 485. The full prefix provides history; only the reserved window is evaluated.
+- Declare success only if the locked graph threshold satisfies all three test checks: observed false-positive rate at most 0.50%, at most 75 alerts per 10,000 purchases, and recall at least as high as the locked rule. If the selection or any check fails, hold the policy. Passing supports a further synthetic replication, not deployment in payments.
+- Report confusion counts, recall, false alarms and total alerts per 10,000 purchases, cold-start vs established accounts and 200 account-cluster bootstrap intervals for fixed-threshold FPR/recall. Publish hashes of canonical raw fixture inputs and a reproducible command. Do not revise the policy using this test.
