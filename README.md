@@ -41,6 +41,19 @@ Seed 904 generated 100,000 authorizations. Held-out 17,500 included 218 mature p
 
 Run `python reassess.py --output build/reassessment.json` and `python demo.py --reassessment build/reassessment.json`. The [recorded report](artifacts/reassessment.json) includes the input hashes, frozen candidate selection, cold-start denominators and 200 independent account resamples per model. The original scorecard and thresholds remain available above.
 
+## Shadow review capacity: deadline replay
+
+A high score does not help when it becomes visible after the review deadline. An
+end-of-day ranking can hide this failure even when its aggregate counts match an
+online policy. [The design and incident trace](docs/SHADOW-REVIEW-REPLAY.md) compare
+four policies on the same eight synthetic attempts. **The release decision stays
+HOLD.** This is a bounded operations fixture, not a new model evaluation.
+
+```sh
+python review_replay.py
+python -m unittest discover -s tests -p test_review_replay.py -v
+```
+
 ## The architecture
 
 ```mermaid
