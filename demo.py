@@ -2,10 +2,12 @@
 import argparse
 import json
 from pathlib import Path
+from html import escape
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--report", type=Path, default=Path("artifacts/report.json"))
 parser.add_argument("--output", type=Path, default=Path("build/risk-desk.html"))
+parser.add_argument("--reassessment", type=Path, default=Path("artifacts/reassessment.json"))
 args = parser.parse_args()
 report = json.loads(args.report.read_text())
 assert report["schema_version"] == 1 and report["fixture_type"] == "synthetic"
@@ -13,5 +15,25 @@ template = Path(__file__).with_name("risk_desk.html").read_text()
 safe_json = json.dumps(report, separators=(",", ":")).replace("<", "\\u003c")
 assert template.count("__REPORT__") == 1
 args.output.parent.mkdir(parents=True, exist_ok=True)
-args.output.write_text(template.replace("__REPORT__", safe_json))
+followup = json.loads(args.reassessment.read_text())
+assert followup["protocol_commit"] and followup["decision"] in {"hold", "replicate"}
+parts = [f"<p>Decision: <strong>{escape(followup['decision'].upper())}</strong>.</p>"]
+if followup["selection"] is None:
+    parts.append("<p>No development threshold satisfied the review budget.</p>")
+else:
+    graph = followup["graph_policy"]
+    test = graph["test"]
+    rule = followup["velocity_rule"]["test"]
+    parts.append(f"<p>Fresh seed {int(followup['fresh_seed'])} · {test['n']:,} mature held-out purchases. "
+                 f"The graph model caught {test['tp']} positives and flagged {test['fp']} legitimate purchases. "
+                 f"The velocity rule caught {rule['tp']} and flagged {rule['fp']}. "
+                 f"The graph policy reached {test['fpr']:.3%} FPR (limit 0.500%) and "
+                 f"{test['alerts_per_10000']:.2f} alerts per 10,000 (limit 75).</p>")
+    case = graph["first_false_alarm"]
+    if case:
+        parts.append(f"<p>False alarm: {escape(case['id'])}, day {case['day']}. "
+                     f"Score {case['score']:.4f} crossed {case['threshold']:.4f}. "
+                     "The matured outcome was negative.</p>")
+assert template.count("__FOLLOWUP__") == 1
+args.output.write_text(template.replace("__REPORT__", safe_json).replace("__FOLLOWUP__", "".join(parts)))
 print(args.output)

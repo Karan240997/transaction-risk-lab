@@ -1,0 +1,209 @@
+{
+  "protocol_commit": "469844da307f0b97b56f07e7cfe5a3b2af6136f5",
+  "old_fixture_sha256": "303c00e1a888bd50be393eb945a9c57f4727ff0b68d93d24effa77fdc92cd11a",
+  "development_n": 17433,
+  "training_n": 34941,
+  "threshold_candidates": [
+    {
+      "target": 0.002,
+      "threshold": 0.6568639278411866,
+      "validation": {
+        "n": 17433,
+        "tp": 18,
+        "fp": 34,
+        "tn": 17184,
+        "fn": 197,
+        "fpr": 0.0019746776629109074,
+        "recall": 0.08372093023255814,
+        "alerts_per_10000": 29.828486204325127,
+        "pr_auc_average_precision": 0.245850053302458,
+        "false_alarms_per_10000": 19.503240979751048
+      }
+    },
+    {
+      "target": 0.003,
+      "threshold": 0.6096618771553041,
+      "validation": {
+        "n": 17433,
+        "tp": 34,
+        "fp": 51,
+        "tn": 17167,
+        "fn": 181,
+        "fpr": 0.002962016494366361,
+        "recall": 0.15813953488372093,
+        "alerts_per_10000": 48.75810244937762,
+        "pr_auc_average_precision": 0.245850053302458,
+        "false_alarms_per_10000": 29.25486146962657
+      }
+    },
+    {
+      "target": 0.004,
+      "threshold": 0.5834505558013917,
+      "validation": {
+        "n": 17433,
+        "tp": 46,
+        "fp": 68,
+        "tn": 17150,
+        "fn": 169,
+        "fpr": 0.003949355325821815,
+        "recall": 0.21395348837209302,
+        "alerts_per_10000": 65.39321975563587,
+        "pr_auc_average_precision": 0.245850053302458,
+        "false_alarms_per_10000": 39.006481959502096
+      }
+    }
+  ],
+  "selection": {
+    "target": 0.004,
+    "threshold": 0.5834505558013917,
+    "validation": {
+      "n": 17433,
+      "tp": 46,
+      "fp": 68,
+      "tn": 17150,
+      "fn": 169,
+      "fpr": 0.003949355325821815,
+      "recall": 0.21395348837209302,
+      "alerts_per_10000": 65.39321975563587,
+      "pr_auc_average_precision": 0.245850053302458,
+      "false_alarms_per_10000": 39.006481959502096
+    }
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "xgboost": "3.0.2"
+  },
+  "fresh_fixture_sha256": "ad7a319873e71fc51681c1d4ac274b1c4969c0d4e40ed058abd96fac28d7b091",
+  "fresh_seed": 905,
+  "day_boundaries": [
+    415,
+    450,
+    485
+  ],
+  "velocity_rule": {
+    "threshold": 7.3548340797424325,
+    "test": {
+      "n": 17500,
+      "tp": 31,
+      "fp": 106,
+      "tn": 17186,
+      "fn": 177,
+      "fpr": 0.00613000231320842,
+      "recall": 0.14903846153846154,
+      "alerts_per_10000": 78.28571428571428,
+      "pr_auc_average_precision": 0.08829623509422967,
+      "false_alarms_per_10000": 60.57142857142857
+    },
+    "by_account": {
+      "cold_start": {
+        "n": 445,
+        "tp": 0,
+        "fp": 0,
+        "tn": 442,
+        "fn": 3,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "alerts_per_10000": 0.0,
+        "pr_auc_average_precision": 0.01440264257943816,
+        "false_alarms_per_10000": 0.0
+      },
+      "established": {
+        "n": 17055,
+        "tp": 31,
+        "fp": 106,
+        "tn": 16744,
+        "fn": 174,
+        "fpr": 0.00629080118694362,
+        "recall": 0.15121951219512195,
+        "alerts_per_10000": 80.32834945763706,
+        "pr_auc_average_precision": 0.08951546495153238,
+        "false_alarms_per_10000": 62.15186162415714
+      }
+    },
+    "account_bootstrap": {
+      "repeat_count": 200,
+      "unique_accounts": 3840,
+      "recall_95_interval": [
+        0.09006556061011506,
+        0.2
+      ],
+      "fpr_95_interval": [
+        0.005012776500424666,
+        0.007418424659552178
+      ]
+    },
+    "first_false_alarm": {
+      "id": "s905:auth_082506",
+      "day": 415,
+      "score": 7.9377264976501465,
+      "label": 0,
+      "threshold": 7.3548340797424325
+    }
+  },
+  "graph_policy": {
+    "threshold": 0.5834505558013917,
+    "test": {
+      "n": 17500,
+      "tp": 41,
+      "fp": 98,
+      "tn": 17194,
+      "fn": 167,
+      "fpr": 0.00566736062919269,
+      "recall": 0.1971153846153846,
+      "alerts_per_10000": 79.42857142857142,
+      "pr_auc_average_precision": 0.1984399637318353,
+      "false_alarms_per_10000": 56.0
+    },
+    "by_account": {
+      "cold_start": {
+        "n": 445,
+        "tp": 0,
+        "fp": 0,
+        "tn": 442,
+        "fn": 3,
+        "fpr": 0.0,
+        "recall": 0.0,
+        "alerts_per_10000": 0.0,
+        "pr_auc_average_precision": 0.015416469439457944,
+        "false_alarms_per_10000": 0.0
+      },
+      "established": {
+        "n": 17055,
+        "tp": 41,
+        "fp": 98,
+        "tn": 16752,
+        "fn": 164,
+        "fpr": 0.005816023738872403,
+        "recall": 0.2,
+        "alerts_per_10000": 81.50102609205511,
+        "pr_auc_average_precision": 0.20108882975050507,
+        "false_alarms_per_10000": 57.4611550864849
+      }
+    },
+    "account_bootstrap": {
+      "repeat_count": 200,
+      "unique_accounts": 3840,
+      "recall_95_interval": [
+        0.14610011465813771,
+        0.25116957993959915
+      ],
+      "fpr_95_interval": [
+        0.004311284111445182,
+        0.007104479846808724
+      ]
+    },
+    "first_false_alarm": {
+      "id": "s905:auth_082505",
+      "day": 415,
+      "score": 0.7414184212684631,
+      "label": 0,
+      "threshold": 0.5834505558013917
+    }
+  },
+  "decision_checks": {
+    "observed_fpr_at_most_0.005": false,
+    "alerts_per_10000_at_most_75": false,
+    "matches_rule_recall": true
+  },
+  "decision": "hold"
+}

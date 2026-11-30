@@ -26,6 +26,12 @@ Seed 904 generated 100,000 authorizations. Held-out 17,500 included 218 mature p
 
 **Decision: hold rollout.** Validation picked the graph model on recall at the cap. On test it caught 14 additional positives versus the rule but flagged 19 more legitimate attempts, and all four observed FPR point estimates exceed 0.5%. Report confidence intervals rather than treating small differences as proof of drift. Do not tune on test. Compare a revised policy on a new mature cohort before allocating review capacity.
 
+## Fresh-cohort threshold reassessment
+
+[Experiment 002](docs/EXPERIMENT-002.md) fixed three development candidates, a review capacity of 75 alerts per 10,000 and an independent 30-day-matured evaluation before running the new seed. A 0.40% development target passed the validation gate. On the 17,500 fresh held-out attempts, graph XGBoost caught 41 of 208 frauds with 98 false alarms, versus 31 frauds and 106 false alarms for the original velocity policy. The graph policy produced 79.43 alerts per 10,000 and 0.567% FPR. The preregistered decision is **hold**. Only three positives occurred in the 445 cold-start attempts, so this segment is particularly uncertain.
+
+Run `python reassess.py --output build/reassessment.json` and `python demo.py --reassessment build/reassessment.json`. The [recorded report](artifacts/reassessment.json) includes the input hashes, frozen candidate selection, cold-start denominators and 200 independent account resamples per model. The original scorecard and thresholds remain available above.
+
 ## The architecture
 
 - **Authorizations** carry invented account, device and merchant tokens, event time, history-availability time, and integer minor-unit amount. The authorized request is visible immediately for its own decision; its later visibility to other requests is modeled separately. **Outcomes** are a separate timestamped table. Generator burst flags and identifiers never enter model matrices.
