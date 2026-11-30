@@ -2,6 +2,15 @@
 
 A synthetic authorization experiment for one decision: **which cases should a risk analyst review under a 0.5% validation false-positive budget?** Reconstruct what was knowable at authorization time, compare two ML representations to velocity baselines, and inspect what failed after the threshold was locked.
 
+**Release decision: hold.** On a fresh 17,500-attempt synthetic cohort, the locked graph model identified 41 of 208 labeled frauds versus 31 for the rule. It still exceeded both deployment gates: 0.567% false positives (limit 0.50%) and 79.43 alerts per 10,000 attempts (limit 75). This is a reproducible policy evaluation, not a production or customer-impact claim.
+
+| Reviewer path | Read or run |
+| --- | --- |
+| Decision and audited counts | [Fresh-cohort scorecard](artifacts/reassessment.json) and [prespecified evaluation](docs/EXPERIMENT-002.md) |
+| Data integrity and fault handling | [Point-in-time design](docs/ADR-001-point-in-time.md), [failure drill](docs/FAILURE-DRILL.md), and [independent snapshot oracle](tests/test_snapshot_oracle.py) |
+| Trade-offs, rollout, and monitoring | [Release review](docs/RELEASE-REVIEW.md) |
+| Reproduce the original model comparison | Launch the offline case desk below |
+
 ## Two-minute walkthrough
 
 ```sh
@@ -33,6 +42,18 @@ Seed 904 generated 100,000 authorizations. Held-out 17,500 included 218 mature p
 Run `python reassess.py --output build/reassessment.json` and `python demo.py --reassessment build/reassessment.json`. The [recorded report](artifacts/reassessment.json) includes the input hashes, frozen candidate selection, cold-start denominators and 200 independent account resamples per model. The original scorecard and thresholds remain available above.
 
 ## The architecture
+
+```mermaid
+flowchart LR
+    A[Authorization stream] --> B[Point-in-time history]
+    B --> C[Rule, XGBoost, GRU]
+    D[Separate outcomes] --> E[Maturity-filtered cohorts]
+    E --> F[Fit and lock on development]
+    C --> F
+    F --> G[Fresh cohort and review gates]
+    G --> H[Hold and inspect evidence]
+```
+
 
 - **Authorizations** carry invented account, device and merchant tokens, event time, history-availability time, and integer minor-unit amount. The authorized request is visible immediately for its own decision; its later visibility to other requests is modeled separately. **Outcomes** are a separate timestamped table. Generator burst flags and identifiers never enter model matrices.
 - **Feature cut** admits only prior events already observed in the historical store. A missing device uses empty graph signals plus a missingness indicator, not an invented shared identity. A 7-day device/identity view coexists with 1-hour transaction velocity. The GRU receives the last eight available same-account attempts within seven days, including padded masks.
