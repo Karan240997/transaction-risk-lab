@@ -1,0 +1,1574 @@
+{
+  "schema_version": 1,
+  "fixture_size": 100000,
+  "seed": 904,
+  "maturity_days": 30,
+  "cutoffs_days": {
+    "train": [
+      0,
+      70,
+      100
+    ],
+    "validation": [
+      100,
+      135,
+      165
+    ],
+    "test": [
+      165,
+      200,
+      235
+    ]
+  },
+  "selection": "xgboost_graph",
+  "validation_fpr_cap": 0.005,
+  "models": {
+    "velocity": {
+      "validation": {
+        "n": 17433,
+        "tp": 26,
+        "fp": 86,
+        "tn": 17132,
+        "fn": 189,
+        "fpr": 0.004994772912068765,
+        "recall": 0.12093023255813953,
+        "alerts_per_10000": 64.24597028623874,
+        "pr_auc_average_precision": 0.08336269645132863
+      },
+      "test": {
+        "n": 17500,
+        "tp": 38,
+        "fp": 87,
+        "tn": 17195,
+        "fn": 180,
+        "fpr": 0.005034139567179724,
+        "recall": 0.1743119266055046,
+        "alerts_per_10000": 71.42857142857143,
+        "pr_auc_average_precision": 0.10590068866255783
+      },
+      "test_by_account": {
+        "new": {
+          "n": 449,
+          "tp": 0,
+          "fp": 0,
+          "tn": 447,
+          "fn": 2,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0,
+          "pr_auc_average_precision": 0.0035729080364540183
+        },
+        "established": {
+          "n": 17051,
+          "tp": 38,
+          "fp": 87,
+          "tn": 16748,
+          "fn": 178,
+          "fpr": 0.0051678051678051675,
+          "recall": 0.17592592592592593,
+          "alerts_per_10000": 73.3094833147616,
+          "pr_auc_average_precision": 0.10734250188862768
+        }
+      },
+      "test_account_cluster_bootstrap": {
+        "repeat_count": 200,
+        "unique_accounts": 3864,
+        "recall_95_interval": [
+          0.11828310696095076,
+          0.22920511035991256
+        ],
+        "fpr_95_interval": [
+          0.0037988169604098736,
+          0.006240114719895384
+        ]
+      },
+      "threshold": 7.3548340797424325,
+      "serialized_estimator_bytes": 0
+    },
+    "xgboost_base": {
+      "validation": {
+        "n": 17433,
+        "tp": 20,
+        "fp": 86,
+        "tn": 17132,
+        "fn": 195,
+        "fpr": 0.004994772912068765,
+        "recall": 0.09302325581395349,
+        "alerts_per_10000": 60.80422187804738,
+        "pr_auc_average_precision": 0.04069647072878782
+      },
+      "test": {
+        "n": 17500,
+        "tp": 30,
+        "fp": 91,
+        "tn": 17191,
+        "fn": 188,
+        "fpr": 0.00526559425992362,
+        "recall": 0.13761467889908258,
+        "alerts_per_10000": 69.14285714285714,
+        "pr_auc_average_precision": 0.0653578341691587
+      },
+      "test_by_account": {
+        "new": {
+          "n": 449,
+          "tp": 0,
+          "fp": 0,
+          "tn": 447,
+          "fn": 2,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0,
+          "pr_auc_average_precision": 0.003444044284380419
+        },
+        "established": {
+          "n": 17051,
+          "tp": 30,
+          "fp": 91,
+          "tn": 16744,
+          "fn": 186,
+          "fpr": 0.005405405405405406,
+          "recall": 0.1388888888888889,
+          "alerts_per_10000": 70.96357984868922,
+          "pr_auc_average_precision": 0.0660697784437765
+        }
+      },
+      "test_account_cluster_bootstrap": {
+        "repeat_count": 200,
+        "unique_accounts": 3864,
+        "recall_95_interval": [
+          0.08536569309429241,
+          0.19654017857142858
+        ],
+        "fpr_95_interval": [
+          0.004242166310721202,
+          0.006382426423543255
+        ]
+      },
+      "threshold": 0.2757296264171601,
+      "serialized_estimator_bytes": 189515
+    },
+    "xgboost_graph": {
+      "validation": {
+        "n": 17433,
+        "tp": 56,
+        "fp": 86,
+        "tn": 17132,
+        "fn": 159,
+        "fpr": 0.004994772912068765,
+        "recall": 0.26046511627906976,
+        "alerts_per_10000": 81.45471232719555,
+        "pr_auc_average_precision": 0.24585005330245804
+      },
+      "test": {
+        "n": 17500,
+        "tp": 52,
+        "fp": 106,
+        "tn": 17176,
+        "fn": 166,
+        "fpr": 0.006133549357713227,
+        "recall": 0.23853211009174313,
+        "alerts_per_10000": 90.28571428571429,
+        "pr_auc_average_precision": 0.2209792789975548
+      },
+      "test_by_account": {
+        "new": {
+          "n": 449,
+          "tp": 0,
+          "fp": 0,
+          "tn": 447,
+          "fn": 2,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0,
+          "pr_auc_average_precision": 0.0036958358179288416
+        },
+        "established": {
+          "n": 17051,
+          "tp": 52,
+          "fp": 106,
+          "tn": 16729,
+          "fn": 164,
+          "fpr": 0.006296406296406296,
+          "recall": 0.24074074074074073,
+          "alerts_per_10000": 92.66318690985867,
+          "pr_auc_average_precision": 0.22317941715567874
+        }
+      },
+      "test_account_cluster_bootstrap": {
+        "repeat_count": 200,
+        "unique_accounts": 3864,
+        "recall_95_interval": [
+          0.18088427921598516,
+          0.29442187284195015
+        ],
+        "fpr_95_interval": [
+          0.004625343821442258,
+          0.007497592579791583
+        ]
+      },
+      "threshold": 0.5536236166954042,
+      "serialized_estimator_bytes": 185488
+    },
+    "pytorch_sequence": {
+      "validation": {
+        "n": 17433,
+        "tp": 28,
+        "fp": 86,
+        "tn": 17132,
+        "fn": 187,
+        "fpr": 0.004994772912068765,
+        "recall": 0.13023255813953488,
+        "alerts_per_10000": 65.39321975563587,
+        "pr_auc_average_precision": 0.09349508927400733
+      },
+      "test": {
+        "n": 17500,
+        "tp": 39,
+        "fp": 89,
+        "tn": 17193,
+        "fn": 179,
+        "fpr": 0.005149866913551672,
+        "recall": 0.17889908256880735,
+        "alerts_per_10000": 73.14285714285714,
+        "pr_auc_average_precision": 0.1057094375126204
+      },
+      "test_by_account": {
+        "new": {
+          "n": 449,
+          "tp": 0,
+          "fp": 0,
+          "tn": 447,
+          "fn": 2,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0,
+          "pr_auc_average_precision": 0.0035362351483754716
+        },
+        "established": {
+          "n": 17051,
+          "tp": 39,
+          "fp": 89,
+          "tn": 16746,
+          "fn": 177,
+          "fpr": 0.005286605286605287,
+          "recall": 0.18055555555555555,
+          "alerts_per_10000": 75.06891091431588,
+          "pr_auc_average_precision": 0.1065764993603847
+        }
+      },
+      "test_account_cluster_bootstrap": {
+        "repeat_count": 200,
+        "unique_accounts": 3864,
+        "recall_95_interval": [
+          0.12658618032365784,
+          0.24040953030363804
+        ],
+        "fpr_95_interval": [
+          0.003875285993261829,
+          0.0064756403104399085
+        ]
+      },
+      "threshold": 0.6323094367980958,
+      "serialized_estimator_bytes": 7557
+    }
+  },
+  "fixture_type": "synthetic",
+  "illustrative_cases": [
+    {
+      "id": "auth_082500",
+      "day": 165,
+      "amount_minor": 12155,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7709328638320373,
+          0.822009157097413,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 9.40557861328125,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 40.83000183105469,
+        "hour_sin": 0.0,
+        "hour_cos": 1.0,
+        "device_missing": 0.0,
+        "device_known": 0.0,
+        "device_accounts_7d": 0.0,
+        "account_devices_7d": 1.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 0.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 5.643347263336182
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.20353154838085175
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.1810482293367386
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.13264842331409454
+        }
+      }
+    },
+    {
+      "id": "auth_082501",
+      "day": 165,
+      "amount_minor": 4628,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 8.440095901489258,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 100.90799713134766,
+        "hour_sin": 0.012507867068052292,
+        "hour_cos": 0.9999217987060547,
+        "device_missing": 0.0,
+        "device_known": 0.0,
+        "device_accounts_7d": 0.0,
+        "account_devices_7d": 0.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 0.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 5.06405782699585
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.022740475833415985
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.03332798182964325
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.10461927950382233
+        }
+      }
+    },
+    {
+      "id": "auth_082502",
+      "day": 165,
+      "amount_minor": 8361,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7033413450859393,
+          0.00782276592001818,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 9.031453132629395,
+        "account_attempts_1h": 1.0,
+        "account_amount_1h_log": 8.440095901489258,
+        "account_seen": 1.0,
+        "account_age_days": 100.91000366210938,
+        "hour_sin": 0.025086475536227226,
+        "hour_cos": 0.9996852874755859,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 1.0,
+        "account_devices_7d": 1.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 1.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": true,
+          "score": 7.684886455535889
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.14702743291854858
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.17542356252670288
+        },
+        "pytorch_sequence": {
+          "review": true,
+          "score": 0.6535636186599731
+        }
+      }
+    },
+    {
+      "id": "auth_082505",
+      "day": 165,
+      "amount_minor": 1935,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.6454890191493557,
+          0.8393104237374313,
+          1.0
+        ],
+        [
+          0.7505628599897919,
+          0.8139720893504853,
+          1.0
+        ],
+        [
+          0.6635926715816075,
+          0.8011396852206554,
+          1.0
+        ],
+        [
+          0.7881455979521726,
+          0.7847297311796292,
+          1.0
+        ],
+        [
+          0.7701290249250313,
+          0.7728427291417356,
+          1.0
+        ],
+        [
+          0.6220424862197106,
+          0.6184729966983742,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 7.5683794021606445,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 106.80400085449219,
+        "hour_sin": 0.06279052048921585,
+        "hour_cos": 0.9980267286300659,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 1.0,
+        "account_devices_7d": 2.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 0.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 4.541028022766113
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.038112763315439224
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.03894486278295517
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.08807684481143951
+        }
+      }
+    },
+    {
+      "id": "auth_082504",
+      "day": 165,
+      "amount_minor": 15443,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.6823444512092065,
+          0.8282928927755333,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 9.644975662231445,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 106.57400512695312,
+        "hour_sin": 0.050229791551828384,
+        "hour_cos": 0.9987376928329468,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 2.0,
+        "account_devices_7d": 1.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 3.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 5.786985397338867
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.02705763839185238
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.7621316909790039
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.15700462460517883
+        }
+      }
+    },
+    {
+      "id": "auth_082507",
+      "day": 165,
+      "amount_minor": 13914,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.6936542609449013,
+          0.7832799233611084,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 9.540722846984863,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 105.39200592041016,
+        "hour_sin": 0.08780772984027863,
+        "hour_cos": 0.9961374402046204,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 3.0,
+        "account_devices_7d": 1.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 4.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 5.724433898925781
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.04223800078034401
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.790661096572876
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.15265530347824097
+        }
+      }
+    },
+    {
+      "id": "auth_082509",
+      "day": 165,
+      "amount_minor": 3516,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.6454890191493557,
+          0.8395182527514825,
+          1.0
+        ],
+        [
+          0.7505628599897919,
+          0.8142140181286722,
+          1.0
+        ],
+        [
+          0.6635926715816075,
+          0.8014009618541404,
+          1.0
+        ],
+        [
+          0.7881455979521726,
+          0.7850180187279409,
+          1.0
+        ],
+        [
+          0.7701290249250313,
+          0.7731523091384273,
+          1.0
+        ],
+        [
+          0.6220424862197106,
+          0.6192535641767262,
+          1.0
+        ],
+        [
+          0.6306982723197102,
+          0.029264326757887222,
+          1.0
+        ],
+        [
+          0.6523365026771525,
+          0.022446094998646565,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 8.165363311767578,
+        "account_attempts_1h": 2.0,
+        "account_amount_1h_log": 8.399535179138184,
+        "account_seen": 1.0,
+        "account_age_days": 106.81200408935547,
+        "hour_sin": 0.11284193396568298,
+        "hour_cos": 0.9936129450798035,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 5.0,
+        "account_devices_7d": 2.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 6.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": true,
+          "score": 8.159148216247559
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.20505748689174652
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.7026466727256775
+        },
+        "pytorch_sequence": {
+          "review": true,
+          "score": 0.7601812481880188
+        }
+      }
+    },
+    {
+      "id": "auth_082527",
+      "day": 165,
+      "amount_minor": 2536,
+      "mature_outcome": 0,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7286143442728307,
+          0.0994240831947547,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 7.838737487792969,
+        "account_attempts_1h": 1.0,
+        "account_amount_1h_log": 8.743371963500977,
+        "account_seen": 1.0,
+        "account_age_days": 41.07200241088867,
+        "hour_sin": 0.3327783942222595,
+        "hour_cos": 0.9430050849914551,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 1.0,
+        "account_devices_7d": 1.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 1.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 7.014748573303223
+        },
+        "xgboost_base": {
+          "review": true,
+          "score": 0.6046911478042603
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.5590110421180725
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.5396900177001953
+        }
+      }
+    },
+    {
+      "id": "auth_082503",
+      "day": 165,
+      "amount_minor": 20828,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 9.944101333618164,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 98.68000030517578,
+        "hour_sin": 0.037661112844944,
+        "hour_cos": 0.9992905855178833,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 1.0,
+        "account_devices_7d": 0.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 2.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 5.966461181640625
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.024823930114507675
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.3839893043041229
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.1802803874015808
+        }
+      }
+    },
+    {
+      "id": "auth_082506",
+      "day": 165,
+      "amount_minor": 2509,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.6454890191493557,
+          0.839362179647349,
+          1.0
+        ],
+        [
+          0.7505628599897919,
+          0.8140323417948685,
+          1.0
+        ],
+        [
+          0.6635926715816075,
+          0.801204759091675,
+          1.0
+        ],
+        [
+          0.7881455979521726,
+          0.7848015367912629,
+          1.0
+        ],
+        [
+          0.7701290249250313,
+          0.7729198418980988,
+          1.0
+        ],
+        [
+          0.6220424862197106,
+          0.6186676333497504,
+          1.0
+        ],
+        [
+          0.6306982723197102,
+          0.007778586551524458,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 7.828038215637207,
+        "account_attempts_1h": 1.0,
+        "account_amount_1h_log": 7.5683794021606445,
+        "account_seen": 1.0,
+        "account_age_days": 106.80599212646484,
+        "hour_sin": 0.07526879012584686,
+        "hour_cos": 0.9971632957458496,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 1.0,
+        "account_devices_7d": 2.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 1.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 6.832079887390137
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.10667090117931366
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.24372009932994843
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.5833397507667542
+        }
+      }
+    },
+    {
+      "id": "auth_082713",
+      "day": 165,
+      "amount_minor": 3400,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7476418666419438,
+          0.7273275331594643,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 8.131824493408203,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 99.50799560546875,
+        "hour_sin": 0.44840922951698303,
+        "hour_cos": -0.8938283920288086,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 6.0,
+        "account_devices_7d": 1.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 1.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 4.879095077514648
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.05325577035546303
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.471112996339798
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.12538544833660126
+        }
+      }
+    },
+    {
+      "id": "auth_082716",
+      "day": 165,
+      "amount_minor": 4251,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.6823444512092065,
+          0.8396735792442676,
+          1.0
+        ],
+        [
+          0.8037479881153439,
+          0.40229228482247475,
+          1.0
+        ],
+        [
+          0.635709802214588,
+          0.2508235368505752,
+          1.0
+        ],
+        [
+          0.6737905643419038,
+          0.029264326757887222,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 8.355144500732422,
+        "account_attempts_1h": 1.0,
+        "account_amount_1h_log": 8.08548641204834,
+        "account_seen": 1.0,
+        "account_age_days": 106.99800109863281,
+        "hour_sin": 0.4144285321235657,
+        "hour_cos": -0.9100818634033203,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 7.0,
+        "account_devices_7d": 2.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 4.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 7.22590970993042
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.1561117321252823
+        },
+        "xgboost_graph": {
+          "review": false,
+          "score": 0.505388081073761
+        },
+        "pytorch_sequence": {
+          "review": true,
+          "score": 0.658040463924408
+        }
+      }
+    },
+    {
+      "id": "auth_082718",
+      "day": 165,
+      "amount_minor": 34049,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7476418666419438,
+          0.7278358699168836,
+          1.0
+        ],
+        [
+          0.6776520654172663,
+          0.03585189660282425,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 10.435585021972656,
+        "account_attempts_1h": 1.0,
+        "account_amount_1h_log": 8.131824493408203,
+        "account_seen": 1.0,
+        "account_age_days": 99.51799774169922,
+        "hour_sin": 0.39140042662620544,
+        "hour_cos": -0.9202204346656799,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 7.0,
+        "account_devices_7d": 2.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 5.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": true,
+          "score": 8.481124877929688
+        },
+        "xgboost_base": {
+          "review": true,
+          "score": 0.40912550687789917
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.6453357934951782
+        },
+        "pytorch_sequence": {
+          "review": true,
+          "score": 0.7419468760490417
+        }
+      }
+    },
+    {
+      "id": "auth_082719",
+      "day": 165,
+      "amount_minor": 6413,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7476418666419438,
+          0.7279374689000465,
+          1.0
+        ],
+        [
+          0.6776520654172663,
+          0.04218895999120991,
+          1.0
+        ],
+        [
+          0.8696321092981382,
+          0.00782276592001818,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 8.76623821258545,
+        "account_attempts_1h": 2.0,
+        "account_amount_1h_log": 10.53076171875,
+        "account_seen": 1.0,
+        "account_age_days": 99.5199966430664,
+        "hour_sin": 0.37979254126548767,
+        "hour_cos": -0.925071656703949,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 7.0,
+        "account_devices_7d": 2.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 6.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": true,
+          "score": 8.839357376098633
+        },
+        "xgboost_base": {
+          "review": true,
+          "score": 0.6504032611846924
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.7551559805870056
+        },
+        "pytorch_sequence": {
+          "review": true,
+          "score": 0.8220142722129822
+        }
+      }
+    },
+    {
+      "id": "auth_082926",
+      "day": 165,
+      "amount_minor": 26029,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.8286751271184486,
+          0.5098149388322296,
+          1.0
+        ],
+        [
+          0.608147356877615,
+          0.4001325174371719,
+          1.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 10.167004585266113,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 99.52599334716797,
+        "hour_sin": -0.801601767539978,
+        "hour_cos": 0.5978583693504333,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 7.0,
+        "account_devices_7d": 2.0,
+        "account_device_seen_7d": 1.0,
+        "device_attempts_1h": 3.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 6.100203037261963
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.04083830863237381
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.5666816830635071
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.20869405567646027
+        }
+      }
+    },
+    {
+      "id": "auth_083136",
+      "day": 166,
+      "amount_minor": 2476,
+      "mature_outcome": 1,
+      "visible_sequence": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "features": {
+        "log_amount_minor": 7.814803600311279,
+        "account_attempts_1h": 0.0,
+        "account_amount_1h_log": 0.0,
+        "account_seen": 1.0,
+        "account_age_days": 102.02399444580078,
+        "hour_sin": 0.9904694557189941,
+        "hour_cos": -0.13773266971111298,
+        "device_missing": 0.0,
+        "device_known": 1.0,
+        "device_accounts_7d": 2.0,
+        "account_devices_7d": 0.0,
+        "account_device_seen_7d": 0.0,
+        "device_attempts_1h": 2.0
+      },
+      "decisions": {
+        "velocity": {
+          "review": false,
+          "score": 4.688882350921631
+        },
+        "xgboost_base": {
+          "review": false,
+          "score": 0.047829609364271164
+        },
+        "xgboost_graph": {
+          "review": true,
+          "score": 0.6803513169288635
+        },
+        "pytorch_sequence": {
+          "review": false,
+          "score": 0.10731544345617294
+        }
+      }
+    }
+  ]
+}

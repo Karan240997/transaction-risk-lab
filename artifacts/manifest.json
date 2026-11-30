@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "source_commit_at_benchmark": "020f2e9b869be237bf676e8316bc07fd10325fe9",
+  "seed": 904,
+  "fixture": "100,000 invented authorizations; no external data",
+  "sha256": {
+    "risk_lab.py": "c5df06226e952d432d39f2f243941f9670510b02c30b81315c15cd54796768e5",
+    "sequence_model.py": "1399acefd8e5d842f3e1eaaed0821f9baf4117faa7c902d2e125ce181bd905f7",
+    "requirements-linux-cpu.lock": "dae14e4f1f145797d7055d0369b622f7543626bd2efb42010effd75982a09d10",
+    "demo.py": "ef06f6b47e9ea51f45453208d3b46b780d0d4de68539833ea76d0c3a1baea3aa",
+    "risk_desk.html": "febb2031070df122b8dbe9fa87c76860c43ffacd098011780960962b04642929",
+    "artifacts/report.json": "acaa64d4456e310c1dd9469550673da0506642407b722ee18a4daac41313a922",
+    "artifacts/benchmark.json": "6476e142d54536379924f30dc06e3cd9aadb1003ba510d06024c79ba56a7176c"
+  }
+}

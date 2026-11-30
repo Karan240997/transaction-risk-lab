@@ -33,12 +33,16 @@ Seed 904 generated 100,000 authorizations. Held-out 17,500 included 218 mature p
 - **Time cohorts** use days `[0,70)` for training (outcomes visible by day 100), `[100,135)` for validation (by 165), and `[165,200)` for test (by 235). Intervening unlabeled authorizations can supply previously observed history but never fit the model. Missing and late outcomes are omitted, not relabeled. All comparisons use the same cohorts. Validation selection uses recall at a locked FPR cap, with ties favoring the simpler model.
 - **Evidence** includes confusion counts, alerts per 10,000, average precision (as the PR-AUC summary), new vs established account counts, 200 account-cluster bootstrap replicates for fixed-threshold recall/FPR, estimator artifact size, and raw single-row CPU prediction timings. Prediction timing excludes feature retrieval, transport, and request serialization.
 
-[Architecture decision](docs/ADR-001-point-in-time.md) · [Failure drill](docs/FAILURE-DRILL.md) · [Recorded scorecard](artifacts/report.json) · [Timing samples and machine](artifacts/benchmark.json)
+[Architecture decision](docs/ADR-001-point-in-time.md) · [Failure drill](docs/FAILURE-DRILL.md) · [Recorded scorecard](artifacts/report.json) · [Timing samples and machine](artifacts/benchmark.json) · [Source and artifact hashes](artifacts/manifest.json)
 
 ```sh
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python verify_report.py build/report.json
 ```
+
+The optional offline Chromium regression uses `python tests/browser_smoke.py`
+after generating the HTML and installing Playwright/Chromium. It covers model
+switching, keyboard selection, and case replay at desktop and mobile widths.
 
 ## Limits
 
