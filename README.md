@@ -54,6 +54,20 @@ python review_replay.py
 python -m unittest discover -s tests -p test_review_replay.py -v
 ```
 
+## Multi-day shadow staffing on fresh model scores
+
+The [frozen protocol](docs/EXPERIMENT-003.md) compares three review policies on each identical workload over 35 UTC days. On 17,500 ordinary synthetic attempts, the raw cutoff selected 127 cases (36 positives) and exceeded staffing capacity on 16 days. A hard arrival-order cap selected 85 (22 positives); scheduled score ranking selected 77 (21 positives). Neither capped policy exceeded the daily budget. Holding back early scores on every fifth day changed seven scheduled decisions and lowered scheduled positive yield to 19. In the 6,155-attempt cold-start mix, both capped policies caught nine positives.
+
+The staffing cadence can leave slots unused. During the first disruption, a high score reached the dispatcher one second after a scheduled slot and expired before the next. The projected queue respects the staffing limit, but recovered fewer positives than the immediate threshold. **The graph model remains on hold.** These are simulated UTC review slots and invented outcomes.
+
+```sh
+python shadow_queue.py --output build/shadow_queue.json
+python verify_shadow.py artifacts/shadow_queue.json build/shadow_queue.json
+python demo.py --shadow build/shadow_queue.json
+```
+
+Expand the staffing scenarios in the offline desk, or inspect [the raw report](artifacts/shadow_queue.json) for review counts, per-day overruns, declining eligibility, mature outcomes and account cohorts. The model threshold and original scorecards stay fixed.
+
 ## The architecture
 
 ```mermaid

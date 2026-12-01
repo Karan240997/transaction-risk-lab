@@ -3,11 +3,13 @@ import argparse
 import json
 from pathlib import Path
 from html import escape
+from shadow_panel import render as render_shadow
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--report", type=Path, default=Path("artifacts/report.json"))
 parser.add_argument("--output", type=Path, default=Path("build/risk-desk.html"))
 parser.add_argument("--reassessment", type=Path, default=Path("artifacts/reassessment.json"))
+parser.add_argument('--shadow', type=Path, default=Path('artifacts/shadow_queue.json'))
 args = parser.parse_args()
 report = json.loads(args.report.read_text())
 assert report["schema_version"] == 1 and report["fixture_type"] == "synthetic"
@@ -35,5 +37,7 @@ else:
                      f"Score {case['score']:.4f} crossed {case['threshold']:.4f}. "
                      "The matured outcome was negative.</p>")
 assert template.count("__FOLLOWUP__") == 1
-args.output.write_text(template.replace("__REPORT__", safe_json).replace("__FOLLOWUP__", "".join(parts)))
+assert template.count("__SHADOW__") == 1
+shadow = render_shadow(json.loads(args.shadow.read_text()))
+args.output.write_text(template.replace("__REPORT__", safe_json).replace("__FOLLOWUP__", "".join(parts)).replace("__SHADOW__",shadow))
 print(args.output)

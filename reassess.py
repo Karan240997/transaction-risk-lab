@@ -75,6 +75,14 @@ def metrics(rows, x, y, scores, cut):
             "first_false_alarm": example}
 
 
+def fit_graph(train_x, train_y):
+    graph = xgb.XGBClassifier(n_estimators=120, max_depth=4, n_jobs=1, learning_rate=.075,
+                               subsample=.87, scale_pos_weight=8.0, random_state=904,
+                               tree_method="hist", eval_metric="logloss")
+    graph.fit(train_x, train_y)
+    return graph.get_booster().inplace_predict
+
+
 def run():
     source, old_labels, old_hash = isolated_fixture(904, 0)
     # Pass development-only rows and labels into the fold builder. No historical test view is read.
@@ -84,11 +92,7 @@ def run():
     history = features(trainable)
     train_x, train_y = view(old_folds["train"], history)
     val_x, val_y = view(old_folds["validation"], history)
-    graph = xgb.XGBClassifier(n_estimators=120, max_depth=4, n_jobs=1, learning_rate=.075,
-                               subsample=.87, scale_pos_weight=8.0, random_state=904,
-                               tree_method="hist", eval_metric="logloss")
-    graph.fit(train_x, train_y)
-    predict = graph.get_booster().inplace_predict
+    predict = fit_graph(train_x, train_y)
     selected, candidates = select(val_y, predict(val_x).astype(np.float64))
     rule_cut = threshold(val_y, velocity(val_x))
     result = {"protocol_commit": PROTOCOL, "old_fixture_sha256": old_hash, "development_n": len(val_y),

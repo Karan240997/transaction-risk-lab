@@ -1,0 +1,3646 @@
+{
+  "experiment": 3,
+  "protocol_commit": "c6bb40bef8941f8b417905495077416b404d1302",
+  "seed": 906,
+  "fixture_sha256": "805621132c389e9e33601ef9c2293898d4008ebb0011ca8eb58d16e6f6c80b7a",
+  "threshold": 0.5834505558013917,
+  "label_as_of_day": 735,
+  "model_release": "hold",
+  "scenarios": {
+    "ordinary": {
+      "threshold": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 127,
+          "tp": 36,
+          "fp": 91,
+          "tn": 17217,
+          "fn": 156,
+          "selected_unknown": 0,
+          "fpr": 0.005257684307834527,
+          "recall": 0.1875,
+          "alerts_per_10000": 72.57142857142857
+        },
+        "days_over_budget": 16,
+        "daily": [
+          {
+            "day": 665,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 2,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 7,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 2,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 2,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 7,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 8,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 6,
+            "selected": 6,
+            "over_budget": 3,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 8,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 13,
+            "selected": 13,
+            "over_budget": 10,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 17056,
+            "positives": 191,
+            "negatives": 16865,
+            "unknown": 0,
+            "selected": 127,
+            "tp": 36,
+            "fp": 91,
+            "tn": 16774,
+            "fn": 155,
+            "selected_unknown": 0,
+            "fpr": 0.005395790097835754,
+            "recall": 0.18848167539267016,
+            "alerts_per_10000": 74.46060037523452
+          }
+        }
+      },
+      "arrival_cap": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 85,
+          "tp": 22,
+          "fp": 63,
+          "tn": 17245,
+          "fn": 170,
+          "selected_unknown": 0,
+          "fpr": 0.003639935290039288,
+          "recall": 0.11458333333333333,
+          "alerts_per_10000": 48.57142857142857
+        },
+        "days_over_budget": 0,
+        "daily": [
+          {
+            "day": 665,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 6,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 13,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 10,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 17056,
+            "positives": 191,
+            "negatives": 16865,
+            "unknown": 0,
+            "selected": 85,
+            "tp": 22,
+            "fp": 63,
+            "tn": 16802,
+            "fn": 169,
+            "selected_unknown": 0,
+            "fpr": 0.0037355469908093683,
+            "recall": 0.11518324607329843,
+            "alerts_per_10000": 49.8358348968105
+          }
+        }
+      },
+      "scheduled_rank": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 77,
+          "tp": 21,
+          "fp": 56,
+          "tn": 17252,
+          "fn": 171,
+          "selected_unknown": 0,
+          "fpr": 0.0032354980355904783,
+          "recall": 0.109375,
+          "alerts_per_10000": 44.0
+        },
+        "days_over_budget": 0,
+        "daily": [
+          {
+            "day": 665,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 6,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 13,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 10,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 17056,
+            "positives": 191,
+            "negatives": 16865,
+            "unknown": 0,
+            "selected": 77,
+            "tp": 21,
+            "fp": 56,
+            "tn": 16809,
+            "fn": 170,
+            "selected_unknown": 0,
+            "fpr": 0.003320486214052772,
+            "recall": 0.1099476439790576,
+            "alerts_per_10000": 45.145403377110696
+          }
+        }
+      }
+    },
+    "release_burst": {
+      "threshold": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 127,
+          "tp": 36,
+          "fp": 91,
+          "tn": 17217,
+          "fn": 156,
+          "selected_unknown": 0,
+          "fpr": 0.005257684307834527,
+          "recall": 0.1875,
+          "alerts_per_10000": 72.57142857142857
+        },
+        "days_over_budget": 16,
+        "daily": [
+          {
+            "day": 665,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 2,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 7,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 2,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 2,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 7,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 8,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 6,
+            "selected": 6,
+            "over_budget": 3,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 8,
+            "over_budget": 4,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 13,
+            "selected": 13,
+            "over_budget": 10,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 17056,
+            "positives": 191,
+            "negatives": 16865,
+            "unknown": 0,
+            "selected": 127,
+            "tp": 36,
+            "fp": 91,
+            "tn": 16774,
+            "fn": 155,
+            "selected_unknown": 0,
+            "fpr": 0.005395790097835754,
+            "recall": 0.18848167539267016,
+            "alerts_per_10000": 74.46060037523452
+          }
+        }
+      },
+      "arrival_cap": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 85,
+          "tp": 22,
+          "fp": 63,
+          "tn": 17245,
+          "fn": 170,
+          "selected_unknown": 0,
+          "fpr": 0.003639935290039288,
+          "recall": 0.11458333333333333,
+          "alerts_per_10000": 48.57142857142857
+        },
+        "days_over_budget": 0,
+        "daily": [
+          {
+            "day": 665,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 6,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 13,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 10,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 17056,
+            "positives": 191,
+            "negatives": 16865,
+            "unknown": 0,
+            "selected": 85,
+            "tp": 22,
+            "fp": 63,
+            "tn": 16802,
+            "fn": 169,
+            "selected_unknown": 0,
+            "fpr": 0.0037355469908093683,
+            "recall": 0.11518324607329843,
+            "alerts_per_10000": 49.8358348968105
+          }
+        }
+      },
+      "scheduled_rank": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 73,
+          "tp": 19,
+          "fp": 54,
+          "tn": 17254,
+          "fn": 173,
+          "selected_unknown": 0,
+          "fpr": 0.00311994453431939,
+          "recall": 0.09895833333333333,
+          "alerts_per_10000": 41.714285714285715
+        },
+        "days_over_budget": 0,
+        "daily": [
+          {
+            "day": 665,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 2
+          },
+          {
+            "day": 666,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 7,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 1
+          },
+          {
+            "day": 676,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 5,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 6,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 8,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 4,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 3,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 13,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 10,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 500,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 500,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 17056,
+            "positives": 191,
+            "negatives": 16865,
+            "unknown": 0,
+            "selected": 73,
+            "tp": 19,
+            "fp": 54,
+            "tn": 16811,
+            "fn": 172,
+            "selected_unknown": 0,
+            "fpr": 0.0032018974206937446,
+            "recall": 0.09947643979057591,
+            "alerts_per_10000": 42.80018761726079
+          }
+        }
+      }
+    },
+    "cold_start_mix": {
+      "threshold": {
+        "overall": {
+          "n": 6155,
+          "positives": 67,
+          "negatives": 6088,
+          "unknown": 0,
+          "selected": 37,
+          "tp": 12,
+          "fp": 25,
+          "tn": 6063,
+          "fn": 55,
+          "selected_unknown": 0,
+          "fpr": 0.004106438896189225,
+          "recall": 0.1791044776119403,
+          "alerts_per_10000": 60.113728675873276
+        },
+        "days_over_budget": 3,
+        "daily": [
+          {
+            "day": 665,
+            "n": 177,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 183,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 189,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 158,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 173,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 160,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 163,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 4,
+            "over_budget": 1,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 182,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 174,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 174,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 191,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 184,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 183,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 190,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 162,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 179,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 193,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 167,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 179,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 165,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 163,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 170,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 175,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 171,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 191,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 169,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 172,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 155,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 5,
+            "over_budget": 2,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 5711,
+            "positives": 66,
+            "negatives": 5645,
+            "unknown": 0,
+            "selected": 37,
+            "tp": 12,
+            "fp": 25,
+            "tn": 5620,
+            "fn": 54,
+            "selected_unknown": 0,
+            "fpr": 0.0044286979627989375,
+            "recall": 0.18181818181818182,
+            "alerts_per_10000": 64.78725267028541
+          }
+        }
+      },
+      "arrival_cap": {
+        "overall": {
+          "n": 6155,
+          "positives": 67,
+          "negatives": 6088,
+          "unknown": 0,
+          "selected": 33,
+          "tp": 9,
+          "fp": 24,
+          "tn": 6064,
+          "fn": 58,
+          "selected_unknown": 0,
+          "fpr": 0.003942181340341655,
+          "recall": 0.13432835820895522,
+          "alerts_per_10000": 53.61494719740049
+        },
+        "days_over_budget": 0,
+        "daily": [
+          {
+            "day": 665,
+            "n": 177,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 183,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 189,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 158,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 173,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 160,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 163,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 182,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 174,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 174,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 191,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 184,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 183,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 190,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 162,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 179,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 193,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 167,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 179,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 165,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 163,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 170,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 175,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 171,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 191,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 169,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 172,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 155,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 2,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 5711,
+            "positives": 66,
+            "negatives": 5645,
+            "unknown": 0,
+            "selected": 33,
+            "tp": 9,
+            "fp": 24,
+            "tn": 5621,
+            "fn": 57,
+            "selected_unknown": 0,
+            "fpr": 0.004251550044286979,
+            "recall": 0.13636363636363635,
+            "alerts_per_10000": 57.78322535457888
+          }
+        }
+      },
+      "scheduled_rank": {
+        "overall": {
+          "n": 6155,
+          "positives": 67,
+          "negatives": 6088,
+          "unknown": 0,
+          "selected": 31,
+          "tp": 9,
+          "fp": 22,
+          "tn": 6066,
+          "fn": 58,
+          "selected_unknown": 0,
+          "fpr": 0.0036136662286465177,
+          "recall": 0.13432835820895522,
+          "alerts_per_10000": 50.36555645816409
+        },
+        "days_over_budget": 0,
+        "daily": [
+          {
+            "day": 665,
+            "n": 177,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 666,
+            "n": 183,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 667,
+            "n": 189,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 668,
+            "n": 158,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 669,
+            "n": 173,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 670,
+            "n": 160,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 671,
+            "n": 163,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 672,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 673,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 4,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 674,
+            "n": 182,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 675,
+            "n": 174,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 676,
+            "n": 174,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 677,
+            "n": 191,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 678,
+            "n": 184,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 679,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 680,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 681,
+            "n": 183,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 682,
+            "n": 190,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 683,
+            "n": 162,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 684,
+            "n": 179,
+            "capacity": 4,
+            "eligible": 2,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 685,
+            "n": 193,
+            "capacity": 3,
+            "eligible": 2,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 1,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 686,
+            "n": 167,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 687,
+            "n": 179,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 688,
+            "n": 165,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 689,
+            "n": 163,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 690,
+            "n": 170,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 691,
+            "n": 175,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 692,
+            "n": 171,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 693,
+            "n": 191,
+            "capacity": 3,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 694,
+            "n": 169,
+            "capacity": 4,
+            "eligible": 3,
+            "selected": 3,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 695,
+            "n": 172,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 696,
+            "n": 155,
+            "capacity": 4,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 697,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 5,
+            "selected": 2,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 3,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 698,
+            "n": 181,
+            "capacity": 4,
+            "eligible": 1,
+            "selected": 1,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          },
+          {
+            "day": 699,
+            "n": 180,
+            "capacity": 3,
+            "eligible": 0,
+            "selected": 0,
+            "over_budget": 0,
+            "eligible_unselected_at_close": 0,
+            "expired_before_opportunity": 0
+          }
+        ],
+        "by_account": {
+          "cold_start": {
+            "n": 444,
+            "positives": 1,
+            "negatives": 443,
+            "unknown": 0,
+            "selected": 0,
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 1,
+            "selected_unknown": 0,
+            "fpr": 0.0,
+            "recall": 0.0,
+            "alerts_per_10000": 0.0
+          },
+          "established": {
+            "n": 5711,
+            "positives": 66,
+            "negatives": 5645,
+            "unknown": 0,
+            "selected": 31,
+            "tp": 9,
+            "fp": 22,
+            "tn": 5623,
+            "fn": 57,
+            "selected_unknown": 0,
+            "fpr": 0.0038972542072630645,
+            "recall": 0.13636363636363635,
+            "alerts_per_10000": 54.28121169672562
+          }
+        }
+      }
+    }
+  },
+  "burst_schedule_differences": 7,
+  "first_burst_difference": {
+    "id": "s906:auth_082504",
+    "score": 0.7353271842002869,
+    "day": 665,
+    "arrival": 57456691,
+    "burst_visible": 57484800,
+    "deadline": 57499891,
+    "ordinary_dispatch": 57484799,
+    "burst_dispatch": null
+  }
+}

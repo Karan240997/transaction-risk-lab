@@ -15,3 +15,6 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - run: ./demo.sh
       - run: python verify_report.py build/report.json
+      - run: python shadow_queue.py --output build/shadow_queue.json
+      - run: python verify_shadow.py artifacts/shadow_queue.json build/shadow_queue.json
+      - run: python demo.py --shadow build/shadow_queue.json
