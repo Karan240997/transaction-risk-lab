@@ -114,3 +114,9 @@ switching, keyboard selection, and case replay at desktop and mobile widths.
 ## Limits
 
 Synthetic labels and device relationships show how the method behaves, not how any real payment network performs. The GRU ablation changes both representation and classifier family; it is not a pure causal estimate for the sequence. No pretrained/frozen encoder, GNN, feature store, live data, or production SLA is claimed. No calibrated fraud probability, automated rejection, or real customer decision. The separate holdout is reused for reporting only. A real review workflow also needs drift, cohort impact, label quality and audit controls.
+
+## Does same-day slot carryover replicate?
+
+With the same score cutoff and 366 available review slots, carryover caught 84 of 653 mature frauds across three fresh synthetic cohorts. Fixed dispatch caught 70. Carryover also issued 10 more false alarms (131 versus 121), consuming 24 more review slots. Both policies stayed within capacity on all 105 days. The rule advances to a **finite service-time simulation** under the [frozen gate](docs/EXPERIMENT-005.md). The model release stays on hold. These simulated slots assume instant review and grant no unused capacity across days.
+
+Run `python staffing_replication.py` for the per-seed scorecard. The [replay artifact](artifacts/staffing-replication.json) records the fixture hashes, denominators, and mature outcome for each case selected by only one policy. On seed 910, carryover added two caught frauds and four false alarms; the pooled improvement hides this less favorable trade-off.

@@ -1,0 +1,233 @@
+{
+  "protocol": "4c1ab7c3ccf088a51912768d1d164985c92e279e",
+  "cutoff": 0.5834505558013917,
+  "label_as_of_day": 735,
+  "cohorts": [
+    {
+      "seed": 908,
+      "fixture_sha256": "63b0bac2a017daa7acc590fba88e6a41e3f99c6a255a8078f256470b94cf005c",
+      "policies": {
+        "fixed": {
+          "n": 17500,
+          "positives": 208,
+          "negatives": 17292,
+          "unknown": 0,
+          "selected": 62,
+          "tp": 19,
+          "fp": 43,
+          "selected_unknown": 0,
+          "unused_slots": 60,
+          "over_budget_days": 0
+        },
+        "carry": {
+          "n": 17500,
+          "positives": 208,
+          "negatives": 17292,
+          "unknown": 0,
+          "selected": 70,
+          "tp": 25,
+          "fp": 45,
+          "selected_unknown": 0,
+          "unused_slots": 52,
+          "over_budget_days": 0
+        }
+      },
+      "carry_only": [
+        {
+          "id": "s908:auth_086303",
+          "mature_label": 1
+        },
+        {
+          "id": "s908:auth_087150",
+          "mature_label": 1
+        },
+        {
+          "id": "s908:auth_087988",
+          "mature_label": 1
+        },
+        {
+          "id": "s908:auth_089253",
+          "mature_label": 0
+        },
+        {
+          "id": "s908:auth_095798",
+          "mature_label": 1
+        },
+        {
+          "id": "s908:auth_096429",
+          "mature_label": 1
+        },
+        {
+          "id": "s908:auth_097486",
+          "mature_label": 0
+        },
+        {
+          "id": "s908:auth_097696",
+          "mature_label": 1
+        }
+      ],
+      "fixed_only": []
+    },
+    {
+      "seed": 909,
+      "fixture_sha256": "d95f1d0ca67dbdc665fc3aab8f8c2e1e2b9dcf1cb8d6f189c78abc4f2ffae503",
+      "policies": {
+        "fixed": {
+          "n": 17500,
+          "positives": 219,
+          "negatives": 17281,
+          "unknown": 0,
+          "selected": 57,
+          "tp": 27,
+          "fp": 30,
+          "selected_unknown": 0,
+          "unused_slots": 65,
+          "over_budget_days": 0
+        },
+        "carry": {
+          "n": 17500,
+          "positives": 219,
+          "negatives": 17281,
+          "unknown": 0,
+          "selected": 67,
+          "tp": 33,
+          "fp": 34,
+          "selected_unknown": 0,
+          "unused_slots": 55,
+          "over_budget_days": 0
+        }
+      },
+      "carry_only": [
+        {
+          "id": "s909:auth_083138",
+          "mature_label": 0
+        },
+        {
+          "id": "s909:auth_086303",
+          "mature_label": 1
+        },
+        {
+          "id": "s909:auth_086935",
+          "mature_label": 1
+        },
+        {
+          "id": "s909:auth_090944",
+          "mature_label": 1
+        },
+        {
+          "id": "s909:auth_093475",
+          "mature_label": 1
+        },
+        {
+          "id": "s909:auth_093479",
+          "mature_label": 0
+        },
+        {
+          "id": "s909:auth_094953",
+          "mature_label": 1
+        },
+        {
+          "id": "s909:auth_097273",
+          "mature_label": 0
+        },
+        {
+          "id": "s909:auth_097275",
+          "mature_label": 0
+        },
+        {
+          "id": "s909:auth_097699",
+          "mature_label": 1
+        }
+      ],
+      "fixed_only": []
+    },
+    {
+      "seed": 910,
+      "fixture_sha256": "9ed4892ccaf844318d09c881ede6378f6e5fc07066808967aab60171d13e8341",
+      "policies": {
+        "fixed": {
+          "n": 17500,
+          "positives": 226,
+          "negatives": 17274,
+          "unknown": 0,
+          "selected": 72,
+          "tp": 24,
+          "fp": 48,
+          "selected_unknown": 0,
+          "unused_slots": 50,
+          "over_budget_days": 0
+        },
+        "carry": {
+          "n": 17500,
+          "positives": 226,
+          "negatives": 17274,
+          "unknown": 0,
+          "selected": 78,
+          "tp": 26,
+          "fp": 52,
+          "selected_unknown": 0,
+          "unused_slots": 44,
+          "over_budget_days": 0
+        }
+      },
+      "carry_only": [
+        {
+          "id": "s910:auth_087146",
+          "mature_label": 1
+        },
+        {
+          "id": "s910:auth_087779",
+          "mature_label": 0
+        },
+        {
+          "id": "s910:auth_093477",
+          "mature_label": 0
+        },
+        {
+          "id": "s910:auth_093478",
+          "mature_label": 0
+        },
+        {
+          "id": "s910:auth_095373",
+          "mature_label": 0
+        },
+        {
+          "id": "s910:auth_097273",
+          "mature_label": 1
+        }
+      ],
+      "fixed_only": []
+    }
+  ],
+  "pooled": {
+    "fixed": {
+      "n": 52500,
+      "positives": 653,
+      "negatives": 51847,
+      "unknown": 0,
+      "selected": 191,
+      "tp": 70,
+      "fp": 121,
+      "selected_unknown": 0,
+      "unused_slots": 175,
+      "over_budget_days": 0
+    },
+    "carry": {
+      "n": 52500,
+      "positives": 653,
+      "negatives": 51847,
+      "unknown": 0,
+      "selected": 215,
+      "tp": 84,
+      "fp": 131,
+      "selected_unknown": 0,
+      "unused_slots": 151,
+      "over_budget_days": 0
+    }
+  },
+  "decision": {
+    "next_simulation": "carry",
+    "reasons": []
+  },
+  "model_release": "hold"
+}
