@@ -1,0 +1,316 @@
+{
+  "protocol": "61ce243eca1d496cfa145ecce8bdc48390512acc",
+  "cohorts": [
+    {
+      "seed": 908,
+      "attempts": 17500,
+      "mature_frauds": 208,
+      "fixture_sha256": "63b0bac2a017daa7acc590fba88e6a41e3f99c6a255a8078f256470b94cf005c",
+      "scenarios": {
+        "fixed": {
+          "0": {
+            "admitted": 62,
+            "on_time": 62,
+            "on_time_fraud": 19,
+            "on_time_false_alarm": 43,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0
+          },
+          "60": {
+            "admitted": 62,
+            "on_time": 40,
+            "on_time_fraud": 13,
+            "on_time_false_alarm": 27,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 20,
+            "waiting_at_close": 0
+          },
+          "180": {
+            "admitted": 62,
+            "on_time": 38,
+            "on_time_fraud": 13,
+            "on_time_false_alarm": 25,
+            "on_time_unknown": 0,
+            "late": 4,
+            "in_service_at_close": 20,
+            "waiting_at_close": 0
+          }
+        },
+        "carry": {
+          "0": {
+            "admitted": 70,
+            "on_time": 70,
+            "on_time_fraud": 25,
+            "on_time_false_alarm": 45,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0
+          },
+          "60": {
+            "admitted": 70,
+            "on_time": 55,
+            "on_time_fraud": 20,
+            "on_time_false_alarm": 35,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 13,
+            "waiting_at_close": 2
+          },
+          "180": {
+            "admitted": 70,
+            "on_time": 50,
+            "on_time_fraud": 17,
+            "on_time_false_alarm": 33,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 16,
+            "waiting_at_close": 2
+          }
+        }
+      },
+      "first_carry_miss_60min": {
+        "id": "s908:auth_083983",
+        "admitted": 57715199,
+        "deadline": 57715199,
+        "closes": 57715200,
+        "start": 57715199,
+        "finish": null,
+        "status": "in_service_at_close"
+      }
+    },
+    {
+      "seed": 909,
+      "attempts": 17500,
+      "mature_frauds": 219,
+      "fixture_sha256": "d95f1d0ca67dbdc665fc3aab8f8c2e1e2b9dcf1cb8d6f189c78abc4f2ffae503",
+      "scenarios": {
+        "fixed": {
+          "0": {
+            "admitted": 57,
+            "on_time": 57,
+            "on_time_fraud": 27,
+            "on_time_false_alarm": 30,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0
+          },
+          "60": {
+            "admitted": 57,
+            "on_time": 38,
+            "on_time_fraud": 17,
+            "on_time_false_alarm": 21,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 17,
+            "waiting_at_close": 0
+          },
+          "180": {
+            "admitted": 57,
+            "on_time": 35,
+            "on_time_fraud": 15,
+            "on_time_false_alarm": 20,
+            "on_time_unknown": 0,
+            "late": 5,
+            "in_service_at_close": 17,
+            "waiting_at_close": 0
+          }
+        },
+        "carry": {
+          "0": {
+            "admitted": 67,
+            "on_time": 67,
+            "on_time_fraud": 33,
+            "on_time_false_alarm": 34,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0
+          },
+          "60": {
+            "admitted": 67,
+            "on_time": 50,
+            "on_time_fraud": 23,
+            "on_time_false_alarm": 27,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 14,
+            "waiting_at_close": 1
+          },
+          "180": {
+            "admitted": 67,
+            "on_time": 43,
+            "on_time_fraud": 19,
+            "on_time_false_alarm": 24,
+            "on_time_unknown": 0,
+            "late": 5,
+            "in_service_at_close": 15,
+            "waiting_at_close": 4
+          }
+        }
+      },
+      "first_carry_miss_60min": {
+        "id": "s909:auth_082927",
+        "admitted": 57542399,
+        "deadline": 57542399,
+        "closes": 57542400,
+        "start": 57542399,
+        "finish": null,
+        "status": "in_service_at_close"
+      }
+    },
+    {
+      "seed": 910,
+      "attempts": 17500,
+      "mature_frauds": 226,
+      "fixture_sha256": "9ed4892ccaf844318d09c881ede6378f6e5fc07066808967aab60171d13e8341",
+      "scenarios": {
+        "fixed": {
+          "0": {
+            "admitted": 72,
+            "on_time": 72,
+            "on_time_fraud": 24,
+            "on_time_false_alarm": 48,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0
+          },
+          "60": {
+            "admitted": 72,
+            "on_time": 50,
+            "on_time_fraud": 16,
+            "on_time_false_alarm": 34,
+            "on_time_unknown": 0,
+            "late": 3,
+            "in_service_at_close": 19,
+            "waiting_at_close": 0
+          },
+          "180": {
+            "admitted": 72,
+            "on_time": 46,
+            "on_time_fraud": 16,
+            "on_time_false_alarm": 30,
+            "on_time_unknown": 0,
+            "late": 7,
+            "in_service_at_close": 19,
+            "waiting_at_close": 0
+          }
+        },
+        "carry": {
+          "0": {
+            "admitted": 78,
+            "on_time": 78,
+            "on_time_fraud": 26,
+            "on_time_false_alarm": 52,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0
+          },
+          "60": {
+            "admitted": 78,
+            "on_time": 58,
+            "on_time_fraud": 20,
+            "on_time_false_alarm": 38,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 17,
+            "waiting_at_close": 1
+          },
+          "180": {
+            "admitted": 78,
+            "on_time": 54,
+            "on_time_fraud": 19,
+            "on_time_false_alarm": 35,
+            "on_time_unknown": 0,
+            "late": 5,
+            "in_service_at_close": 17,
+            "waiting_at_close": 2
+          }
+        }
+      },
+      "first_carry_miss_60min": {
+        "id": "s910:auth_082928",
+        "admitted": 57542399,
+        "deadline": 57542399,
+        "closes": 57542400,
+        "start": 57542399,
+        "finish": null,
+        "status": "in_service_at_close"
+      }
+    }
+  ],
+  "pooled": {
+    "fixed": {
+      "0": {
+        "admitted": 191,
+        "on_time": 191,
+        "on_time_fraud": 70,
+        "on_time_false_alarm": 121,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0
+      },
+      "60": {
+        "admitted": 191,
+        "on_time": 128,
+        "on_time_fraud": 46,
+        "on_time_false_alarm": 82,
+        "on_time_unknown": 0,
+        "late": 7,
+        "in_service_at_close": 56,
+        "waiting_at_close": 0
+      },
+      "180": {
+        "admitted": 191,
+        "on_time": 119,
+        "on_time_fraud": 44,
+        "on_time_false_alarm": 75,
+        "on_time_unknown": 0,
+        "late": 16,
+        "in_service_at_close": 56,
+        "waiting_at_close": 0
+      }
+    },
+    "carry": {
+      "0": {
+        "admitted": 215,
+        "on_time": 215,
+        "on_time_fraud": 84,
+        "on_time_false_alarm": 131,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0
+      },
+      "60": {
+        "admitted": 215,
+        "on_time": 163,
+        "on_time_fraud": 63,
+        "on_time_false_alarm": 100,
+        "on_time_unknown": 0,
+        "late": 4,
+        "in_service_at_close": 44,
+        "waiting_at_close": 4
+      },
+      "180": {
+        "admitted": 215,
+        "on_time": 147,
+        "on_time_fraud": 55,
+        "on_time_false_alarm": 92,
+        "on_time_unknown": 0,
+        "late": 12,
+        "in_service_at_close": 48,
+        "waiting_at_close": 8
+      }
+    }
+  },
+  "model_release": "hold",
+  "next_study": "deadline-aware admission"
+}
