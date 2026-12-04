@@ -1,0 +1,7 @@
+# Experiment 006 — Can admitted reviews finish before their deadlines?
+
+Replay the frozen ordinary-arrival cohorts 908–910, thresholds and fixed/carry score-priority admissions from experiment 005. These are the same three cohorts to isolate the service-time assumption. Freeze this protocol before computing results.
+
+One analyst per simulated day starts free at midnight. Cases enter a non-preemptive FIFO queue at their prior dispatch time, ties by descending score then ID. Consume 0, 60 or 180 minutes per review (synthetic sensitivity settings). Keep the admitted work even when its deadline passes; do not backfill freed slots or transfer work across shifts. A completion at the case deadline is on time. A completion after the deadline but at or before next midnight is late. Remaining work is unfinished at shift close. Report in-service and waiting counts separately. Classify using mature labels only after scheduling. Record an example of a lost on-time review with its timestamps.
+
+Compare both policies on exactly the same service assumptions. Check that zero duration reproduces each seed's experiment 005 admissions and outcomes. Publish each seed and pooled counts for on-time frauds, on-time false alarms, late completions and unfinished work. Keep the model release on hold. If any admitted case misses its deadline under the 60-minute scenario, next evaluate deadline-aware admission; otherwise prioritize heterogeneous service durations. No estimated real analyst service times or real-world performance claims.
