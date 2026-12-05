@@ -120,3 +120,20 @@ Synthetic labels and device relationships show how the method behaves, not how a
 With the same score cutoff and 366 available review slots, carryover caught 84 of 653 mature frauds across three fresh synthetic cohorts. Fixed dispatch caught 70. Carryover also issued 10 more false alarms (131 versus 121), consuming 24 more review slots. Both policies stayed within capacity on all 105 days. The rule advances to a **finite service-time simulation** under the [frozen gate](docs/EXPERIMENT-005.md). The model release stays on hold. These simulated slots assume instant review and grant no unused capacity across days.
 
 Run `python staffing_replication.py` for the per-seed scorecard. The [replay artifact](artifacts/staffing-replication.json) records the fixture hashes, denominators, and mature outcome for each case selected by only one policy. On seed 910, carryover added two caught frauds and four false alarms; the pooled improvement hides this less favorable trade-off.
+
+## Can admitted reviews finish by their deadlines?
+
+The staffing replication counted admissions. [Experiment 006](docs/EXPERIMENT-006.md) keeps its exact dispatch decisions and replays them through one synthetic FIFO reviewer per 24-hour day. The reviewer starts empty at midnight. There is no overnight handoff. The 60- and 180-minute service assumptions are sensitivity settings. We have no observed analyst duration data.
+
+| Policy | Minutes per review | Admitted | On-time fraud / false alarms | Finished late | In service / waiting at midnight |
+|---|---:|---:|---:|---:|---:|
+| Fixed slots | 0 | 191 | 70 / 121 | 0 | 0 / 0 |
+| Carryover | 0 | 215 | 84 / 131 | 0 | 0 / 0 |
+| Fixed slots | 60 | 191 | 46 / 82 | 7 | 56 / 0 |
+| Carryover | 60 | 215 | 63 / 100 | 4 | 44 / 4 |
+| Fixed slots | 180 | 191 | 44 / 75 | 16 | 56 / 0 |
+| Carryover | 180 | 215 | 55 / 92 | 12 | 48 / 8 |
+
+These are the same 653 mature frauds in 52,500 attempts from seeds 908–910. The frozen daily schedule releases its final slot one second before midnight. A review admitted then cannot finish a positive-minute service before the same-day cutoff. This boundary accounts for some losses and warrants testing a last feasible start time. The model stays on hold.
+
+Run `python service_replay.py` and compare `build/service-replay.json` to the [recorded scorecard](artifacts/service-replay.json). Each cohort includes the first missed carryover deadline at 60 minutes with admission, start, finish (if observed) and close timestamps.
