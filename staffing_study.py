@@ -10,8 +10,11 @@ from shadow_queue import (CUT, DAY, START, STOP, counts, dispatch, opportunity_t
 PROTOCOL = "15db1c3350f2341eb11745d6c0df596a606ddbd2"
 
 
-def schedule(rows, day, *, carry, urgent):
+def schedule(rows, day, *, carry, urgent, service_minutes=None):
     """Return decision times. Only visibility, score and deadline affect ordering."""
+    if service_minutes is not None and service_minutes < 0:
+        raise ValueError("service duration must be nonnegative")
+    free_at = day * DAY
     visible = defaultdict(list)
     seen = {}
     for row in rows:
@@ -37,7 +40,22 @@ def schedule(rows, day, *, carry, urgent):
         credit += int(now in ticks)
         if credit:
             live = sorted((r for r in pending.values() if r.deadline >= now), key=priority)
-            for winner in live[:credit]:
+            if service_minutes is None:
+                winners = live[:credit]
+            else:
+                start = max(now, free_at)
+                duration = service_minutes * 60
+                winners = []
+                for row in live:
+                    # An equal-score addition may precede a chosen case in FIFO replay.
+                    trial = sorted([*winners, row], key=lambda case: (-case.score, case.id))
+                    if all(start + slot * duration <= case.deadline
+                           for slot, case in enumerate(trial, 1)):
+                        winners = trial
+                        if len(winners) == credit:
+                            break
+                free_at = start + len(winners) * duration
+            for winner in winners:
                 selected[winner.id] = now
                 del pending[winner.id]
                 credit -= 1

@@ -137,3 +137,11 @@ The staffing replication counted admissions. [Experiment 006](docs/EXPERIMENT-00
 These are the same 653 mature frauds in 52,500 attempts from seeds 908–910. The frozen daily schedule releases its final slot one second before midnight. A review admitted then cannot finish a positive-minute service before the same-day cutoff. This boundary accounts for some losses and warrants testing a last feasible start time. The model stays on hold.
 
 Run `python service_replay.py` and compare `build/service-replay.json` to the [recorded scorecard](artifacts/service-replay.json). Each cohort includes the first missed carryover deadline at 60 minutes with admission, start, finish (if observed) and close timestamps.
+
+## Which reviews can finish before their deadlines?
+
+Run `python feasible_admission.py` to replay the frozen carryover admissions against a schedule that checks the time a reviewer needs before spending a slot. If the highest-scoring case cannot finish in time, the scheduler can use the slot for another eligible case. Both policies see the same scores and visibility times.
+
+At an assumed 60 minutes per case, three previously studied synthetic cohorts contained 52,500 attempts and 653 mature frauds. The control admitted 215 cases: 163 finished on time, four finished late, and 48 were unfinished at midnight. The candidate admitted 166 and finished all 166 on time. On-time fraud reviews increased from 63 to 65, and on-time false alarms from 100 to 101. The candidate admitted two different case IDs and excluded 51 control admissions. It used 49 fewer slots. The slot budget and score threshold were identical.
+
+The known-duration feasibility check accounts for the absence of late candidate completions. The final slot opens one second before midnight. The next experiment varies the difference between expected and actual service times. The underlying model release stays on hold. See the [prospective protocol](docs/EXPERIMENT-007.md) and the [per-cohort scorecard and changed case IDs](artifacts/feasible-admission.json).

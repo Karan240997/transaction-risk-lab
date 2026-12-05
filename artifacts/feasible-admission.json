@@ -1,0 +1,445 @@
+{
+  "protocol": "f8afc669c44151914706e89277ee4de94203b1b7",
+  "cohorts": [
+    {
+      "seed": 908,
+      "fixture_sha256": "63b0bac2a017daa7acc590fba88e6a41e3f99c6a255a8078f256470b94cf005c",
+      "attempts": 17500,
+      "mature_frauds": 208,
+      "scenarios": {
+        "0": {
+          "control": {
+            "admitted": 70,
+            "on_time_fraud": 25,
+            "on_time_false_alarm": 45,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 52
+          },
+          "candidate": {
+            "admitted": 70,
+            "on_time_fraud": 25,
+            "on_time_false_alarm": 45,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 52
+          },
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "60": {
+          "control": {
+            "admitted": 70,
+            "on_time_fraud": 20,
+            "on_time_false_alarm": 35,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 13,
+            "waiting_at_close": 2,
+            "unused_slots": 52
+          },
+          "candidate": {
+            "admitted": 55,
+            "on_time_fraud": 20,
+            "on_time_false_alarm": 35,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 67
+          },
+          "gained_ids": [],
+          "lost_ids": [
+            "s908:auth_083983",
+            "s908:auth_086460",
+            "s908:auth_086936",
+            "s908:auth_087988",
+            "s908:auth_087990",
+            "s908:auth_088835",
+            "s908:auth_089471",
+            "s908:auth_090946",
+            "s908:auth_091998",
+            "s908:auth_095798",
+            "s908:auth_097484",
+            "s908:auth_097486",
+            "s908:auth_097911",
+            "s908:auth_098963",
+            "s908:auth_099808"
+          ]
+        },
+        "180": {
+          "control": {
+            "admitted": 70,
+            "on_time_fraud": 17,
+            "on_time_false_alarm": 33,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 16,
+            "waiting_at_close": 2,
+            "unused_slots": 52
+          },
+          "candidate": {
+            "admitted": 51,
+            "on_time_fraud": 17,
+            "on_time_false_alarm": 34,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 71
+          },
+          "gained_ids": [],
+          "lost_ids": [
+            "s908:auth_083983",
+            "s908:auth_085456",
+            "s908:auth_086460",
+            "s908:auth_086936",
+            "s908:auth_087150",
+            "s908:auth_087988",
+            "s908:auth_087990",
+            "s908:auth_088623",
+            "s908:auth_089471",
+            "s908:auth_090946",
+            "s908:auth_091998",
+            "s908:auth_093474",
+            "s908:auth_095798",
+            "s908:auth_096430",
+            "s908:auth_097484",
+            "s908:auth_097486",
+            "s908:auth_097911",
+            "s908:auth_098963",
+            "s908:auth_099808"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 909,
+      "fixture_sha256": "d95f1d0ca67dbdc665fc3aab8f8c2e1e2b9dcf1cb8d6f189c78abc4f2ffae503",
+      "attempts": 17500,
+      "mature_frauds": 219,
+      "scenarios": {
+        "0": {
+          "control": {
+            "admitted": 67,
+            "on_time_fraud": 33,
+            "on_time_false_alarm": 34,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 55
+          },
+          "candidate": {
+            "admitted": 67,
+            "on_time_fraud": 33,
+            "on_time_false_alarm": 34,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 55
+          },
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "60": {
+          "control": {
+            "admitted": 67,
+            "on_time_fraud": 23,
+            "on_time_false_alarm": 27,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 14,
+            "waiting_at_close": 1,
+            "unused_slots": 55
+          },
+          "candidate": {
+            "admitted": 51,
+            "on_time_fraud": 24,
+            "on_time_false_alarm": 27,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 71
+          },
+          "gained_ids": [
+            "s909:auth_096221"
+          ],
+          "lost_ids": [
+            "s909:auth_082927",
+            "s909:auth_083138",
+            "s909:auth_083980",
+            "s909:auth_084829",
+            "s909:auth_086303",
+            "s909:auth_086935",
+            "s909:auth_087992",
+            "s909:auth_089468",
+            "s909:auth_090944",
+            "s909:auth_091999",
+            "s909:auth_092422",
+            "s909:auth_093476",
+            "s909:auth_093479",
+            "s909:auth_094953",
+            "s909:auth_096010",
+            "s909:auth_096432",
+            "s909:auth_097487"
+          ]
+        },
+        "180": {
+          "control": {
+            "admitted": 67,
+            "on_time_fraud": 19,
+            "on_time_false_alarm": 24,
+            "on_time_unknown": 0,
+            "late": 5,
+            "in_service_at_close": 15,
+            "waiting_at_close": 4,
+            "unused_slots": 55
+          },
+          "candidate": {
+            "admitted": 45,
+            "on_time_fraud": 21,
+            "on_time_false_alarm": 24,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 77
+          },
+          "gained_ids": [
+            "s909:auth_096221"
+          ],
+          "lost_ids": [
+            "s909:auth_082927",
+            "s909:auth_083138",
+            "s909:auth_083980",
+            "s909:auth_084618",
+            "s909:auth_086303",
+            "s909:auth_086935",
+            "s909:auth_087992",
+            "s909:auth_088622",
+            "s909:auth_089046",
+            "s909:auth_089468",
+            "s909:auth_090942",
+            "s909:auth_090944",
+            "s909:auth_091999",
+            "s909:auth_092422",
+            "s909:auth_093475",
+            "s909:auth_093476",
+            "s909:auth_093479",
+            "s909:auth_094951",
+            "s909:auth_094953",
+            "s909:auth_096010",
+            "s909:auth_096432",
+            "s909:auth_097487",
+            "s909:auth_098961"
+          ]
+        }
+      }
+    },
+    {
+      "seed": 910,
+      "fixture_sha256": "9ed4892ccaf844318d09c881ede6378f6e5fc07066808967aab60171d13e8341",
+      "attempts": 17500,
+      "mature_frauds": 226,
+      "scenarios": {
+        "0": {
+          "control": {
+            "admitted": 78,
+            "on_time_fraud": 26,
+            "on_time_false_alarm": 52,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 44
+          },
+          "candidate": {
+            "admitted": 78,
+            "on_time_fraud": 26,
+            "on_time_false_alarm": 52,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 44
+          },
+          "gained_ids": [],
+          "lost_ids": []
+        },
+        "60": {
+          "control": {
+            "admitted": 78,
+            "on_time_fraud": 20,
+            "on_time_false_alarm": 38,
+            "on_time_unknown": 0,
+            "late": 2,
+            "in_service_at_close": 17,
+            "waiting_at_close": 1,
+            "unused_slots": 44
+          },
+          "candidate": {
+            "admitted": 60,
+            "on_time_fraud": 21,
+            "on_time_false_alarm": 39,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 62
+          },
+          "gained_ids": [
+            "s910:auth_092210"
+          ],
+          "lost_ids": [
+            "s910:auth_082928",
+            "s910:auth_086304",
+            "s910:auth_086940",
+            "s910:auth_087995",
+            "s910:auth_090310",
+            "s910:auth_090948",
+            "s910:auth_091790",
+            "s910:auth_092003",
+            "s910:auth_092424",
+            "s910:auth_093478",
+            "s910:auth_093479",
+            "s910:auth_094318",
+            "s910:auth_094952",
+            "s910:auth_095377",
+            "s910:auth_095800",
+            "s910:auth_096009",
+            "s910:auth_097487",
+            "s910:auth_098967",
+            "s910:auth_099809"
+          ]
+        },
+        "180": {
+          "control": {
+            "admitted": 78,
+            "on_time_fraud": 19,
+            "on_time_false_alarm": 35,
+            "on_time_unknown": 0,
+            "late": 5,
+            "in_service_at_close": 17,
+            "waiting_at_close": 2,
+            "unused_slots": 44
+          },
+          "candidate": {
+            "admitted": 56,
+            "on_time_fraud": 20,
+            "on_time_false_alarm": 36,
+            "on_time_unknown": 0,
+            "late": 0,
+            "in_service_at_close": 0,
+            "waiting_at_close": 0,
+            "unused_slots": 66
+          },
+          "gained_ids": [
+            "s910:auth_092210"
+          ],
+          "lost_ids": [
+            "s910:auth_082928",
+            "s910:auth_085037",
+            "s910:auth_086304",
+            "s910:auth_086940",
+            "s910:auth_087146",
+            "s910:auth_087995",
+            "s910:auth_090310",
+            "s910:auth_090948",
+            "s910:auth_091790",
+            "s910:auth_092003",
+            "s910:auth_092424",
+            "s910:auth_093477",
+            "s910:auth_093478",
+            "s910:auth_093479",
+            "s910:auth_094318",
+            "s910:auth_094952",
+            "s910:auth_095377",
+            "s910:auth_095800",
+            "s910:auth_096009",
+            "s910:auth_096644",
+            "s910:auth_097487",
+            "s910:auth_098967",
+            "s910:auth_099809"
+          ]
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "0": {
+      "control": {
+        "admitted": 215,
+        "on_time_fraud": 84,
+        "on_time_false_alarm": 131,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0,
+        "unused_slots": 151
+      },
+      "candidate": {
+        "admitted": 215,
+        "on_time_fraud": 84,
+        "on_time_false_alarm": 131,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0,
+        "unused_slots": 151
+      }
+    },
+    "60": {
+      "control": {
+        "admitted": 215,
+        "on_time_fraud": 63,
+        "on_time_false_alarm": 100,
+        "on_time_unknown": 0,
+        "late": 4,
+        "in_service_at_close": 44,
+        "waiting_at_close": 4,
+        "unused_slots": 151
+      },
+      "candidate": {
+        "admitted": 166,
+        "on_time_fraud": 65,
+        "on_time_false_alarm": 101,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      }
+    },
+    "180": {
+      "control": {
+        "admitted": 215,
+        "on_time_fraud": 55,
+        "on_time_false_alarm": 92,
+        "on_time_unknown": 0,
+        "late": 12,
+        "in_service_at_close": 48,
+        "waiting_at_close": 8,
+        "unused_slots": 151
+      },
+      "candidate": {
+        "admitted": 152,
+        "on_time_fraud": 58,
+        "on_time_false_alarm": 94,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0,
+        "unused_slots": 214
+      }
+    }
+  },
+  "model_release": "hold",
+  "next_study": "uncertain service duration"
+}
