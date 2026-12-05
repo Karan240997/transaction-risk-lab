@@ -1,0 +1,955 @@
+{
+  "seed": 907,
+  "protocol": "15db1c3350f2341eb11745d6c0df596a606ddbd2",
+  "fixture_sha256": "634905dbec555e77e45f4d9cf13227501ed52db2058d0a24c65afe607ba7b03f",
+  "threshold": 0.5834505558013917,
+  "model_release": "hold",
+  "policies": {
+    "fixed_score": {
+      "overall": {
+        "n": 17500,
+        "positives": 187,
+        "negatives": 17313,
+        "unknown": 0,
+        "selected": 63,
+        "tp": 28,
+        "fp": 35,
+        "tn": 17278,
+        "fn": 159,
+        "selected_unknown": 0,
+        "fpr": 0.002021602264194536,
+        "recall": 0.1497326203208556,
+        "alerts_per_10000": 36.0
+      },
+      "daily": [
+        {
+          "day": 665,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 666,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 667,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 668,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 669,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 670,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 671,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 672,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 673,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 674,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 675,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 676,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 677,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 678,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 679,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 680,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 681,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 682,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 683,
+          "budget": 3,
+          "used": 2,
+          "unused": 1
+        },
+        {
+          "day": 684,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 685,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 686,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 687,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 688,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 689,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 690,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 691,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 692,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 693,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 694,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 695,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 696,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 697,
+          "budget": 3,
+          "used": 2,
+          "unused": 1
+        },
+        {
+          "day": 698,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 699,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        }
+      ],
+      "over_budget_days": 0,
+      "unused_slots": 59,
+      "first_change": null
+    },
+    "fixed_deadline": {
+      "overall": {
+        "n": 17500,
+        "positives": 187,
+        "negatives": 17313,
+        "unknown": 0,
+        "selected": 64,
+        "tp": 27,
+        "fp": 37,
+        "tn": 17276,
+        "fn": 160,
+        "selected_unknown": 0,
+        "fpr": 0.0021371223935770806,
+        "recall": 0.1443850267379679,
+        "alerts_per_10000": 36.57142857142857
+      },
+      "daily": [
+        {
+          "day": 665,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 666,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 667,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 668,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 669,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 670,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 671,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 672,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 673,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 674,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 675,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 676,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 677,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 678,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 679,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 680,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 681,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 682,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 683,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 684,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 685,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 686,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 687,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 688,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 689,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 690,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 691,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 692,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 693,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 694,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 695,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 696,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 697,
+          "budget": 3,
+          "used": 2,
+          "unused": 1
+        },
+        {
+          "day": 698,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 699,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        }
+      ],
+      "over_budget_days": 0,
+      "unused_slots": 58,
+      "first_change": {
+        "id": "s907:auth_082503",
+        "visible": 57456518,
+        "deadline": 57499718,
+        "fixed_dispatch": null,
+        "policy_dispatch": 57484799
+      }
+    },
+    "carry_score": {
+      "overall": {
+        "n": 17500,
+        "positives": 187,
+        "negatives": 17313,
+        "unknown": 0,
+        "selected": 66,
+        "tp": 30,
+        "fp": 36,
+        "tn": 17277,
+        "fn": 157,
+        "selected_unknown": 0,
+        "fpr": 0.0020793623288858083,
+        "recall": 0.16042780748663102,
+        "alerts_per_10000": 37.714285714285715
+      },
+      "daily": [
+        {
+          "day": 665,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 666,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 667,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 668,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 669,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 670,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 671,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 672,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 673,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 674,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 675,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 676,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 677,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 678,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 679,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 680,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 681,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 682,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 683,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 684,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 685,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 686,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 687,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 688,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 689,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 690,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 691,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 692,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 693,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 694,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 695,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 696,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 697,
+          "budget": 3,
+          "used": 2,
+          "unused": 1
+        },
+        {
+          "day": 698,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 699,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        }
+      ],
+      "over_budget_days": 0,
+      "unused_slots": 56,
+      "first_change": {
+        "id": "s907:auth_083137",
+        "visible": 57566073,
+        "deadline": 57609273,
+        "fixed_dispatch": 57585599,
+        "policy_dispatch": 57566073
+      }
+    },
+    "carry_deadline": {
+      "overall": {
+        "n": 17500,
+        "positives": 187,
+        "negatives": 17313,
+        "unknown": 0,
+        "selected": 66,
+        "tp": 29,
+        "fp": 37,
+        "tn": 17276,
+        "fn": 158,
+        "selected_unknown": 0,
+        "fpr": 0.0021371223935770806,
+        "recall": 0.15508021390374332,
+        "alerts_per_10000": 37.714285714285715
+      },
+      "daily": [
+        {
+          "day": 665,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 666,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 667,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 668,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 669,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 670,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 671,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 672,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 673,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 674,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 675,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 676,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 677,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 678,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 679,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 680,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 681,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 682,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 683,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 684,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 685,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 686,
+          "budget": 4,
+          "used": 4,
+          "unused": 0
+        },
+        {
+          "day": 687,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 688,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 689,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        },
+        {
+          "day": 690,
+          "budget": 4,
+          "used": 2,
+          "unused": 2
+        },
+        {
+          "day": 691,
+          "budget": 3,
+          "used": 1,
+          "unused": 2
+        },
+        {
+          "day": 692,
+          "budget": 4,
+          "used": 3,
+          "unused": 1
+        },
+        {
+          "day": 693,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 694,
+          "budget": 4,
+          "used": 0,
+          "unused": 4
+        },
+        {
+          "day": 695,
+          "budget": 3,
+          "used": 0,
+          "unused": 3
+        },
+        {
+          "day": 696,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 697,
+          "budget": 3,
+          "used": 2,
+          "unused": 1
+        },
+        {
+          "day": 698,
+          "budget": 4,
+          "used": 1,
+          "unused": 3
+        },
+        {
+          "day": 699,
+          "budget": 3,
+          "used": 3,
+          "unused": 0
+        }
+      ],
+      "over_budget_days": 0,
+      "unused_slots": 56,
+      "first_change": {
+        "id": "s907:auth_082503",
+        "visible": 57456518,
+        "deadline": 57499718,
+        "fixed_dispatch": null,
+        "policy_dispatch": 57484799
+      }
+    }
+  }
+}

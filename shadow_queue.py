@@ -119,13 +119,14 @@ def evaluate_scenario(rows, by_id):
     return results, decisions
 
 
-def run():
+def scored_cohort(seed):
+    """Score the ordinary evaluation days with the frozen experiment 003 model."""
     old, old_labels, _ = isolated_fixture(904,0)
     train_rows = split([a for a in old if a.ts<70*DAY],old_labels)["train"]
     train_features = features([a for a in old if a.ts<70*DAY])
     x,y = view(train_rows,train_features)
     predict = fit_graph(x,y)
-    fresh,outcomes,digest = isolated_fixture(906,500)
+    fresh,outcomes,digest = isolated_fixture(seed,500)
     fresh_features = features(fresh)
     test = [a for a in fresh if START*DAY<=a.ts<STOP*DAY]
     x = np.asarray([fresh_features[a.id] for a in test],dtype=np.float32)
@@ -133,6 +134,11 @@ def run():
     rows = [Request(a.id,a.ts,a.ts,min(a.ts+12*3600,(1+a.ts//DAY)*DAY-1),float(score),not bool(v[3]))
             for a,v,score in zip(test,x,scores,strict=True)]
     by_id = {o.id:o for o in outcomes}
+    return rows, by_id, digest
+
+
+def run():
+    rows, by_id, digest = scored_cohort(906)
     report, schedules = {}, {}
     for name in SCENARIOS:
         report[name],schedules[name] = evaluate_scenario(list(requests_for(name,rows)),by_id)

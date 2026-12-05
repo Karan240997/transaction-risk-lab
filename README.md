@@ -11,6 +11,19 @@ A synthetic authorization experiment for one decision: **which cases should a ri
 | Trade-offs, rollout, and monitoring | [Release review](docs/RELEASE-REVIEW.md) |
 | Reproduce the original model comparison | Launch the offline case desk below |
 
+## Deadline priority and unused staffing slots
+
+On fresh synthetic seed 907, each policy saw the same 17,500 authorizations, including 187 mature positives. The 35 days supplied 122 analyst slots. A slot that arrived before any eligible case could either lapse immediately or be saved until another score became visible that day. All four policies respected staffing every day.
+
+| Slot policy / priority | Reviewed | Fraud caught | False alarms | Unused slots |
+|---|---:|---:|---:|---:|
+| Fixed / score | 63 | 28 | 35 | 59 |
+| Fixed / earliest deadline | 64 | 27 | 37 | 58 |
+| Carry within day / score | 66 | 30 | 36 | 56 |
+| Carry within day / earliest deadline | 66 | 29 | 37 | 56 |
+
+Reproduce with `python staffing_study.py --output build/staffing.json` and `python -m unittest discover -s tests -p test_staffing_study.py`. [Frozen protocol](docs/EXPERIMENT-004.md) · [Daily staffing and first changed decisions](artifacts/staffing.json). The two additional frauds versus fixed score priority came with one additional false alarm. This is a single-seed shadow study with instantaneous review service and ordinary score delivery. The model release stays **HOLD**.
+
 ## Two-minute walkthrough
 
 ```sh
