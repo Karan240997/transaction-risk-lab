@@ -15,7 +15,7 @@ FIELDS = ("admitted", "on_time", "on_time_fraud", "on_time_false_alarm",
           "on_time_unknown", "late", "in_service_at_close", "waiting_at_close")
 
 
-def replay(rows, admissions, day, minutes):
+def replay(rows, admissions, day, minutes, *, realized_minutes=None):
     """Schedule without labels. An unfinished job occupies the worker until shift close."""
     if minutes < 0:
         raise ValueError("service duration must be nonnegative")
@@ -30,7 +30,10 @@ def replay(rows, admissions, day, minutes):
         if not opens <= row.arrival <= row.visible <= admitted <= row.deadline < closes:
             raise ValueError("admission outside shift or decision window")
         start = max(free_at, admitted)
-        finish = start + minutes * 60
+        duration = minutes if realized_minutes is None else realized_minutes[key]
+        if duration < 0:
+            raise ValueError("realized duration must be nonnegative")
+        finish = start + duration * 60
         if start >= closes:
             status = "waiting_at_close"
         elif finish > closes:
