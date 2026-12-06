@@ -1,0 +1,400 @@
+{
+  "protocol": "c885459a46fc8bf39686524af250abde0ac3888d",
+  "forecast_minutes": 60,
+  "cohorts": [
+    {
+      "seed": 908,
+      "attempts": 17500,
+      "mature_frauds": 208,
+      "fixture_sha256": "63b0bac2a017daa7acc590fba88e6a41e3f99c6a255a8078f256470b94cf005c",
+      "scenarios": {
+        "calibration": {
+          "control": {
+            "counts": {
+              "admitted": 70,
+              "on_time_fraud": 20,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 13,
+              "waiting_at_close": 2,
+              "unused_slots": 52
+            },
+            "minutes_per_admitted_case": {
+              "60": 70
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 55,
+              "on_time_fraud": 20,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            },
+            "minutes_per_admitted_case": {
+              "60": 55
+            }
+          }
+        },
+        "primary": {
+          "control": {
+            "counts": {
+              "admitted": 70,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 36,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 13,
+              "waiting_at_close": 1,
+              "unused_slots": 52
+            },
+            "minutes_per_admitted_case": {
+              "90": 37,
+              "30": 33
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 55,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            },
+            "minutes_per_admitted_case": {
+              "90": 29,
+              "30": 26
+            }
+          }
+        },
+        "stress": {
+          "control": {
+            "counts": {
+              "admitted": 70,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 13,
+              "waiting_at_close": 2,
+              "unused_slots": 52
+            },
+            "minutes_per_admitted_case": {
+              "120": 37,
+              "60": 33
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 55,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            },
+            "minutes_per_admitted_case": {
+              "120": 29,
+              "60": 26
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 909,
+      "attempts": 17500,
+      "mature_frauds": 219,
+      "fixture_sha256": "d95f1d0ca67dbdc665fc3aab8f8c2e1e2b9dcf1cb8d6f189c78abc4f2ffae503",
+      "scenarios": {
+        "calibration": {
+          "control": {
+            "counts": {
+              "admitted": 67,
+              "on_time_fraud": 23,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 2,
+              "in_service_at_close": 14,
+              "waiting_at_close": 1,
+              "unused_slots": 55
+            },
+            "minutes_per_admitted_case": {
+              "60": 67
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 51,
+              "on_time_fraud": 24,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            },
+            "minutes_per_admitted_case": {
+              "60": 51
+            }
+          }
+        },
+        "primary": {
+          "control": {
+            "counts": {
+              "admitted": 67,
+              "on_time_fraud": 22,
+              "on_time_false_alarm": 28,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 14,
+              "waiting_at_close": 2,
+              "unused_slots": 55
+            },
+            "minutes_per_admitted_case": {
+              "30": 38,
+              "90": 29
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 51,
+              "on_time_fraud": 23,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 1,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            },
+            "minutes_per_admitted_case": {
+              "30": 30,
+              "90": 21
+            }
+          }
+        },
+        "stress": {
+          "control": {
+            "counts": {
+              "admitted": 67,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 3,
+              "in_service_at_close": 14,
+              "waiting_at_close": 2,
+              "unused_slots": 55
+            },
+            "minutes_per_admitted_case": {
+              "60": 38,
+              "120": 29
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 51,
+              "on_time_fraud": 22,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 1,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            },
+            "minutes_per_admitted_case": {
+              "60": 30,
+              "120": 21
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 910,
+      "attempts": 17500,
+      "mature_frauds": 226,
+      "fixture_sha256": "9ed4892ccaf844318d09c881ede6378f6e5fc07066808967aab60171d13e8341",
+      "scenarios": {
+        "calibration": {
+          "control": {
+            "counts": {
+              "admitted": 78,
+              "on_time_fraud": 20,
+              "on_time_false_alarm": 38,
+              "on_time_unknown": 0,
+              "late": 2,
+              "in_service_at_close": 17,
+              "waiting_at_close": 1,
+              "unused_slots": 44
+            },
+            "minutes_per_admitted_case": {
+              "60": 78
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 39,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            },
+            "minutes_per_admitted_case": {
+              "60": 60
+            }
+          }
+        },
+        "primary": {
+          "control": {
+            "counts": {
+              "admitted": 78,
+              "on_time_fraud": 20,
+              "on_time_false_alarm": 38,
+              "on_time_unknown": 0,
+              "late": 2,
+              "in_service_at_close": 17,
+              "waiting_at_close": 1,
+              "unused_slots": 44
+            },
+            "minutes_per_admitted_case": {
+              "90": 38,
+              "30": 40
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 39,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            },
+            "minutes_per_admitted_case": {
+              "90": 29,
+              "30": 31
+            }
+          }
+        },
+        "stress": {
+          "control": {
+            "counts": {
+              "admitted": 78,
+              "on_time_fraud": 20,
+              "on_time_false_alarm": 37,
+              "on_time_unknown": 0,
+              "late": 3,
+              "in_service_at_close": 17,
+              "waiting_at_close": 1,
+              "unused_slots": 44
+            },
+            "minutes_per_admitted_case": {
+              "120": 38,
+              "60": 40
+            }
+          },
+          "candidate": {
+            "counts": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 38,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            },
+            "minutes_per_admitted_case": {
+              "120": 29,
+              "60": 31
+            }
+          }
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "calibration": {
+      "control": {
+        "admitted": 215,
+        "on_time_fraud": 63,
+        "on_time_false_alarm": 100,
+        "on_time_unknown": 0,
+        "late": 4,
+        "in_service_at_close": 44,
+        "waiting_at_close": 4,
+        "unused_slots": 151
+      },
+      "candidate": {
+        "admitted": 166,
+        "on_time_fraud": 65,
+        "on_time_false_alarm": 101,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      }
+    },
+    "primary": {
+      "control": {
+        "admitted": 215,
+        "on_time_fraud": 61,
+        "on_time_false_alarm": 102,
+        "on_time_unknown": 0,
+        "late": 4,
+        "in_service_at_close": 44,
+        "waiting_at_close": 4,
+        "unused_slots": 151
+      },
+      "candidate": {
+        "admitted": 166,
+        "on_time_fraud": 63,
+        "on_time_false_alarm": 101,
+        "on_time_unknown": 0,
+        "late": 1,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      }
+    },
+    "stress": {
+      "control": {
+        "admitted": 215,
+        "on_time_fraud": 60,
+        "on_time_false_alarm": 99,
+        "on_time_unknown": 0,
+        "late": 7,
+        "in_service_at_close": 44,
+        "waiting_at_close": 5,
+        "unused_slots": 151
+      },
+      "candidate": {
+        "admitted": 166,
+        "on_time_fraud": 62,
+        "on_time_false_alarm": 100,
+        "on_time_unknown": 0,
+        "late": 3,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      }
+    }
+  },
+  "next_study": "observed workload feedback",
+  "model_release": "hold"
+}

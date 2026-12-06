@@ -145,3 +145,17 @@ Run `python feasible_admission.py` to replay the frozen carryover admissions aga
 At an assumed 60 minutes per case, three previously studied synthetic cohorts contained 52,500 attempts and 653 mature frauds. The control admitted 215 cases: 163 finished on time, four finished late, and 48 were unfinished at midnight. The candidate admitted 166 and finished all 166 on time. On-time fraud reviews increased from 63 to 65, and on-time false alarms from 100 to 101. The candidate admitted two different case IDs and excluded 51 control admissions. It used 49 fewer slots. The slot budget and score threshold were identical.
 
 The known-duration feasibility check accounts for the absence of late candidate completions. The final slot opens one second before midnight. The next experiment varies the difference between expected and actual service times. The underlying model release stays on hold. See the [prospective protocol](docs/EXPERIMENT-007.md) and the [per-cohort scorecard and changed case IDs](artifacts/feasible-admission.json).
+
+## When review duration is uncertain
+
+The [duration uncertainty study](docs/EXPERIMENT-008.md) freezes admission at a 60-minute forecast and pairs each synthetic case with the same realized duration under both policies. On the same 52,500 attempts as the previous study, the deadline-aware candidate used 166 slots and carryover used 215.
+
+| Realized minutes per case | Candidate on-time fraud / false alarms | Carryover on-time fraud / false alarms | Candidate late / unfinished at close |
+| --- | --- | --- | --- |
+| 60 | 65 / 101 | 63 / 100 | 0 / 0 |
+| 30 or 90 | 63 / 101 | 61 / 102 | 1 / 1 |
+| 60 or 120 | 62 / 100 | 60 / 99 | 3 / 1 |
+
+With 30- or 90-minute reviews, two candidate admissions missed their deadlines. The next study will test whether incorporating actual completions into scheduling improves the decision. The assigned durations are synthetic and all three cohorts were previously studied. The model release remains on hold.
+
+Run `python duration_uncertainty.py` and compare `build/duration-uncertainty.json` with the [frozen scorecard](artifacts/duration-uncertainty.json).
