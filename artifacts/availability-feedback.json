@@ -1,0 +1,355 @@
+{
+  "protocol": "b30c00679c7d66dd8ae757cafbab12d3380e8566",
+  "forecast_minutes": 60,
+  "cohorts": [
+    {
+      "seed": 908,
+      "attempts": 17500,
+      "mature_frauds": 208,
+      "fixture_sha256": "63b0bac2a017daa7acc590fba88e6a41e3f99c6a255a8078f256470b94cf005c",
+      "scenarios": {
+        "calibration": {
+          "counts": {
+            "forecast": {
+              "admitted": 55,
+              "on_time_fraud": 20,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            },
+            "feedback": {
+              "admitted": 55,
+              "on_time_fraud": 20,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            }
+          },
+          "first_change": {
+            "day": 692,
+            "id": "s908:auth_096430",
+            "forecast": 59863104,
+            "feedback": 59866531
+          }
+        },
+        "primary": {
+          "counts": {
+            "forecast": {
+              "admitted": 55,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            },
+            "feedback": {
+              "admitted": 55,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            }
+          },
+          "first_change": {
+            "day": 692,
+            "id": "s908:auth_096430",
+            "forecast": 59863104,
+            "feedback": 59864731
+          }
+        },
+        "stress": {
+          "counts": {
+            "forecast": {
+              "admitted": 55,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            },
+            "feedback": {
+              "admitted": 55,
+              "on_time_fraud": 19,
+              "on_time_false_alarm": 35,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 67
+            }
+          },
+          "first_change": {
+            "day": 684,
+            "id": "s908:auth_092213",
+            "forecast": 59140799,
+            "feedback": 59141433
+          }
+        }
+      }
+    },
+    {
+      "seed": 909,
+      "attempts": 17500,
+      "mature_frauds": 219,
+      "fixture_sha256": "d95f1d0ca67dbdc665fc3aab8f8c2e1e2b9dcf1cb8d6f189c78abc4f2ffae503",
+      "scenarios": {
+        "calibration": {
+          "counts": {
+            "forecast": {
+              "admitted": 51,
+              "on_time_fraud": 24,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            },
+            "feedback": {
+              "admitted": 51,
+              "on_time_fraud": 25,
+              "on_time_false_alarm": 26,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            }
+          },
+          "first_change": {
+            "day": 694,
+            "id": "s909:auth_097275",
+            "forecast": 60009120,
+            "feedback": null
+          }
+        },
+        "primary": {
+          "counts": {
+            "forecast": {
+              "admitted": 51,
+              "on_time_fraud": 23,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 1,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            },
+            "feedback": {
+              "admitted": 51,
+              "on_time_fraud": 24,
+              "on_time_false_alarm": 26,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 1,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            }
+          },
+          "first_change": {
+            "day": 694,
+            "id": "s909:auth_097275",
+            "forecast": 60009120,
+            "feedback": null
+          }
+        },
+        "stress": {
+          "counts": {
+            "forecast": {
+              "admitted": 51,
+              "on_time_fraud": 22,
+              "on_time_false_alarm": 27,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 1,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            },
+            "feedback": {
+              "admitted": 51,
+              "on_time_fraud": 23,
+              "on_time_false_alarm": 26,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 1,
+              "waiting_at_close": 0,
+              "unused_slots": 71
+            }
+          },
+          "first_change": {
+            "day": 694,
+            "id": "s909:auth_097275",
+            "forecast": 60009120,
+            "feedback": null
+          }
+        }
+      }
+    },
+    {
+      "seed": 910,
+      "attempts": 17500,
+      "mature_frauds": 226,
+      "fixture_sha256": "9ed4892ccaf844318d09c881ede6378f6e5fc07066808967aab60171d13e8341",
+      "scenarios": {
+        "calibration": {
+          "counts": {
+            "forecast": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 39,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            },
+            "feedback": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 39,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            }
+          },
+          "first_change": null
+        },
+        "primary": {
+          "counts": {
+            "forecast": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 39,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            },
+            "feedback": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 39,
+              "on_time_unknown": 0,
+              "late": 0,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            }
+          },
+          "first_change": null
+        },
+        "stress": {
+          "counts": {
+            "forecast": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 38,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            },
+            "feedback": {
+              "admitted": 60,
+              "on_time_fraud": 21,
+              "on_time_false_alarm": 38,
+              "on_time_unknown": 0,
+              "late": 1,
+              "in_service_at_close": 0,
+              "waiting_at_close": 0,
+              "unused_slots": 62
+            }
+          },
+          "first_change": null
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "calibration": {
+      "forecast": {
+        "admitted": 166,
+        "on_time_fraud": 65,
+        "on_time_false_alarm": 101,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      },
+      "feedback": {
+        "admitted": 166,
+        "on_time_fraud": 66,
+        "on_time_false_alarm": 100,
+        "on_time_unknown": 0,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      }
+    },
+    "primary": {
+      "forecast": {
+        "admitted": 166,
+        "on_time_fraud": 63,
+        "on_time_false_alarm": 101,
+        "on_time_unknown": 0,
+        "late": 1,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      },
+      "feedback": {
+        "admitted": 166,
+        "on_time_fraud": 64,
+        "on_time_false_alarm": 100,
+        "on_time_unknown": 0,
+        "late": 1,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      }
+    },
+    "stress": {
+      "forecast": {
+        "admitted": 166,
+        "on_time_fraud": 62,
+        "on_time_false_alarm": 100,
+        "on_time_unknown": 0,
+        "late": 3,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      },
+      "feedback": {
+        "admitted": 166,
+        "on_time_fraud": 63,
+        "on_time_false_alarm": 99,
+        "on_time_unknown": 0,
+        "late": 3,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0,
+        "unused_slots": 200
+      }
+    }
+  },
+  "next_study": "retain forecast baseline",
+  "model_release": "hold"
+}

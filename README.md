@@ -159,3 +159,9 @@ The [duration uncertainty study](docs/EXPERIMENT-008.md) freezes admission at a 
 With 30- or 90-minute reviews, two candidate admissions missed their deadlines. The next study will test whether incorporating actual completions into scheduling improves the decision. The assigned durations are synthetic and all three cohorts were previously studied. The model release remains on hold.
 
 Run `python duration_uncertainty.py` and compare `build/duration-uncertainty.json` with the [frozen scorecard](artifacts/duration-uncertainty.json).
+
+### Scheduling with observed reviewer availability
+
+[Experiment 009](docs/EXPERIMENT-009.md) starts a case only when the reviewer is idle, using completions to reconsider cases that have become visible. At the fixed 60-minute forecast and simulated 30/90-minute service times, the feedback policy completed 64 fraud reviews and 100 false alarms on time. Forecast-based admission completed 63 and 101. Each policy admitted 166 cases, finished one late and left one unfinished across 52,500 synthetic attempts. In the 60/120-minute stress test, each policy missed four on-time completions. The primary decision rule required fewer misses, so the forecast baseline remains the reference and the model stays on hold.
+
+Run `python availability_feedback.py` and compare `build/availability-feedback.json` to the [frozen scorecard](artifacts/availability-feedback.json). It contains the first changed decision in each scenario and cohort. All three cohorts were previously studied. These synthetic service times assume a single reviewer and immediate completion signals.
