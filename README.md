@@ -181,3 +181,13 @@ Generate the [scorecard](artifacts/fresh-shift-audit.json) with `python fresh_sh
 The cutoff flagged no requests among 7,210 with no previously visible account history. Those requests included 24 frauds spread across 11 seeds, below the prespecified 30-positive minimum. Every seed had zero cold true positives, so every defined whole-cohort bootstrap resample also had zero recall. Its empirical interval of [0, 0] cannot bound recall in an unseen population.
 
 Run `python cohort_replication.py`, then `cmp artifacts/cohort-replication.json build/cohort-replication.json`. The [scorecard](artifacts/cohort-replication.json) lists each fixture digest and each cold and established confusion matrix before the pooled results. The model and cutoff were trained and selected on earlier data. This study uses the same synthetic generator throughout.
+
+### Cold-start fallback with a separate review budget
+
+[Experiment 012](docs/EXPERIMENT-012.md) fixed a five-per-10,000 additional alert budget and 24 new independent synthetic seeds before evaluation. Using only the development validation window, the policy selected a strict amount cutoff of 21,846 minor units for requests without visible account history that the graph model would otherwise pass. Eight of 17,500 development attempts qualified.
+
+Across 420,000 mature synthetic holdout attempts, 10,716 were cold and 31 of those were frauds. The fallback caught two additional frauds and flagged 232 additional legitimate attempts. Cold recall rose from 0/31 to 2/31 (6.45%). The descriptive 95% seed-bootstrap interval for the gain spans 0–18.18 percentage points. Nineteen seeds contained a cold fraud.
+
+The 234 extra alerts amounted to 5.57 per 10,000 overall. Eighteen seeds exceeded the separate five-alert limit. Nine exceeded a combined global limit, compared with two for the graph-only baseline. A development-calibrated amount threshold does not guarantee a future workload cap. Keep both the fallback and model on hold.
+
+Run `python cold_fallback.py` and compare `build/cold-fallback.json` against the [published scorecard](artifacts/cold-fallback.json). It includes calibration, both policies' per-seed counts, fixture digests and all failed seeds. Historical experiments, including failures on seeds 905, 933 and 936, remain separate. This offline test measures alert demand with one synthetic generator.

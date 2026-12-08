@@ -126,9 +126,9 @@ def fit_frozen_model(old, old_labels):
     return fit_graph(x,y)
 
 
-def score_requests(fresh, predict):
+def score_requests(fresh, predict, *, start_day=START, stop_day=STOP):
     fresh_features = features(fresh)
-    test = [a for a in fresh if START*DAY<=a.ts<STOP*DAY]
+    test = [a for a in fresh if start_day*DAY<=a.ts<stop_day*DAY]
     x = np.asarray([fresh_features[a.id] for a in test],dtype=np.float32)
     scores = predict(x)
     rows = [Request(a.id,a.ts,a.ts,min(a.ts+12*3600,(1+a.ts//DAY)*DAY-1),float(score),not bool(v[3]))
