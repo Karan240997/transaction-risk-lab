@@ -1,0 +1,271 @@
+{
+  "protocol": "9e069025431f6f7acaf8a131604acaa0f614928f",
+  "seed": 921,
+  "fixture_sha256": "46b8bb985ea673abbe4c8769a9a452fa5281820257bec0f257687fe8d02496c3",
+  "development_overlap": {
+    "id": 0,
+    "account": 0,
+    "device": 0,
+    "merchant": 0
+  },
+  "threshold": 0.5834505558013917,
+  "mature_as_of_day": 735,
+  "scenarios": {
+    "ordinary": {
+      "raw_cutoff": {
+        "n": 17500,
+        "positives": 198,
+        "negatives": 17302,
+        "unknown": 0,
+        "selected": 102,
+        "tp": 40,
+        "fp": 62,
+        "tn": 17240,
+        "fn": 158,
+        "selected_unknown": 0,
+        "fpr": 0.0035834007629175816,
+        "recall": 0.20202020202020202,
+        "alerts_per_10000": 58.285714285714285
+      },
+      "account_bootstrap": {
+        "repeat_count": 200,
+        "unique_accounts": 3853,
+        "recall_95_interval": [
+          0.14583333333333334,
+          0.26221517733306915
+        ],
+        "fpr_95_interval": [
+          0.0026046787368215205,
+          0.004811005229051649
+        ]
+      },
+      "raw_by_account": {
+        "cold": {
+          "n": 459,
+          "positives": 2,
+          "negatives": 457,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 457,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        },
+        "established": {
+          "n": 17041,
+          "positives": 196,
+          "negatives": 16845,
+          "unknown": 0,
+          "selected": 102,
+          "tp": 40,
+          "fp": 62,
+          "tn": 16783,
+          "fn": 156,
+          "selected_unknown": 0,
+          "fpr": 0.0036806173938854258,
+          "recall": 0.20408163265306123,
+          "alerts_per_10000": 59.85564227451441
+        }
+      },
+      "forecast_admissions": {
+        "n": 17500,
+        "positives": 198,
+        "negatives": 17302,
+        "unknown": 0,
+        "selected": 47,
+        "tp": 18,
+        "fp": 29,
+        "tn": 17273,
+        "fn": 180,
+        "selected_unknown": 0,
+        "fpr": 0.0016761068084614496,
+        "recall": 0.09090909090909091,
+        "alerts_per_10000": 26.857142857142858
+      },
+      "completion": {
+        "on_time_fraud": 18,
+        "on_time_false_alarm": 28,
+        "late": 0,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0
+      },
+      "daily_budget_breaches": 0,
+      "meets_limits": true
+    },
+    "release_burst": {
+      "raw_cutoff": {
+        "n": 17500,
+        "positives": 198,
+        "negatives": 17302,
+        "unknown": 0,
+        "selected": 102,
+        "tp": 40,
+        "fp": 62,
+        "tn": 17240,
+        "fn": 158,
+        "selected_unknown": 0,
+        "fpr": 0.0035834007629175816,
+        "recall": 0.20202020202020202,
+        "alerts_per_10000": 58.285714285714285
+      },
+      "account_bootstrap": {
+        "repeat_count": 200,
+        "unique_accounts": 3853,
+        "recall_95_interval": [
+          0.14583333333333334,
+          0.26221517733306915
+        ],
+        "fpr_95_interval": [
+          0.0026046787368215205,
+          0.004811005229051649
+        ]
+      },
+      "raw_by_account": {
+        "cold": {
+          "n": 459,
+          "positives": 2,
+          "negatives": 457,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 457,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        },
+        "established": {
+          "n": 17041,
+          "positives": 196,
+          "negatives": 16845,
+          "unknown": 0,
+          "selected": 102,
+          "tp": 40,
+          "fp": 62,
+          "tn": 16783,
+          "fn": 156,
+          "selected_unknown": 0,
+          "fpr": 0.0036806173938854258,
+          "recall": 0.20408163265306123,
+          "alerts_per_10000": 59.85564227451441
+        }
+      },
+      "forecast_admissions": {
+        "n": 17500,
+        "positives": 198,
+        "negatives": 17302,
+        "unknown": 0,
+        "selected": 47,
+        "tp": 18,
+        "fp": 29,
+        "tn": 17273,
+        "fn": 180,
+        "selected_unknown": 0,
+        "fpr": 0.0016761068084614496,
+        "recall": 0.09090909090909091,
+        "alerts_per_10000": 26.857142857142858
+      },
+      "completion": {
+        "on_time_fraud": 18,
+        "on_time_false_alarm": 28,
+        "late": 0,
+        "in_service_at_close": 1,
+        "waiting_at_close": 0
+      },
+      "daily_budget_breaches": 0,
+      "meets_limits": true
+    },
+    "cold_start_mix": {
+      "raw_cutoff": {
+        "n": 6224,
+        "positives": 77,
+        "negatives": 6147,
+        "unknown": 0,
+        "selected": 37,
+        "tp": 18,
+        "fp": 19,
+        "tn": 6128,
+        "fn": 59,
+        "selected_unknown": 0,
+        "fpr": 0.003090938669269562,
+        "recall": 0.23376623376623376,
+        "alerts_per_10000": 59.447300771208226
+      },
+      "account_bootstrap": {
+        "repeat_count": 200,
+        "unique_accounts": 3153,
+        "recall_95_interval": [
+          0.13530505952380953,
+          0.33747472194135497
+        ],
+        "fpr_95_interval": [
+          0.0014503262070002568,
+          0.0047800970043835565
+        ]
+      },
+      "raw_by_account": {
+        "cold": {
+          "n": 459,
+          "positives": 2,
+          "negatives": 457,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 457,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        },
+        "established": {
+          "n": 5765,
+          "positives": 75,
+          "negatives": 5690,
+          "unknown": 0,
+          "selected": 37,
+          "tp": 18,
+          "fp": 19,
+          "tn": 5671,
+          "fn": 57,
+          "selected_unknown": 0,
+          "fpr": 0.0033391915641476275,
+          "recall": 0.24,
+          "alerts_per_10000": 64.18039895923677
+        }
+      },
+      "forecast_admissions": {
+        "n": 6224,
+        "positives": 77,
+        "negatives": 6147,
+        "unknown": 0,
+        "selected": 28,
+        "tp": 13,
+        "fp": 15,
+        "tn": 6132,
+        "fn": 64,
+        "selected_unknown": 0,
+        "fpr": 0.002440214738897023,
+        "recall": 0.16883116883116883,
+        "alerts_per_10000": 44.987146529562985
+      },
+      "completion": {
+        "on_time_fraud": 13,
+        "on_time_false_alarm": 15,
+        "late": 0,
+        "in_service_at_close": 0,
+        "waiting_at_close": 0
+      },
+      "daily_budget_breaches": 0,
+      "meets_limits": true
+    }
+  },
+  "decision": "replicate"
+}
