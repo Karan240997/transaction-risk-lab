@@ -1,0 +1,1818 @@
+{
+  "protocol": "4d7797bd7acf908ef888b32902c7a0f42b7e474f",
+  "graph_cutoff": 0.5834505558013917,
+  "development_sha256": "303c00e1a888bd50be393eb945a9c57f4727ff0b68d93d24effa77fdc92cd11a",
+  "calibration": {
+    "attempts": 17500,
+    "eligible": 457,
+    "budget": 8,
+    "amount_cutoff_minor": 21846,
+    "selected": 8
+  },
+  "cohorts": [
+    {
+      "seed": 961,
+      "fixture_sha256": "f2f1c2a3e2254710cd9b0f10b7e6b1dd3e975180f228b4e3beeb55989d7e5ec9",
+      "entity_offset": 31000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 211,
+          "negatives": 17289,
+          "unknown": 0,
+          "selected": 130,
+          "tp": 42,
+          "fp": 88,
+          "tn": 17201,
+          "fn": 169,
+          "selected_unknown": 0,
+          "fpr": 0.005089941581352305,
+          "recall": 0.1990521327014218,
+          "alerts_per_10000": 74.28571428571429
+        },
+        "cold": {
+          "n": 441,
+          "positives": 0,
+          "negatives": 441,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 441,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": null,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 211,
+          "negatives": 17289,
+          "unknown": 0,
+          "selected": 136,
+          "tp": 42,
+          "fp": 94,
+          "tn": 17195,
+          "fn": 169,
+          "selected_unknown": 0,
+          "fpr": 0.0054369830528081435,
+          "recall": 0.1990521327014218,
+          "alerts_per_10000": 77.71428571428571
+        },
+        "cold": {
+          "n": 441,
+          "positives": 0,
+          "negatives": 441,
+          "unknown": 0,
+          "selected": 6,
+          "tp": 0,
+          "fp": 6,
+          "tn": 435,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.013605442176870748,
+          "recall": null,
+          "alerts_per_10000": 136.05442176870747
+        }
+      },
+      "added": 6,
+      "added_per_10000": 3.4285714285714284
+    },
+    {
+      "seed": 962,
+      "fixture_sha256": "5bd1499c25db214e34b1e6dee8af1e9d16240f1a2056e735d197614df5962b89",
+      "entity_offset": 32000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 220,
+          "negatives": 17280,
+          "unknown": 0,
+          "selected": 127,
+          "tp": 43,
+          "fp": 84,
+          "tn": 17196,
+          "fn": 177,
+          "selected_unknown": 0,
+          "fpr": 0.004861111111111111,
+          "recall": 0.19545454545454546,
+          "alerts_per_10000": 72.57142857142857
+        },
+        "cold": {
+          "n": 454,
+          "positives": 0,
+          "negatives": 454,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 454,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": null,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 220,
+          "negatives": 17280,
+          "unknown": 0,
+          "selected": 132,
+          "tp": 43,
+          "fp": 89,
+          "tn": 17191,
+          "fn": 177,
+          "selected_unknown": 0,
+          "fpr": 0.005150462962962963,
+          "recall": 0.19545454545454546,
+          "alerts_per_10000": 75.42857142857143
+        },
+        "cold": {
+          "n": 454,
+          "positives": 0,
+          "negatives": 454,
+          "unknown": 0,
+          "selected": 5,
+          "tp": 0,
+          "fp": 5,
+          "tn": 449,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.011013215859030838,
+          "recall": null,
+          "alerts_per_10000": 110.13215859030836
+        }
+      },
+      "added": 5,
+      "added_per_10000": 2.857142857142857
+    },
+    {
+      "seed": 963,
+      "fixture_sha256": "857818d5268f849442f1de1266f24e8c5cce2308568c1b602d272793cc22d78f",
+      "entity_offset": 33000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 197,
+          "negatives": 17303,
+          "unknown": 0,
+          "selected": 122,
+          "tp": 37,
+          "fp": 85,
+          "tn": 17218,
+          "fn": 160,
+          "selected_unknown": 0,
+          "fpr": 0.004912442928971855,
+          "recall": 0.18781725888324874,
+          "alerts_per_10000": 69.71428571428571
+        },
+        "cold": {
+          "n": 445,
+          "positives": 1,
+          "negatives": 444,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 444,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 197,
+          "negatives": 17303,
+          "unknown": 0,
+          "selected": 131,
+          "tp": 38,
+          "fp": 93,
+          "tn": 17210,
+          "fn": 159,
+          "selected_unknown": 0,
+          "fpr": 0.005374790498757441,
+          "recall": 0.19289340101522842,
+          "alerts_per_10000": 74.85714285714286
+        },
+        "cold": {
+          "n": 445,
+          "positives": 1,
+          "negatives": 444,
+          "unknown": 0,
+          "selected": 9,
+          "tp": 1,
+          "fp": 8,
+          "tn": 436,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.018018018018018018,
+          "recall": 1.0,
+          "alerts_per_10000": 202.24719101123594
+        }
+      },
+      "added": 9,
+      "added_per_10000": 5.142857142857143
+    },
+    {
+      "seed": 964,
+      "fixture_sha256": "bfa909f07fa5ae93df03341183a0396830f4e6d2b0687eaf36bfc7c148131527",
+      "entity_offset": 34000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 189,
+          "negatives": 17311,
+          "unknown": 0,
+          "selected": 115,
+          "tp": 39,
+          "fp": 76,
+          "tn": 17235,
+          "fn": 150,
+          "selected_unknown": 0,
+          "fpr": 0.004390272081335567,
+          "recall": 0.20634920634920634,
+          "alerts_per_10000": 65.71428571428571
+        },
+        "cold": {
+          "n": 448,
+          "positives": 2,
+          "negatives": 446,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 446,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 189,
+          "negatives": 17311,
+          "unknown": 0,
+          "selected": 124,
+          "tp": 39,
+          "fp": 85,
+          "tn": 17226,
+          "fn": 150,
+          "selected_unknown": 0,
+          "fpr": 0.004910172722546358,
+          "recall": 0.20634920634920634,
+          "alerts_per_10000": 70.85714285714286
+        },
+        "cold": {
+          "n": 448,
+          "positives": 2,
+          "negatives": 446,
+          "unknown": 0,
+          "selected": 9,
+          "tp": 0,
+          "fp": 9,
+          "tn": 437,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.020179372197309416,
+          "recall": 0.0,
+          "alerts_per_10000": 200.89285714285714
+        }
+      },
+      "added": 9,
+      "added_per_10000": 5.142857142857143
+    },
+    {
+      "seed": 965,
+      "fixture_sha256": "79305d6783020936939704ebb75a83ad8cac90b8ac18c309579b987d536fded3",
+      "entity_offset": 35000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 189,
+          "negatives": 17311,
+          "unknown": 0,
+          "selected": 98,
+          "tp": 30,
+          "fp": 68,
+          "tn": 17243,
+          "fn": 159,
+          "selected_unknown": 0,
+          "fpr": 0.003928138178037086,
+          "recall": 0.15873015873015872,
+          "alerts_per_10000": 56.0
+        },
+        "cold": {
+          "n": 455,
+          "positives": 3,
+          "negatives": 452,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 452,
+          "fn": 3,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 189,
+          "negatives": 17311,
+          "unknown": 0,
+          "selected": 105,
+          "tp": 30,
+          "fp": 75,
+          "tn": 17236,
+          "fn": 159,
+          "selected_unknown": 0,
+          "fpr": 0.004332505343423257,
+          "recall": 0.15873015873015872,
+          "alerts_per_10000": 60.0
+        },
+        "cold": {
+          "n": 455,
+          "positives": 3,
+          "negatives": 452,
+          "unknown": 0,
+          "selected": 7,
+          "tp": 0,
+          "fp": 7,
+          "tn": 445,
+          "fn": 3,
+          "selected_unknown": 0,
+          "fpr": 0.015486725663716814,
+          "recall": 0.0,
+          "alerts_per_10000": 153.84615384615384
+        }
+      },
+      "added": 7,
+      "added_per_10000": 4.0
+    },
+    {
+      "seed": 966,
+      "fixture_sha256": "a92db4225c1c238ec3f6c9c6beb6a0396f118fcf8b277312732158953d4242fe",
+      "entity_offset": 36000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 202,
+          "negatives": 17298,
+          "unknown": 0,
+          "selected": 96,
+          "tp": 34,
+          "fp": 62,
+          "tn": 17236,
+          "fn": 168,
+          "selected_unknown": 0,
+          "fpr": 0.0035842293906810036,
+          "recall": 0.16831683168316833,
+          "alerts_per_10000": 54.857142857142854
+        },
+        "cold": {
+          "n": 435,
+          "positives": 1,
+          "negatives": 434,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 434,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 202,
+          "negatives": 17298,
+          "unknown": 0,
+          "selected": 106,
+          "tp": 34,
+          "fp": 72,
+          "tn": 17226,
+          "fn": 168,
+          "selected_unknown": 0,
+          "fpr": 0.004162330905306972,
+          "recall": 0.16831683168316833,
+          "alerts_per_10000": 60.57142857142857
+        },
+        "cold": {
+          "n": 435,
+          "positives": 1,
+          "negatives": 434,
+          "unknown": 0,
+          "selected": 10,
+          "tp": 0,
+          "fp": 10,
+          "tn": 424,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.02304147465437788,
+          "recall": 0.0,
+          "alerts_per_10000": 229.88505747126436
+        }
+      },
+      "added": 10,
+      "added_per_10000": 5.714285714285714
+    },
+    {
+      "seed": 967,
+      "fixture_sha256": "ecceef26791143539feb9a8d363b8389b46d660de3376a9c44811d514cedfa50",
+      "entity_offset": 37000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 207,
+          "negatives": 17293,
+          "unknown": 0,
+          "selected": 105,
+          "tp": 37,
+          "fp": 68,
+          "tn": 17225,
+          "fn": 170,
+          "selected_unknown": 0,
+          "fpr": 0.003932226912623605,
+          "recall": 0.178743961352657,
+          "alerts_per_10000": 60.0
+        },
+        "cold": {
+          "n": 447,
+          "positives": 1,
+          "negatives": 446,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 446,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 207,
+          "negatives": 17293,
+          "unknown": 0,
+          "selected": 115,
+          "tp": 37,
+          "fp": 78,
+          "tn": 17215,
+          "fn": 170,
+          "selected_unknown": 0,
+          "fpr": 0.004510495576244724,
+          "recall": 0.178743961352657,
+          "alerts_per_10000": 65.71428571428571
+        },
+        "cold": {
+          "n": 447,
+          "positives": 1,
+          "negatives": 446,
+          "unknown": 0,
+          "selected": 10,
+          "tp": 0,
+          "fp": 10,
+          "tn": 436,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.02242152466367713,
+          "recall": 0.0,
+          "alerts_per_10000": 223.71364653243847
+        }
+      },
+      "added": 10,
+      "added_per_10000": 5.714285714285714
+    },
+    {
+      "seed": 968,
+      "fixture_sha256": "a99c4ff8fe41a532f88433bc7dbc17680d24b7e4bc7648b96ac63e1cfaedd3b5",
+      "entity_offset": 38000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 193,
+          "negatives": 17307,
+          "unknown": 0,
+          "selected": 121,
+          "tp": 42,
+          "fp": 79,
+          "tn": 17228,
+          "fn": 151,
+          "selected_unknown": 0,
+          "fpr": 0.004564627029525626,
+          "recall": 0.21761658031088082,
+          "alerts_per_10000": 69.14285714285714
+        },
+        "cold": {
+          "n": 450,
+          "positives": 1,
+          "negatives": 449,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 449,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 193,
+          "negatives": 17307,
+          "unknown": 0,
+          "selected": 134,
+          "tp": 42,
+          "fp": 92,
+          "tn": 17215,
+          "fn": 151,
+          "selected_unknown": 0,
+          "fpr": 0.005315768186283007,
+          "recall": 0.21761658031088082,
+          "alerts_per_10000": 76.57142857142857
+        },
+        "cold": {
+          "n": 450,
+          "positives": 1,
+          "negatives": 449,
+          "unknown": 0,
+          "selected": 13,
+          "tp": 0,
+          "fp": 13,
+          "tn": 436,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.028953229398663696,
+          "recall": 0.0,
+          "alerts_per_10000": 288.8888888888889
+        }
+      },
+      "added": 13,
+      "added_per_10000": 7.428571428571429
+    },
+    {
+      "seed": 969,
+      "fixture_sha256": "06e9bc0860c6558f9eeb84f545c162c64fee55c5ecdbe667d8783b873518844f",
+      "entity_offset": 39000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 101,
+          "tp": 36,
+          "fp": 65,
+          "tn": 17243,
+          "fn": 156,
+          "selected_unknown": 0,
+          "fpr": 0.0037554887913103766,
+          "recall": 0.1875,
+          "alerts_per_10000": 57.714285714285715
+        },
+        "cold": {
+          "n": 440,
+          "positives": 0,
+          "negatives": 440,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 440,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": null,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 192,
+          "negatives": 17308,
+          "unknown": 0,
+          "selected": 109,
+          "tp": 36,
+          "fp": 73,
+          "tn": 17235,
+          "fn": 156,
+          "selected_unknown": 0,
+          "fpr": 0.004217702796394731,
+          "recall": 0.1875,
+          "alerts_per_10000": 62.285714285714285
+        },
+        "cold": {
+          "n": 440,
+          "positives": 0,
+          "negatives": 440,
+          "unknown": 0,
+          "selected": 8,
+          "tp": 0,
+          "fp": 8,
+          "tn": 432,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.01818181818181818,
+          "recall": null,
+          "alerts_per_10000": 181.8181818181818
+        }
+      },
+      "added": 8,
+      "added_per_10000": 4.571428571428571
+    },
+    {
+      "seed": 970,
+      "fixture_sha256": "29f7a35f197d9829c8660f01fffb0f1892cef51e1493afdfa4fa3c59816e0fa6",
+      "entity_offset": 40000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 200,
+          "negatives": 17300,
+          "unknown": 0,
+          "selected": 139,
+          "tp": 47,
+          "fp": 92,
+          "tn": 17208,
+          "fn": 153,
+          "selected_unknown": 0,
+          "fpr": 0.005317919075144509,
+          "recall": 0.235,
+          "alerts_per_10000": 79.42857142857143
+        },
+        "cold": {
+          "n": 443,
+          "positives": 2,
+          "negatives": 441,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 441,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 200,
+          "negatives": 17300,
+          "unknown": 0,
+          "selected": 152,
+          "tp": 47,
+          "fp": 105,
+          "tn": 17195,
+          "fn": 153,
+          "selected_unknown": 0,
+          "fpr": 0.0060693641618497106,
+          "recall": 0.235,
+          "alerts_per_10000": 86.85714285714286
+        },
+        "cold": {
+          "n": 443,
+          "positives": 2,
+          "negatives": 441,
+          "unknown": 0,
+          "selected": 13,
+          "tp": 0,
+          "fp": 13,
+          "tn": 428,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.02947845804988662,
+          "recall": 0.0,
+          "alerts_per_10000": 293.4537246049661
+        }
+      },
+      "added": 13,
+      "added_per_10000": 7.428571428571429
+    },
+    {
+      "seed": 971,
+      "fixture_sha256": "37587d96559b65efd51cbf5fe1ecfb882d2091b940d5e2c7b9268162328ad019",
+      "entity_offset": 41000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 184,
+          "negatives": 17316,
+          "unknown": 0,
+          "selected": 107,
+          "tp": 40,
+          "fp": 67,
+          "tn": 17249,
+          "fn": 144,
+          "selected_unknown": 0,
+          "fpr": 0.0038692538692538694,
+          "recall": 0.21739130434782608,
+          "alerts_per_10000": 61.142857142857146
+        },
+        "cold": {
+          "n": 453,
+          "positives": 2,
+          "negatives": 451,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 451,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 184,
+          "negatives": 17316,
+          "unknown": 0,
+          "selected": 116,
+          "tp": 40,
+          "fp": 76,
+          "tn": 17240,
+          "fn": 144,
+          "selected_unknown": 0,
+          "fpr": 0.004389004389004389,
+          "recall": 0.21739130434782608,
+          "alerts_per_10000": 66.28571428571429
+        },
+        "cold": {
+          "n": 453,
+          "positives": 2,
+          "negatives": 451,
+          "unknown": 0,
+          "selected": 9,
+          "tp": 0,
+          "fp": 9,
+          "tn": 442,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.019955654101995565,
+          "recall": 0.0,
+          "alerts_per_10000": 198.67549668874173
+        }
+      },
+      "added": 9,
+      "added_per_10000": 5.142857142857143
+    },
+    {
+      "seed": 972,
+      "fixture_sha256": "0fe8f8e219775475dc0c9e6977561127a4f8732bea43c0d96892e3bf8811116e",
+      "entity_offset": 42000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 184,
+          "negatives": 17316,
+          "unknown": 0,
+          "selected": 105,
+          "tp": 40,
+          "fp": 65,
+          "tn": 17251,
+          "fn": 144,
+          "selected_unknown": 0,
+          "fpr": 0.0037537537537537537,
+          "recall": 0.21739130434782608,
+          "alerts_per_10000": 60.0
+        },
+        "cold": {
+          "n": 454,
+          "positives": 0,
+          "negatives": 454,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 454,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": null,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 184,
+          "negatives": 17316,
+          "unknown": 0,
+          "selected": 110,
+          "tp": 40,
+          "fp": 70,
+          "tn": 17246,
+          "fn": 144,
+          "selected_unknown": 0,
+          "fpr": 0.0040425040425040425,
+          "recall": 0.21739130434782608,
+          "alerts_per_10000": 62.857142857142854
+        },
+        "cold": {
+          "n": 454,
+          "positives": 0,
+          "negatives": 454,
+          "unknown": 0,
+          "selected": 5,
+          "tp": 0,
+          "fp": 5,
+          "tn": 449,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.011013215859030838,
+          "recall": null,
+          "alerts_per_10000": 110.13215859030836
+        }
+      },
+      "added": 5,
+      "added_per_10000": 2.857142857142857
+    },
+    {
+      "seed": 973,
+      "fixture_sha256": "dbb12894c9a83e618222a849654fb9541a684eb73a204ec3808283e70e271612",
+      "entity_offset": 43000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 181,
+          "negatives": 17319,
+          "unknown": 0,
+          "selected": 111,
+          "tp": 36,
+          "fp": 75,
+          "tn": 17244,
+          "fn": 145,
+          "selected_unknown": 0,
+          "fpr": 0.004330504070673827,
+          "recall": 0.19889502762430938,
+          "alerts_per_10000": 63.42857142857143
+        },
+        "cold": {
+          "n": 453,
+          "positives": 1,
+          "negatives": 452,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 452,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 181,
+          "negatives": 17319,
+          "unknown": 0,
+          "selected": 121,
+          "tp": 36,
+          "fp": 85,
+          "tn": 17234,
+          "fn": 145,
+          "selected_unknown": 0,
+          "fpr": 0.004907904613430336,
+          "recall": 0.19889502762430938,
+          "alerts_per_10000": 69.14285714285714
+        },
+        "cold": {
+          "n": 453,
+          "positives": 1,
+          "negatives": 452,
+          "unknown": 0,
+          "selected": 10,
+          "tp": 0,
+          "fp": 10,
+          "tn": 442,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.022123893805309734,
+          "recall": 0.0,
+          "alerts_per_10000": 220.7505518763797
+        }
+      },
+      "added": 10,
+      "added_per_10000": 5.714285714285714
+    },
+    {
+      "seed": 974,
+      "fixture_sha256": "031d3833a74c5b9e5c22d3adab9a1447d37159d9b73130766f217b8fbe2aa451",
+      "entity_offset": 44000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 190,
+          "negatives": 17310,
+          "unknown": 0,
+          "selected": 95,
+          "tp": 38,
+          "fp": 57,
+          "tn": 17253,
+          "fn": 152,
+          "selected_unknown": 0,
+          "fpr": 0.003292894280762565,
+          "recall": 0.2,
+          "alerts_per_10000": 54.285714285714285
+        },
+        "cold": {
+          "n": 436,
+          "positives": 0,
+          "negatives": 436,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 436,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": null,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 190,
+          "negatives": 17310,
+          "unknown": 0,
+          "selected": 104,
+          "tp": 38,
+          "fp": 66,
+          "tn": 17244,
+          "fn": 152,
+          "selected_unknown": 0,
+          "fpr": 0.0038128249566724438,
+          "recall": 0.2,
+          "alerts_per_10000": 59.42857142857143
+        },
+        "cold": {
+          "n": 436,
+          "positives": 0,
+          "negatives": 436,
+          "unknown": 0,
+          "selected": 9,
+          "tp": 0,
+          "fp": 9,
+          "tn": 427,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.020642201834862386,
+          "recall": null,
+          "alerts_per_10000": 206.42201834862385
+        }
+      },
+      "added": 9,
+      "added_per_10000": 5.142857142857143
+    },
+    {
+      "seed": 975,
+      "fixture_sha256": "773be2cb6bca21bc438ae766a476f1c7b74925d26b0dc5d4791a8e73c34d50b9",
+      "entity_offset": 45000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 203,
+          "negatives": 17297,
+          "unknown": 0,
+          "selected": 88,
+          "tp": 39,
+          "fp": 49,
+          "tn": 17248,
+          "fn": 164,
+          "selected_unknown": 0,
+          "fpr": 0.0028328611898017,
+          "recall": 0.1921182266009852,
+          "alerts_per_10000": 50.285714285714285
+        },
+        "cold": {
+          "n": 432,
+          "positives": 1,
+          "negatives": 431,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 431,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 203,
+          "negatives": 17297,
+          "unknown": 0,
+          "selected": 97,
+          "tp": 39,
+          "fp": 58,
+          "tn": 17239,
+          "fn": 164,
+          "selected_unknown": 0,
+          "fpr": 0.003353182632826502,
+          "recall": 0.1921182266009852,
+          "alerts_per_10000": 55.42857142857143
+        },
+        "cold": {
+          "n": 432,
+          "positives": 1,
+          "negatives": 431,
+          "unknown": 0,
+          "selected": 9,
+          "tp": 0,
+          "fp": 9,
+          "tn": 422,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.02088167053364269,
+          "recall": 0.0,
+          "alerts_per_10000": 208.33333333333334
+        }
+      },
+      "added": 9,
+      "added_per_10000": 5.142857142857143
+    },
+    {
+      "seed": 976,
+      "fixture_sha256": "e4c9fe91b6cec4ea89c0b1bf0011dae3ac3d2e26edc11af16815837daee2b46b",
+      "entity_offset": 46000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 230,
+          "negatives": 17270,
+          "unknown": 0,
+          "selected": 120,
+          "tp": 54,
+          "fp": 66,
+          "tn": 17204,
+          "fn": 176,
+          "selected_unknown": 0,
+          "fpr": 0.003821656050955414,
+          "recall": 0.23478260869565218,
+          "alerts_per_10000": 68.57142857142857
+        },
+        "cold": {
+          "n": 460,
+          "positives": 1,
+          "negatives": 459,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 459,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 230,
+          "negatives": 17270,
+          "unknown": 0,
+          "selected": 134,
+          "tp": 54,
+          "fp": 80,
+          "tn": 17190,
+          "fn": 176,
+          "selected_unknown": 0,
+          "fpr": 0.004632310364794441,
+          "recall": 0.23478260869565218,
+          "alerts_per_10000": 76.57142857142857
+        },
+        "cold": {
+          "n": 460,
+          "positives": 1,
+          "negatives": 459,
+          "unknown": 0,
+          "selected": 14,
+          "tp": 0,
+          "fp": 14,
+          "tn": 445,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.030501089324618737,
+          "recall": 0.0,
+          "alerts_per_10000": 304.3478260869565
+        }
+      },
+      "added": 14,
+      "added_per_10000": 8.0
+    },
+    {
+      "seed": 977,
+      "fixture_sha256": "2ea6d5c2c5b65490ed2d8e044f29db0d7aa4b7284988fed24989a2a7c4443f03",
+      "entity_offset": 47000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 184,
+          "negatives": 17316,
+          "unknown": 0,
+          "selected": 95,
+          "tp": 31,
+          "fp": 64,
+          "tn": 17252,
+          "fn": 153,
+          "selected_unknown": 0,
+          "fpr": 0.003696003696003696,
+          "recall": 0.16847826086956522,
+          "alerts_per_10000": 54.285714285714285
+        },
+        "cold": {
+          "n": 451,
+          "positives": 2,
+          "negatives": 449,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 449,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 184,
+          "negatives": 17316,
+          "unknown": 0,
+          "selected": 109,
+          "tp": 31,
+          "fp": 78,
+          "tn": 17238,
+          "fn": 153,
+          "selected_unknown": 0,
+          "fpr": 0.0045045045045045045,
+          "recall": 0.16847826086956522,
+          "alerts_per_10000": 62.285714285714285
+        },
+        "cold": {
+          "n": 451,
+          "positives": 2,
+          "negatives": 449,
+          "unknown": 0,
+          "selected": 14,
+          "tp": 0,
+          "fp": 14,
+          "tn": 435,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.031180400890868598,
+          "recall": 0.0,
+          "alerts_per_10000": 310.42128603104214
+        }
+      },
+      "added": 14,
+      "added_per_10000": 8.0
+    },
+    {
+      "seed": 978,
+      "fixture_sha256": "4f9f028eeafcc8b4aca4ccfba6daf58b144d71f7dded1a930f384d65f3afe811",
+      "entity_offset": 48000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 223,
+          "negatives": 17277,
+          "unknown": 0,
+          "selected": 130,
+          "tp": 48,
+          "fp": 82,
+          "tn": 17195,
+          "fn": 175,
+          "selected_unknown": 0,
+          "fpr": 0.004746194362447184,
+          "recall": 0.21524663677130046,
+          "alerts_per_10000": 74.28571428571429
+        },
+        "cold": {
+          "n": 448,
+          "positives": 1,
+          "negatives": 447,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 447,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 223,
+          "negatives": 17277,
+          "unknown": 0,
+          "selected": 140,
+          "tp": 48,
+          "fp": 92,
+          "tn": 17185,
+          "fn": 175,
+          "selected_unknown": 0,
+          "fpr": 0.005324998552989524,
+          "recall": 0.21524663677130046,
+          "alerts_per_10000": 80.0
+        },
+        "cold": {
+          "n": 448,
+          "positives": 1,
+          "negatives": 447,
+          "unknown": 0,
+          "selected": 10,
+          "tp": 0,
+          "fp": 10,
+          "tn": 437,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.02237136465324385,
+          "recall": 0.0,
+          "alerts_per_10000": 223.21428571428572
+        }
+      },
+      "added": 10,
+      "added_per_10000": 5.714285714285714
+    },
+    {
+      "seed": 979,
+      "fixture_sha256": "659fe5ba85fa37b750a99bf24212ddae475499f82948eac7753a3f86f2aeb3cd",
+      "entity_offset": 49000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 221,
+          "negatives": 17279,
+          "unknown": 0,
+          "selected": 128,
+          "tp": 49,
+          "fp": 79,
+          "tn": 17200,
+          "fn": 172,
+          "selected_unknown": 0,
+          "fpr": 0.004572023843972452,
+          "recall": 0.22171945701357465,
+          "alerts_per_10000": 73.14285714285714
+        },
+        "cold": {
+          "n": 457,
+          "positives": 1,
+          "negatives": 456,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 456,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 221,
+          "negatives": 17279,
+          "unknown": 0,
+          "selected": 141,
+          "tp": 49,
+          "fp": 92,
+          "tn": 17187,
+          "fn": 172,
+          "selected_unknown": 0,
+          "fpr": 0.0053243821980438685,
+          "recall": 0.22171945701357465,
+          "alerts_per_10000": 80.57142857142857
+        },
+        "cold": {
+          "n": 457,
+          "positives": 1,
+          "negatives": 456,
+          "unknown": 0,
+          "selected": 13,
+          "tp": 0,
+          "fp": 13,
+          "tn": 443,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.02850877192982456,
+          "recall": 0.0,
+          "alerts_per_10000": 284.4638949671772
+        }
+      },
+      "added": 13,
+      "added_per_10000": 7.428571428571429
+    },
+    {
+      "seed": 980,
+      "fixture_sha256": "2c66561bd6aa27121f3406571469c69bd0245f568012ad913b5b9403e4e71518",
+      "entity_offset": 50000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 194,
+          "negatives": 17306,
+          "unknown": 0,
+          "selected": 86,
+          "tp": 44,
+          "fp": 42,
+          "tn": 17264,
+          "fn": 150,
+          "selected_unknown": 0,
+          "fpr": 0.0024269039639431412,
+          "recall": 0.2268041237113402,
+          "alerts_per_10000": 49.142857142857146
+        },
+        "cold": {
+          "n": 442,
+          "positives": 2,
+          "negatives": 440,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 440,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 194,
+          "negatives": 17306,
+          "unknown": 0,
+          "selected": 95,
+          "tp": 44,
+          "fp": 51,
+          "tn": 17255,
+          "fn": 150,
+          "selected_unknown": 0,
+          "fpr": 0.0029469548133595285,
+          "recall": 0.2268041237113402,
+          "alerts_per_10000": 54.285714285714285
+        },
+        "cold": {
+          "n": 442,
+          "positives": 2,
+          "negatives": 440,
+          "unknown": 0,
+          "selected": 9,
+          "tp": 0,
+          "fp": 9,
+          "tn": 431,
+          "fn": 2,
+          "selected_unknown": 0,
+          "fpr": 0.020454545454545454,
+          "recall": 0.0,
+          "alerts_per_10000": 203.61990950226243
+        }
+      },
+      "added": 9,
+      "added_per_10000": 5.142857142857143
+    },
+    {
+      "seed": 981,
+      "fixture_sha256": "a4a0f970f84a09f9a49369a84d6273ae43a2844d2cadb837a5974f4359e70756",
+      "entity_offset": 51000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 195,
+          "negatives": 17305,
+          "unknown": 0,
+          "selected": 110,
+          "tp": 40,
+          "fp": 70,
+          "tn": 17235,
+          "fn": 155,
+          "selected_unknown": 0,
+          "fpr": 0.004045073678127709,
+          "recall": 0.20512820512820512,
+          "alerts_per_10000": 62.857142857142854
+        },
+        "cold": {
+          "n": 437,
+          "positives": 1,
+          "negatives": 436,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 436,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 195,
+          "negatives": 17305,
+          "unknown": 0,
+          "selected": 115,
+          "tp": 40,
+          "fp": 75,
+          "tn": 17230,
+          "fn": 155,
+          "selected_unknown": 0,
+          "fpr": 0.004334007512279688,
+          "recall": 0.20512820512820512,
+          "alerts_per_10000": 65.71428571428571
+        },
+        "cold": {
+          "n": 437,
+          "positives": 1,
+          "negatives": 436,
+          "unknown": 0,
+          "selected": 5,
+          "tp": 0,
+          "fp": 5,
+          "tn": 431,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.011467889908256881,
+          "recall": 0.0,
+          "alerts_per_10000": 114.41647597254004
+        }
+      },
+      "added": 5,
+      "added_per_10000": 2.857142857142857
+    },
+    {
+      "seed": 982,
+      "fixture_sha256": "4e90c4cc18af91af64517bdaf1019c72ecb1d403c5484692045307fcf552f126",
+      "entity_offset": 52000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 209,
+          "negatives": 17291,
+          "unknown": 0,
+          "selected": 122,
+          "tp": 39,
+          "fp": 83,
+          "tn": 17208,
+          "fn": 170,
+          "selected_unknown": 0,
+          "fpr": 0.004800185067376092,
+          "recall": 0.18660287081339713,
+          "alerts_per_10000": 69.71428571428571
+        },
+        "cold": {
+          "n": 452,
+          "positives": 1,
+          "negatives": 451,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 451,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 209,
+          "negatives": 17291,
+          "unknown": 0,
+          "selected": 134,
+          "tp": 39,
+          "fp": 95,
+          "tn": 17196,
+          "fn": 170,
+          "selected_unknown": 0,
+          "fpr": 0.005494187727719623,
+          "recall": 0.18660287081339713,
+          "alerts_per_10000": 76.57142857142857
+        },
+        "cold": {
+          "n": 452,
+          "positives": 1,
+          "negatives": 451,
+          "unknown": 0,
+          "selected": 12,
+          "tp": 0,
+          "fp": 12,
+          "tn": 439,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.026607538802660754,
+          "recall": 0.0,
+          "alerts_per_10000": 265.4867256637168
+        }
+      },
+      "added": 12,
+      "added_per_10000": 6.857142857142857
+    },
+    {
+      "seed": 983,
+      "fixture_sha256": "03c2f5b8ad87f12931266d94d6e3e343606434924b1533b2c07cbdc047ff0675",
+      "entity_offset": 53000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 197,
+          "negatives": 17303,
+          "unknown": 0,
+          "selected": 101,
+          "tp": 34,
+          "fp": 67,
+          "tn": 17236,
+          "fn": 163,
+          "selected_unknown": 0,
+          "fpr": 0.0038721608969542855,
+          "recall": 0.17258883248730963,
+          "alerts_per_10000": 57.714285714285715
+        },
+        "cold": {
+          "n": 437,
+          "positives": 1,
+          "negatives": 436,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 436,
+          "fn": 1,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 197,
+          "negatives": 17303,
+          "unknown": 0,
+          "selected": 115,
+          "tp": 35,
+          "fp": 80,
+          "tn": 17223,
+          "fn": 162,
+          "selected_unknown": 0,
+          "fpr": 0.0046234756978558635,
+          "recall": 0.17766497461928935,
+          "alerts_per_10000": 65.71428571428571
+        },
+        "cold": {
+          "n": 437,
+          "positives": 1,
+          "negatives": 436,
+          "unknown": 0,
+          "selected": 14,
+          "tp": 1,
+          "fp": 13,
+          "tn": 423,
+          "fn": 0,
+          "selected_unknown": 0,
+          "fpr": 0.02981651376146789,
+          "recall": 1.0,
+          "alerts_per_10000": 320.3661327231121
+        }
+      },
+      "added": 14,
+      "added_per_10000": 8.0
+    },
+    {
+      "seed": 984,
+      "fixture_sha256": "4ebea6089a6b6e164a2ddf96ac1273d4489b02982f6f7d84f7b2440a71180ff2",
+      "entity_offset": 54000000,
+      "graph": {
+        "overall": {
+          "n": 17500,
+          "positives": 221,
+          "negatives": 17279,
+          "unknown": 0,
+          "selected": 104,
+          "tp": 45,
+          "fp": 59,
+          "tn": 17220,
+          "fn": 176,
+          "selected_unknown": 0,
+          "fpr": 0.0034145494530933504,
+          "recall": 0.20361990950226244,
+          "alerts_per_10000": 59.42857142857143
+        },
+        "cold": {
+          "n": 446,
+          "positives": 6,
+          "negatives": 440,
+          "unknown": 0,
+          "selected": 0,
+          "tp": 0,
+          "fp": 0,
+          "tn": 440,
+          "fn": 6,
+          "selected_unknown": 0,
+          "fpr": 0.0,
+          "recall": 0.0,
+          "alerts_per_10000": 0.0
+        }
+      },
+      "fallback": {
+        "overall": {
+          "n": 17500,
+          "positives": 221,
+          "negatives": 17279,
+          "unknown": 0,
+          "selected": 115,
+          "tp": 45,
+          "fp": 70,
+          "tn": 17209,
+          "fn": 176,
+          "selected_unknown": 0,
+          "fpr": 0.004051160368076856,
+          "recall": 0.20361990950226244,
+          "alerts_per_10000": 65.71428571428571
+        },
+        "cold": {
+          "n": 446,
+          "positives": 6,
+          "negatives": 440,
+          "unknown": 0,
+          "selected": 11,
+          "tp": 0,
+          "fp": 11,
+          "tn": 429,
+          "fn": 6,
+          "selected_unknown": 0,
+          "fpr": 0.025,
+          "recall": 0.0,
+          "alerts_per_10000": 246.63677130044843
+        }
+      },
+      "added": 11,
+      "added_per_10000": 6.285714285714286
+    }
+  ],
+  "pooled": {
+    "graph": {
+      "overall": {
+        "tp": 964,
+        "fp": 1692,
+        "tn": 413492,
+        "fn": 3852,
+        "n": 420000,
+        "positives": 4816,
+        "negatives": 415184,
+        "recall": 0.20016611295681064,
+        "fpr": 0.00407530155304636,
+        "alerts_per_10000": 63.23809523809524
+      },
+      "cold": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 10685,
+        "fn": 31,
+        "n": 10716,
+        "positives": 31,
+        "negatives": 10685,
+        "recall": 0.0,
+        "fpr": 0.0,
+        "alerts_per_10000": 0.0
+      }
+    },
+    "fallback": {
+      "overall": {
+        "tp": 966,
+        "fp": 1924,
+        "tn": 413260,
+        "fn": 3850,
+        "n": 420000,
+        "positives": 4816,
+        "negatives": 415184,
+        "recall": 0.2005813953488372,
+        "fpr": 0.004634089945662646,
+        "alerts_per_10000": 68.80952380952381
+      },
+      "cold": {
+        "tp": 2,
+        "fp": 232,
+        "tn": 10453,
+        "fn": 29,
+        "n": 10716,
+        "positives": 31,
+        "negatives": 10685,
+        "recall": 0.06451612903225806,
+        "fpr": 0.021712681328965838,
+        "alerts_per_10000": 218.3650615901456
+      }
+    }
+  },
+  "global_limit_failures": {
+    "graph": [
+      961,
+      970
+    ],
+    "fallback": [
+      961,
+      962,
+      963,
+      968,
+      970,
+      976,
+      978,
+      979,
+      982
+    ]
+  },
+  "additional_budget_failures": [
+    963,
+    964,
+    966,
+    967,
+    968,
+    970,
+    971,
+    973,
+    974,
+    975,
+    976,
+    977,
+    978,
+    979,
+    980,
+    982,
+    983,
+    984
+  ],
+  "cold_positive_seeds": 19,
+  "cold_sample_adequate": true,
+  "undefined_resamples": 0,
+  "cold_incremental_recall_seed_bootstrap_95": [
+    0.0,
+    0.18181818181818182
+  ],
+  "fallback_decision": "hold",
+  "model_release": "hold"
+}
