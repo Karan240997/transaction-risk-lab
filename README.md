@@ -173,3 +173,11 @@ The [preregistered population](docs/EXPERIMENT-010.md) contains 17,500 synthetic
 Release-burst visibility produced the same aggregate counts. In the 6,224-request cold-start mix, the cutoff flagged 18 frauds and 19 legitimate payments. Both operating limits held across the three paired views of this single seed. The decision is to replicate on an independent population. Historical model promotion remains on hold.
 
 Generate the [scorecard](artifacts/fresh-shift-audit.json) with `python fresh_shift_audit.py`, then compare it with `cmp artifacts/fresh-shift-audit.json build/fresh-shift-audit.json`. It includes both confusion matrices and 200-replicate account-bootstrap intervals for the raw threshold.
+
+### Replicating the frozen threshold across populations
+
+[Experiment 011](docs/EXPERIMENT-011.md) fixed 16 disjoint seeds before evaluation. Across 280,000 mature synthetic authorizations, the cutoff flagged 650 of 3,274 frauds and 1,200 of 276,726 legitimate payments (19.85% recall, 0.434% FPR, 66.07 alerts per 10,000). Two seeds exceeded the 0.50% FPR limit. Seed 933 also exceeded the 75-alert budget. The release decision is **hold**, even though the pooled rates meet both limits. The earlier failed seed 905 and passing seed 921 remain separate historical comparisons.
+
+The cutoff flagged no requests among 7,210 with no previously visible account history. Those requests included 24 frauds spread across 11 seeds, below the prespecified 30-positive minimum. Every seed had zero cold true positives, so every defined whole-cohort bootstrap resample also had zero recall. Its empirical interval of [0, 0] cannot bound recall in an unseen population.
+
+Run `python cohort_replication.py`, then `cmp artifacts/cohort-replication.json build/cohort-replication.json`. The [scorecard](artifacts/cohort-replication.json) lists each fixture digest and each cold and established confusion matrix before the pooled results. The model and cutoff were trained and selected on earlier data. This study uses the same synthetic generator throughout.
