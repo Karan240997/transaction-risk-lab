@@ -165,3 +165,11 @@ Run `python duration_uncertainty.py` and compare `build/duration-uncertainty.jso
 [Experiment 009](docs/EXPERIMENT-009.md) starts a case only when the reviewer is idle, using completions to reconsider cases that have become visible. At the fixed 60-minute forecast and simulated 30/90-minute service times, the feedback policy completed 64 fraud reviews and 100 false alarms on time. Forecast-based admission completed 63 and 101. Each policy admitted 166 cases, finished one late and left one unfinished across 52,500 synthetic attempts. In the 60/120-minute stress test, each policy missed four on-time completions. The primary decision rule required fewer misses, so the forecast baseline remains the reference and the model stays on hold.
 
 Run `python availability_feedback.py` and compare `build/availability-feedback.json` to the [frozen scorecard](artifacts/availability-feedback.json). It contains the first changed decision in each scenario and cohort. All three cohorts were previously studied. These synthetic service times assume a single reviewer and immediate completion signals.
+
+### Fresh threshold and queue evaluation
+
+The [preregistered population](docs/EXPERIMENT-010.md) contains 17,500 synthetic authorizations, including 198 mature frauds. It shares zero authorization, account, device or merchant keys with development. The frozen graph cutoff flagged 40 frauds and 62 legitimate payments, yielding 20.20% recall, 0.358% FPR and 58.29 alerts per 10,000. The forecast queue admitted 47 of those 102 alerts. With simulated 30/90-minute service, it completed 18 fraud reviews and 28 false alarms on time and left one review unfinished at close.
+
+Release-burst visibility produced the same aggregate counts. In the 6,224-request cold-start mix, the cutoff flagged 18 frauds and 19 legitimate payments. Both operating limits held across the three paired views of this single seed. The decision is to replicate on an independent population. Historical model promotion remains on hold.
+
+Generate the [scorecard](artifacts/fresh-shift-audit.json) with `python fresh_shift_audit.py`, then compare it with `cmp artifacts/fresh-shift-audit.json build/fresh-shift-audit.json`. It includes both confusion matrices and 200-replicate account-bootstrap intervals for the raw threshold.

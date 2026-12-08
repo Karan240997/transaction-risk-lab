@@ -33,11 +33,13 @@ def select(labels, scores):
     return chosen, candidates
 
 
-def isolated_fixture(seed, day_offset):
+def isolated_fixture(seed, day_offset, *, entity_offset=0):
     auth, outcomes = fixture(100_000, seed)
     prefix = f"s{seed}:"
     shift = day_offset * DAY
-    auth = [replace(a, id=prefix + a.id, ts=a.ts+shift, available=a.available+shift) for a in auth]
+    auth = [replace(a, id=prefix + a.id, ts=a.ts+shift, available=a.available+shift,
+                    account=a.account+entity_offset, merchant=a.merchant+entity_offset,
+                    device=None if a.device is None else a.device+entity_offset) for a in auth]
     outcomes = [replace(o, id=prefix+o.id, available=o.available+shift) for o in outcomes]
     digest = hashlib.sha256()
     for table, records in (("authorization", auth), ("outcome", outcomes)):
