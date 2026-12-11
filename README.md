@@ -191,3 +191,19 @@ Across 420,000 mature synthetic holdout attempts, 10,716 were cold and 31 of tho
 The 234 extra alerts amounted to 5.57 per 10,000 overall. Eighteen seeds exceeded the separate five-alert limit. Nine exceeded a combined global limit, compared with two for the graph-only baseline. A development-calibrated amount threshold does not guarantee a future workload cap. Keep both the fallback and model on hold.
 
 Run `python cold_fallback.py` and compare `build/cold-fallback.json` against the [published scorecard](artifacts/cold-fallback.json). It includes calibration, both policies' per-seed counts, fixture digests and all failed seeds. Historical experiments, including failures on seeds 905, 933 and 936, remain separate. This offline test measures alert demand with one synthetic generator.
+
+### Can a hard cap preserve the value of cold-start alerts?
+
+The graph model and amount cutoff were fixed before evaluation. The capped fallback earned one additional review slot per 2,000 actual arrivals, started with zero slots, and spent slots in arrival order. Across 420,000 new mature synthetic authorizations, 10,685 had no visible account history and 37 of those were fraud.
+
+| Policy | All frauds flagged / 4,880 | False alarms / 415,120 legitimate | Cold frauds / 37 | Cohorts exceeding a global limit / 24 |
+| --- | ---: | ---: | ---: | ---: |
+| Graph alone | 977 | 1,738 | 0 | 1 |
+| Graph + uncapped amount fallback | 978 | 1,965 | 1 | 7 |
+| Graph + capped amount fallback | 977 | 1,884 | 0 | 3 |
+
+Every arrival prefix met the separate five-per-10,000 budget. All 146 admitted fallback alerts were legitimate. Of 82 denied opportunities, 28 arrived before any credit accrued and 54 after accrued credits had been spent. On seed 997, arrival 2,155 used the first slot on a legitimate authorization. Arrival 2,671 was fraud and could not be admitted. Across all cohorts, 46 slots were still unused at close. Information about eventual outcomes was available only during evaluation.
+
+**Decision: hold.** The cap removed 81 false alarms relative to the uncapped fallback and also removed its only additional true positive. The empirical interval for incremental cold recall versus the graph was [0, 0] because all 24 observed gains were zero. Future recall remains uncertain. These results measure alert decisions on ordinary synthetic traffic.
+
+Open the cold-start panel in the offline risk desk with `python demo.py`. Reproduce the full [scorecard and arrival ledger](artifacts/chronological-cap.json) with `python chronological_cap.py` and `cmp artifacts/chronological-cap.json build/chronological-cap.json`. The [preregistered protocol](docs/EXPERIMENT-013.md) fixes the cohort identities, budget, eligibility and decision criteria.
