@@ -1,0 +1,3044 @@
+{
+  "protocol": "b8cc80c6ae26859d232d1c886eeea6507d543263",
+  "development_sha256": "303c00e1a888bd50be393eb945a9c57f4727ff0b68d93d24effa77fdc92cd11a",
+  "graph_cutoff": 0.5834505558013917,
+  "amount_cutoff_minor": 21846,
+  "arrivals_per_credit": 2000,
+  "summary": {
+    "pooled": {
+      "graph": {
+        "overall": {
+          "tp": 977,
+          "fp": 1738,
+          "tn": 413382,
+          "fn": 3903,
+          "attempts": 420000,
+          "frauds": 4880,
+          "legitimate": 415120,
+          "false_alarms_per_10000_legitimate": 41.86741183272307,
+          "alerts_per_10000": 64.64285714285714,
+          "recall": 0.2002049180327869
+        },
+        "cold": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 10648,
+          "fn": 37,
+          "attempts": 10685,
+          "frauds": 37,
+          "legitimate": 10648,
+          "false_alarms_per_10000_legitimate": 0.0,
+          "alerts_per_10000": 0.0,
+          "recall": 0.0
+        }
+      },
+      "uncapped": {
+        "overall": {
+          "tp": 978,
+          "fp": 1965,
+          "tn": 413155,
+          "fn": 3902,
+          "attempts": 420000,
+          "frauds": 4880,
+          "legitimate": 415120,
+          "false_alarms_per_10000_legitimate": 47.33571015609944,
+          "alerts_per_10000": 70.07142857142857,
+          "recall": 0.20040983606557378
+        },
+        "cold": {
+          "tp": 1,
+          "fp": 227,
+          "tn": 10421,
+          "fn": 36,
+          "attempts": 10685,
+          "frauds": 37,
+          "legitimate": 10648,
+          "false_alarms_per_10000_legitimate": 213.1855747558227,
+          "alerts_per_10000": 213.38324754328497,
+          "recall": 0.02702702702702703
+        }
+      },
+      "capped": {
+        "overall": {
+          "tp": 977,
+          "fp": 1884,
+          "tn": 413236,
+          "fn": 3903,
+          "attempts": 420000,
+          "frauds": 4880,
+          "legitimate": 415120,
+          "false_alarms_per_10000_legitimate": 45.38446714203122,
+          "alerts_per_10000": 68.11904761904762,
+          "recall": 0.2002049180327869
+        },
+        "cold": {
+          "tp": 0,
+          "fp": 146,
+          "tn": 10502,
+          "fn": 37,
+          "attempts": 10685,
+          "frauds": 37,
+          "legitimate": 10648,
+          "false_alarms_per_10000_legitimate": 137.11495116453793,
+          "alerts_per_10000": 136.64014974262986,
+          "recall": 0.0
+        }
+      }
+    },
+    "global_limit_failures": {
+      "graph": [
+        {
+          "seed": 998,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        }
+      ],
+      "uncapped": [
+        {
+          "seed": 986,
+          "reasons": [
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 987,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 988,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 991,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 998,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1005,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 1007,
+          "reasons": [
+            "false_alarms"
+          ]
+        }
+      ],
+      "capped": [
+        {
+          "seed": 986,
+          "reasons": [
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 998,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1005,
+          "reasons": [
+            "false_alarms"
+          ]
+        }
+      ]
+    },
+    "admission_totals": {
+      "unused_credits": 46,
+      "early_legitimate_before_later_denied_fraud": 1,
+      "cap_violations": 0,
+      "admitted": 146,
+      "admitted_fraud": 0,
+      "before_first_credit": 28,
+      "before_first_credit_fraud": 0,
+      "credits_spent": 54,
+      "credits_spent_fraud": 1
+    },
+    "cohorts_with_cold_fraud": 18,
+    "cold_sample_adequate": true,
+    "cold_recall_gain_95": [
+      0.0,
+      0.0
+    ],
+    "undefined_bootstrap_draws": 0,
+    "capped_decision": "hold",
+    "model_release": "hold"
+  },
+  "cohorts": [
+    {
+      "seed": 985,
+      "fixture_sha256": "97df9f16ffb946f00880b178696f10f655f89201d3558da673619cb5b0f3582e",
+      "entity_offset": 55000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 38,
+            "fp": 77,
+            "tn": 17225,
+            "fn": 160
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 442,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 38,
+            "fp": 85,
+            "tn": 17217,
+            "fn": 160
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 434,
+            "fn": 2
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 38,
+            "fp": 84,
+            "tn": 17218,
+            "fn": 160
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 435,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 1,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s985:auth_086254",
+          "ordinal": 3755,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s985:auth_091477",
+          "ordinal": 8978,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s985:auth_093037",
+          "ordinal": 10538,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s985:auth_096637",
+          "ordinal": 14138,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s985:auth_096646",
+          "ordinal": 14147,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s985:auth_096710",
+          "ordinal": 14211,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s985:auth_097009",
+          "ordinal": 14510,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s985:auth_097935",
+          "ordinal": 15436,
+          "decision": "credits_spent",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 986,
+      "fixture_sha256": "766ad3dc63f6c1884cbd1bfa68f6e764a4a5e2f3678bf84abc671b45891c4b80",
+      "entity_offset": 56000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 47,
+            "fp": 80,
+            "tn": 17221,
+            "fn": 152
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 448,
+            "fn": 0
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 47,
+            "fp": 86,
+            "tn": 17215,
+            "fn": 152
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 442,
+            "fn": 0
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 47,
+            "fp": 86,
+            "tn": 17215,
+            "fn": 152
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 442,
+            "fn": 0
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 2,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 6,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 0,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s986:auth_090000",
+          "ordinal": 7501,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s986:auth_096061",
+          "ordinal": 13562,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s986:auth_097117",
+          "ordinal": 14618,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s986:auth_098757",
+          "ordinal": 16258,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s986:auth_099289",
+          "ordinal": 16790,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s986:auth_099299",
+          "ordinal": 16800,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 987,
+      "fixture_sha256": "8abeae6e00b4ea58f74828b8d2dc9cfb85d0baf646503308b1e77c6df3f183cb",
+      "entity_offset": 57000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 34,
+            "fp": 76,
+            "tn": 17220,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 456,
+            "fn": 1
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 34,
+            "fp": 90,
+            "tn": 17206,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 14,
+            "tn": 442,
+            "fn": 1
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 34,
+            "fp": 84,
+            "tn": 17212,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 448,
+            "fn": 1
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 0,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 8,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 5,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s987:auth_084066",
+          "ordinal": 1567,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_084962",
+          "ordinal": 2463,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_085072",
+          "ordinal": 2573,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_086521",
+          "ordinal": 4022,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_087644",
+          "ordinal": 5145,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_088079",
+          "ordinal": 5580,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_089879",
+          "ordinal": 7380,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_091408",
+          "ordinal": 8909,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_092590",
+          "ordinal": 10091,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_093028",
+          "ordinal": 10529,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_097082",
+          "ordinal": 14583,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_099403",
+          "ordinal": 16904,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_099459",
+          "ordinal": 16960,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s987:auth_099729",
+          "ordinal": 17230,
+          "decision": "credits_spent",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 988,
+      "fixture_sha256": "323121da89590dd91a4976eb563fe7117d16f885d50bb138ceb56191f9db2ad3",
+      "entity_offset": 58000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 33,
+            "fp": 75,
+            "tn": 17233,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 441,
+            "fn": 6
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 33,
+            "fp": 88,
+            "tn": 17220,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 13,
+            "tn": 428,
+            "fn": 6
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 33,
+            "fp": 83,
+            "tn": 17225,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 433,
+            "fn": 6
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 0,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 8,
+        "admitted_fraud": 0,
+        "before_first_credit": 2,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 3,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s988:auth_083874",
+          "ordinal": 1375,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_084124",
+          "ordinal": 1625,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_084674",
+          "ordinal": 2175,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_087017",
+          "ordinal": 4518,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_088078",
+          "ordinal": 5579,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_089426",
+          "ordinal": 6927,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_091054",
+          "ordinal": 8555,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_093462",
+          "ordinal": 10963,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_095572",
+          "ordinal": 13073,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_095875",
+          "ordinal": 13376,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_096587",
+          "ordinal": 14088,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_099550",
+          "ordinal": 17051,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s988:auth_099868",
+          "ordinal": 17369,
+          "decision": "credits_spent",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 989,
+      "fixture_sha256": "9280b9cebdffd4356ae6822d4f11469051de4a7048d2af7ee6b0f5d8e5ba2cde",
+      "entity_offset": 59000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 33,
+            "fp": 65,
+            "tn": 17242,
+            "fn": 160
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 446,
+            "fn": 0
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 33,
+            "fp": 68,
+            "tn": 17239,
+            "fn": 160
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 3,
+            "tn": 443,
+            "fn": 0
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 33,
+            "fp": 67,
+            "tn": 17240,
+            "fn": 160
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 2,
+            "tn": 444,
+            "fn": 0
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 6,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 2,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 0,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s989:auth_082548",
+          "ordinal": 49,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s989:auth_086446",
+          "ordinal": 3947,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s989:auth_094795",
+          "ordinal": 12296,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 990,
+      "fixture_sha256": "ce7a4a67f029a11e9ef6837322738327e3ae83e8325b98551d2296e6113331ad",
+      "entity_offset": 60000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 39,
+            "fp": 63,
+            "tn": 17234,
+            "fn": 164
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 441,
+            "fn": 0
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 39,
+            "fp": 78,
+            "tn": 17219,
+            "fn": 164
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 15,
+            "tn": 426,
+            "fn": 0
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 39,
+            "fp": 71,
+            "tn": 17226,
+            "fn": 164
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 433,
+            "fn": 0
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 0,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 8,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 7,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s990:auth_085925",
+          "ordinal": 3426,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_087393",
+          "ordinal": 4894,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_088473",
+          "ordinal": 5974,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_089571",
+          "ordinal": 7072,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_091505",
+          "ordinal": 9006,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_093761",
+          "ordinal": 11262,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_094310",
+          "ordinal": 11811,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_095920",
+          "ordinal": 13421,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_096054",
+          "ordinal": 13555,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_096154",
+          "ordinal": 13655,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_097848",
+          "ordinal": 15349,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_097976",
+          "ordinal": 15477,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_099074",
+          "ordinal": 16575,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_099144",
+          "ordinal": 16645,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s990:auth_099413",
+          "ordinal": 16914,
+          "decision": "credits_spent",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 991,
+      "fixture_sha256": "d63165d328e836530a68ee63f8111367d5268c3d753cdea5479e8ecead65adb4",
+      "entity_offset": 61000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 36,
+            "fp": 81,
+            "tn": 17224,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 446,
+            "fn": 1
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 36,
+            "fp": 89,
+            "tn": 17216,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 438,
+            "fn": 1
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 36,
+            "fp": 86,
+            "tn": 17219,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 441,
+            "fn": 1
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 3,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 5,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 3,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s991:auth_084993",
+          "ordinal": 2494,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s991:auth_085054",
+          "ordinal": 2555,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s991:auth_087126",
+          "ordinal": 4627,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s991:auth_087198",
+          "ordinal": 4699,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s991:auth_088332",
+          "ordinal": 5833,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s991:auth_091756",
+          "ordinal": 9257,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s991:auth_092470",
+          "ordinal": 9971,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s991:auth_097249",
+          "ordinal": 14750,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 992,
+      "fixture_sha256": "182ef7e2a8fa589b8521103300a918adee57dc5c8ae5dc35a5f152f3450f5af4",
+      "entity_offset": 62000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 46,
+            "fp": 70,
+            "tn": 17206,
+            "fn": 178
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 446,
+            "fn": 1
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 46,
+            "fp": 79,
+            "tn": 17197,
+            "fn": 178
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 9,
+            "tn": 437,
+            "fn": 1
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 46,
+            "fp": 76,
+            "tn": 17200,
+            "fn": 178
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 440,
+            "fn": 1
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 2,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 6,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 2,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s992:auth_082664",
+          "ordinal": 165,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_084659",
+          "ordinal": 2160,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_085900",
+          "ordinal": 3401,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_086464",
+          "ordinal": 3965,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_090644",
+          "ordinal": 8145,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_092304",
+          "ordinal": 9805,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_095000",
+          "ordinal": 12501,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_095575",
+          "ordinal": 13076,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s992:auth_097444",
+          "ordinal": 14945,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 993,
+      "fixture_sha256": "10907af47b45cfa3fcd151b1b113b2d1dee4a6aba982cb82f15e0b63e7b03582",
+      "entity_offset": 63000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 41,
+            "fp": 61,
+            "tn": 17241,
+            "fn": 157
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 438,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 41,
+            "fp": 69,
+            "tn": 17233,
+            "fn": 157
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 430,
+            "fn": 2
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 41,
+            "fp": 68,
+            "tn": 17234,
+            "fn": 157
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 431,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 0,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s993:auth_084464",
+          "ordinal": 1965,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s993:auth_086385",
+          "ordinal": 3886,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s993:auth_089314",
+          "ordinal": 6815,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s993:auth_091014",
+          "ordinal": 8515,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s993:auth_091288",
+          "ordinal": 8789,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s993:auth_094111",
+          "ordinal": 11612,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s993:auth_095977",
+          "ordinal": 13478,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s993:auth_098746",
+          "ordinal": 16247,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 994,
+      "fixture_sha256": "0a859f979ffe7ead9ba9d696acfabe11e88c31d277a4d8b74a7d6d94c19e59ae",
+      "entity_offset": 64000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 39,
+            "fp": 72,
+            "tn": 17219,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 469,
+            "fn": 0
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 39,
+            "fp": 80,
+            "tn": 17211,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 461,
+            "fn": 0
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 39,
+            "fp": 79,
+            "tn": 17212,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 462,
+            "fn": 0
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 1,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s994:auth_084754",
+          "ordinal": 2255,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s994:auth_087713",
+          "ordinal": 5214,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s994:auth_090782",
+          "ordinal": 8283,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s994:auth_091132",
+          "ordinal": 8633,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s994:auth_092521",
+          "ordinal": 10022,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s994:auth_094813",
+          "ordinal": 12314,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s994:auth_097013",
+          "ordinal": 14514,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s994:auth_097223",
+          "ordinal": 14724,
+          "decision": "credits_spent",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 995,
+      "fixture_sha256": "0747a7529b08d1dec0c3f9cb4552d2cb9f004f68f5ae76b2fbf9f19d1534c105",
+      "entity_offset": 65000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 49,
+            "fp": 70,
+            "tn": 17208,
+            "fn": 173
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 435,
+            "fn": 1
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 49,
+            "fp": 73,
+            "tn": 17205,
+            "fn": 173
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 3,
+            "tn": 432,
+            "fn": 1
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 49,
+            "fp": 72,
+            "tn": 17206,
+            "fn": 173
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 2,
+            "tn": 433,
+            "fn": 1
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 6,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 2,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 0,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s995:auth_083192",
+          "ordinal": 693,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s995:auth_093880",
+          "ordinal": 11381,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s995:auth_098558",
+          "ordinal": 16059,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 996,
+      "fixture_sha256": "8c47c83869f8330d355006c03a15fde629333982dc7e6338e46e20f29f37227a",
+      "entity_offset": 66000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 37,
+            "fp": 65,
+            "tn": 17250,
+            "fn": 148
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 451,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 37,
+            "fp": 77,
+            "tn": 17238,
+            "fn": 148
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 12,
+            "tn": 439,
+            "fn": 2
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 37,
+            "fp": 72,
+            "tn": 17243,
+            "fn": 148
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 444,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 5,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s996:auth_087407",
+          "ordinal": 4908,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_087411",
+          "ordinal": 4912,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_088519",
+          "ordinal": 6020,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_089301",
+          "ordinal": 6802,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_092539",
+          "ordinal": 10040,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_092650",
+          "ordinal": 10151,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_093819",
+          "ordinal": 11320,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_093914",
+          "ordinal": 11415,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_093931",
+          "ordinal": 11432,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_095851",
+          "ordinal": 13352,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_097383",
+          "ordinal": 14884,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s996:auth_097934",
+          "ordinal": 15435,
+          "decision": "credits_spent",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 997,
+      "fixture_sha256": "b52794c9eccc2a3adb259e68cf034ce4f7dad06ecf0f386f2f0981a3ef4dbf53",
+      "entity_offset": 67000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 42,
+            "fp": 77,
+            "tn": 17217,
+            "fn": 164
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 443,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 43,
+            "fp": 84,
+            "tn": 17210,
+            "fn": 163
+          },
+          "cold": {
+            "tp": 1,
+            "fp": 7,
+            "tn": 436,
+            "fn": 1
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 42,
+            "fp": 82,
+            "tn": 17212,
+            "fn": 164
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 438,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 3,
+        "early_legitimate_before_later_denied_fraud": 1,
+        "cap_violations": 0,
+        "admitted": 5,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 2,
+        "credits_spent_fraud": 1
+      },
+      "opportunities": [
+        {
+          "id": "s997:auth_082821",
+          "ordinal": 322,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s997:auth_084654",
+          "ordinal": 2155,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s997:auth_085170",
+          "ordinal": 2671,
+          "decision": "credits_spent",
+          "fraud": 1
+        },
+        {
+          "id": "s997:auth_085754",
+          "ordinal": 3255,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s997:auth_087239",
+          "ordinal": 4740,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s997:auth_094628",
+          "ordinal": 12129,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s997:auth_096873",
+          "ordinal": 14374,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s997:auth_099936",
+          "ordinal": 17437,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 998,
+      "fixture_sha256": "eaec69cd9fc1e9872686f3253722478e3682f5f074b2f15848e2399619de046a",
+      "entity_offset": 68000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 51,
+            "fp": 88,
+            "tn": 17191,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 437,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 51,
+            "fp": 96,
+            "tn": 17183,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 429,
+            "fn": 2
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 51,
+            "fp": 94,
+            "tn": 17185,
+            "fn": 170
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 431,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 2,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 6,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 1,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s998:auth_084415",
+          "ordinal": 1916,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s998:auth_086592",
+          "ordinal": 4093,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s998:auth_087004",
+          "ordinal": 4505,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s998:auth_087005",
+          "ordinal": 4506,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s998:auth_092718",
+          "ordinal": 10219,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s998:auth_096420",
+          "ordinal": 13921,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s998:auth_097594",
+          "ordinal": 15095,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s998:auth_099679",
+          "ordinal": 17180,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 999,
+      "fixture_sha256": "7d25f49a0202424241bafba1bb1f317d968220d9e468cc1c833db62350284234",
+      "entity_offset": 69000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 40,
+            "fp": 77,
+            "tn": 17242,
+            "fn": 141
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 447,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 40,
+            "fp": 82,
+            "tn": 17237,
+            "fn": 141
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 442,
+            "fn": 2
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 40,
+            "fp": 82,
+            "tn": 17237,
+            "fn": 141
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 442,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 3,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 5,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 0,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s999:auth_093234",
+          "ordinal": 10735,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s999:auth_093458",
+          "ordinal": 10959,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s999:auth_097719",
+          "ordinal": 15220,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s999:auth_097990",
+          "ordinal": 15491,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s999:auth_098682",
+          "ordinal": 16183,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1000,
+      "fixture_sha256": "599b2cde14fe995f5890eeb3a18eec6f5649b4a3995b336b8e53d5818382d7da",
+      "entity_offset": 70000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 42,
+            "fp": 78,
+            "tn": 17194,
+            "fn": 186
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 436,
+            "fn": 3
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 42,
+            "fp": 86,
+            "tn": 17186,
+            "fn": 186
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 428,
+            "fn": 3
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 42,
+            "fp": 82,
+            "tn": 17190,
+            "fn": 186
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 4,
+            "tn": 432,
+            "fn": 3
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 4,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 4,
+        "admitted_fraud": 0,
+        "before_first_credit": 3,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 1,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1000:auth_083851",
+          "ordinal": 1352,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1000:auth_083929",
+          "ordinal": 1430,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1000:auth_084133",
+          "ordinal": 1634,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1000:auth_084821",
+          "ordinal": 2322,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1000:auth_085813",
+          "ordinal": 3314,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1000:auth_087589",
+          "ordinal": 5090,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1000:auth_093395",
+          "ordinal": 10896,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1000:auth_094803",
+          "ordinal": 12304,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1001,
+      "fixture_sha256": "fde2cc4a44c61e5e365fba0d976ee4f59a3c0f47bcd4069aed70981a46dcfe80",
+      "entity_offset": 71000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 47,
+            "fp": 70,
+            "tn": 17199,
+            "fn": 184
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 438,
+            "fn": 0
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 47,
+            "fp": 79,
+            "tn": 17190,
+            "fn": 184
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 9,
+            "tn": 429,
+            "fn": 0
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 47,
+            "fp": 77,
+            "tn": 17192,
+            "fn": 184
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 431,
+            "fn": 0
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 2,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 0,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1001:auth_082760",
+          "ordinal": 261,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_082911",
+          "ordinal": 412,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_088288",
+          "ordinal": 5789,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_090022",
+          "ordinal": 7523,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_091835",
+          "ordinal": 9336,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_091990",
+          "ordinal": 9491,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_096479",
+          "ordinal": 13980,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_096682",
+          "ordinal": 14183,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1001:auth_099430",
+          "ordinal": 16931,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1002,
+      "fixture_sha256": "e42de8c70dd9b0a82dc747b8aba0d1eed59a49a9cf43d38a91b72f0c72a06c7f",
+      "entity_offset": 72000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 52,
+            "fp": 63,
+            "tn": 17219,
+            "fn": 166
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 445,
+            "fn": 1
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 52,
+            "fp": 77,
+            "tn": 17205,
+            "fn": 166
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 14,
+            "tn": 431,
+            "fn": 1
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 52,
+            "fp": 70,
+            "tn": 17212,
+            "fn": 166
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 438,
+            "fn": 1
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 3,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 4,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1002:auth_083391",
+          "ordinal": 892,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_084098",
+          "ordinal": 1599,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_084299",
+          "ordinal": 1800,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_085491",
+          "ordinal": 2992,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_086852",
+          "ordinal": 4353,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_087205",
+          "ordinal": 4706,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_089528",
+          "ordinal": 7029,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_090506",
+          "ordinal": 8007,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_091359",
+          "ordinal": 8860,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_091492",
+          "ordinal": 8993,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_093135",
+          "ordinal": 10636,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_095529",
+          "ordinal": 13030,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_097324",
+          "ordinal": 14825,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1002:auth_098187",
+          "ordinal": 15688,
+          "decision": "credits_spent",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1003,
+      "fixture_sha256": "e3280d785fdcbcfa2353d7c2aeb662947d5dfcfd164efbddc2c03ca30eb6b1a2",
+      "entity_offset": 73000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 43,
+            "fp": 76,
+            "tn": 17212,
+            "fn": 169
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 442,
+            "fn": 3
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 43,
+            "fp": 83,
+            "tn": 17205,
+            "fn": 169
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 435,
+            "fn": 3
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 43,
+            "fp": 81,
+            "tn": 17207,
+            "fn": 169
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 437,
+            "fn": 3
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 3,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 5,
+        "admitted_fraud": 0,
+        "before_first_credit": 2,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 0,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1003:auth_084151",
+          "ordinal": 1652,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1003:auth_084458",
+          "ordinal": 1959,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1003:auth_087920",
+          "ordinal": 5421,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1003:auth_090954",
+          "ordinal": 8455,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1003:auth_093584",
+          "ordinal": 11085,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1003:auth_096255",
+          "ordinal": 13756,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1003:auth_099916",
+          "ordinal": 17417,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1004,
+      "fixture_sha256": "cc220b016dd7160e15eeee27b33896ac9cecc6ce7ae6a80544a05b3abf789eea",
+      "entity_offset": 74000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 45,
+            "fp": 70,
+            "tn": 17239,
+            "fn": 146
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 438,
+            "fn": 1
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 45,
+            "fp": 84,
+            "tn": 17225,
+            "fn": 146
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 14,
+            "tn": 424,
+            "fn": 1
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 45,
+            "fp": 76,
+            "tn": 17233,
+            "fn": 146
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 432,
+            "fn": 1
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 2,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 6,
+        "admitted_fraud": 0,
+        "before_first_credit": 4,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 4,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1004:auth_083598",
+          "ordinal": 1099,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_084004",
+          "ordinal": 1505,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_084118",
+          "ordinal": 1619,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_084485",
+          "ordinal": 1986,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_085133",
+          "ordinal": 2634,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_086489",
+          "ordinal": 3990,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_087489",
+          "ordinal": 4990,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_087938",
+          "ordinal": 5439,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_088108",
+          "ordinal": 5609,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_088431",
+          "ordinal": 5932,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_091270",
+          "ordinal": 8771,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_093705",
+          "ordinal": 11206,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_096035",
+          "ordinal": 13536,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1004:auth_097842",
+          "ordinal": 15343,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1005,
+      "fixture_sha256": "23f9936bc23c01c0bce6f2710af986bbaa43a5696dd6ad7438bbbf3a0e3f55fe",
+      "entity_offset": 75000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 33,
+            "fp": 81,
+            "tn": 17234,
+            "fn": 152
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 437,
+            "fn": 0
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 33,
+            "fp": 89,
+            "tn": 17226,
+            "fn": 152
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 429,
+            "fn": 0
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 33,
+            "fp": 87,
+            "tn": 17228,
+            "fn": 152
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 431,
+            "fn": 0
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 2,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 6,
+        "admitted_fraud": 0,
+        "before_first_credit": 0,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 2,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1005:auth_086947",
+          "ordinal": 4448,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1005:auth_087329",
+          "ordinal": 4830,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1005:auth_088298",
+          "ordinal": 5799,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1005:auth_089922",
+          "ordinal": 7423,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1005:auth_090259",
+          "ordinal": 7760,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1005:auth_092881",
+          "ordinal": 10382,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1005:auth_095952",
+          "ordinal": 13453,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1005:auth_098651",
+          "ordinal": 16152,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1006,
+      "fixture_sha256": "eb70cb606da5fb6ea15e6eb1bc7997dcea9a192444f5c3242fce03efe57acb06",
+      "entity_offset": 76000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 32,
+            "fp": 61,
+            "tn": 17238,
+            "fn": 169
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 439,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 32,
+            "fp": 74,
+            "tn": 17225,
+            "fn": 169
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 13,
+            "tn": 426,
+            "fn": 2
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 32,
+            "fp": 68,
+            "tn": 17231,
+            "fn": 169
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 432,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 5,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1006:auth_083322",
+          "ordinal": 823,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_086082",
+          "ordinal": 3583,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_086332",
+          "ordinal": 3833,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_087233",
+          "ordinal": 4734,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_089093",
+          "ordinal": 6594,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_089670",
+          "ordinal": 7171,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_089973",
+          "ordinal": 7474,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_090501",
+          "ordinal": 8002,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_093168",
+          "ordinal": 10669,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_093521",
+          "ordinal": 11022,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_094246",
+          "ordinal": 11747,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_095737",
+          "ordinal": 13238,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1006:auth_098210",
+          "ordinal": 15711,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1007,
+      "fixture_sha256": "47c5527f2e6943ffb37517250c8d83aa73e206c2410b046f6bc5107e502992ed",
+      "entity_offset": 77000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 34,
+            "fp": 77,
+            "tn": 17248,
+            "fn": 141
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 441,
+            "fn": 2
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 34,
+            "fp": 89,
+            "tn": 17236,
+            "fn": 141
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 12,
+            "tn": 429,
+            "fn": 2
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 34,
+            "fp": 85,
+            "tn": 17240,
+            "fn": 141
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 433,
+            "fn": 2
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 0,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 8,
+        "admitted_fraud": 0,
+        "before_first_credit": 1,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 3,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1007:auth_084030",
+          "ordinal": 1531,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_085393",
+          "ordinal": 2894,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_085433",
+          "ordinal": 2934,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_086070",
+          "ordinal": 3571,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_087016",
+          "ordinal": 4517,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_088319",
+          "ordinal": 5820,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_089023",
+          "ordinal": 6524,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_093324",
+          "ordinal": 10825,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_094456",
+          "ordinal": 11957,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_094967",
+          "ordinal": 12468,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_096846",
+          "ordinal": 14347,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1007:auth_098832",
+          "ordinal": 16333,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1008,
+      "fixture_sha256": "70e2c5fb510f4525589018c1e7df49696b6bc670bded7bed8be872e0b4bb9ab8",
+      "entity_offset": 78000000,
+      "policies": {
+        "graph": {
+          "overall": {
+            "tp": 44,
+            "fp": 65,
+            "tn": 17226,
+            "fn": 165
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 446,
+            "fn": 3
+          }
+        },
+        "uncapped": {
+          "overall": {
+            "tp": 44,
+            "fp": 80,
+            "tn": 17211,
+            "fn": 165
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 15,
+            "tn": 431,
+            "fn": 3
+          }
+        },
+        "capped": {
+          "overall": {
+            "tp": 44,
+            "fp": 72,
+            "tn": 17219,
+            "fn": 165
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 439,
+            "fn": 3
+          }
+        }
+      },
+      "admission_totals": {
+        "unused_credits": 1,
+        "early_legitimate_before_later_denied_fraud": 0,
+        "cap_violations": 0,
+        "admitted": 7,
+        "admitted_fraud": 0,
+        "before_first_credit": 3,
+        "before_first_credit_fraud": 0,
+        "credits_spent": 5,
+        "credits_spent_fraud": 0
+      },
+      "opportunities": [
+        {
+          "id": "s1008:auth_083337",
+          "ordinal": 838,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_084279",
+          "ordinal": 1780,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_084448",
+          "ordinal": 1949,
+          "decision": "before_first_credit",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_085342",
+          "ordinal": 2843,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_086984",
+          "ordinal": 4485,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_087885",
+          "ordinal": 5386,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_087964",
+          "ordinal": 5465,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_090849",
+          "ordinal": 8350,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_092709",
+          "ordinal": 10210,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_094344",
+          "ordinal": 11845,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_094561",
+          "ordinal": 12062,
+          "decision": "admitted",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_094828",
+          "ordinal": 12329,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_095035",
+          "ordinal": 12536,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_095519",
+          "ordinal": 13020,
+          "decision": "credits_spent",
+          "fraud": 0
+        },
+        {
+          "id": "s1008:auth_098922",
+          "ordinal": 16423,
+          "decision": "admitted",
+          "fraud": 0
+        }
+      ]
+    }
+  ]
+}
