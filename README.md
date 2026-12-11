@@ -207,3 +207,13 @@ Every arrival prefix met the separate five-per-10,000 budget. All 146 admitted f
 **Decision: hold.** The cap removed 81 false alarms relative to the uncapped fallback and also removed its only additional true positive. The empirical interval for incremental cold recall versus the graph was [0, 0] because all 24 observed gains were zero. Future recall remains uncertain. These results measure alert decisions on ordinary synthetic traffic.
 
 Open the cold-start panel in the offline risk desk with `python demo.py`. Reproduce the full [scorecard and arrival ledger](artifacts/chronological-cap.json) with `python chronological_cap.py` and `cmp artifacts/chronological-cap.json build/chronological-cap.json`. The [preregistered protocol](docs/EXPERIMENT-013.md) fixes the cohort identities, budget, eligibility and decision criteria.
+
+### Does giving a denied review time to wait recover fraud?
+
+[Experiment 014](docs/EXPERIMENT-014.md) let an eligible request wait for the next earned review slot, for at most six hours or until its original deadline. Slots still accrued once per 2,000 arrivals. A FIFO queue held at most four requests and gave pending work priority over the current request.
+
+On 420,000 fresh mature synthetic authorizations, immediate expiry and deferral each flagged 1,028 of 4,994 frauds, including 1 of 41 cold-start frauds. False alarms rose from 1,968 to 1,970. Of 225 eligible fallback requests, 77 entered the queue. Five received a slot, 72 expired, and none encountered a full queue. Peak pending occupancy was two. Across all eligible requests the median decision wait was zero and p95 was six hours. Among queued requests, median, p95 and maximum were each six hours (nearest-rank percentiles).
+
+Deferral added five reviews and displaced three that immediate expiry would have admitted. All eight were legitimate authorizations. Every incremental credit and time bound held, but both policies breached at least one global operating limit in the same 11 of 24 cohorts. **Hold.** Recorded waits are simulated shadow-review time. No payment authorization was delayed.
+
+Generate the [cohort scorecard and decision ledger](artifacts/deferred-reviews.json) with `python deferred_reviews.py`, then run `cmp artifacts/deferred-reviews.json build/deferred-reviews.json`. Open the cold-start panel with `python demo.py` to compare operating limits, wait and displacement.

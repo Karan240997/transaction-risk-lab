@@ -85,10 +85,10 @@ def evaluate(seed, model):
                 admission_totals=summarize_admissions(log, len(rows)), opportunities=log)
 
 
-def summarize(cohorts):
+def compare_operating_limits(cohorts, policies):
     pooled = {}
     failures = {}
-    for p in POLICIES:
+    for p in policies:
         pooled[p] = {}
         failures[p] = []
         for group in ("overall", "cold"):
@@ -104,21 +104,31 @@ def summarize(cohorts):
             if reasons:
                 failures[p].append({"seed": c["seed"], "reasons": reasons})
 
-    cold = [c["policies"]["graph"]["cold"] for c in cohorts]
+    return pooled, failures
+
+
+def cold_recall_change(cohorts, control, candidate, random_seed):
+    cold = [c["policies"][control]["cold"] for c in cohorts]
     positives = np.array([m["tp"] + m["fn"] for m in cold])
-    gain = np.array([c["policies"]["capped"]["cold"]["tp"] - m["tp"]
+    gain = np.array([c["policies"][candidate]["cold"]["tp"] - m["tp"]
                      for c, m in zip(cohorts, cold, strict=True)])
-    draws = np.random.default_rng(985).integers(len(cohorts), size=(2_000, len(cohorts)))
+    draws = np.random.default_rng(random_seed).integers(len(cohorts), size=(2_000, len(cohorts)))
     denominators = positives[draws].sum(axis=1)
     valid = denominators > 0
     lifts = gain[draws].sum(axis=1)[valid] / denominators[valid]
-    totals = {k: sum(c["admission_totals"][k] for c in cohorts) for k in cohorts[0]["admission_totals"]}
     sufficient = positives.sum() >= 30 and np.count_nonzero(positives) >= 8
-    passes = sufficient and gain.sum() > 0 and not failures["capped"] and not totals["cap_violations"]
-    return dict(pooled=pooled, global_limit_failures=failures, admission_totals=totals,
-                cohorts_with_cold_fraud=int(np.count_nonzero(positives)), cold_sample_adequate=bool(sufficient),
+    return dict(cohorts_with_cold_fraud=int(np.count_nonzero(positives)), cold_sample_adequate=bool(sufficient),
                 cold_recall_gain_95=np.quantile(lifts, [.025, .975]).tolist() if len(lifts) else None,
-                undefined_bootstrap_draws=int((~valid).sum()),
+                undefined_bootstrap_draws=int((~valid).sum()))
+
+
+def summarize(cohorts):
+    pooled, failures = compare_operating_limits(cohorts, POLICIES)
+    evidence = cold_recall_change(cohorts, "graph", "capped", 985)
+    totals = {k: sum(c["admission_totals"][k] for c in cohorts) for k in cohorts[0]["admission_totals"]}
+    gain = pooled["capped"]["cold"]["tp"] - pooled["graph"]["cold"]["tp"]
+    passes = evidence["cold_sample_adequate"] and gain > 0 and not failures["capped"] and not totals["cap_violations"]
+    return dict(pooled=pooled, global_limit_failures=failures, admission_totals=totals, **evidence,
                 capped_decision="further shadow evaluation" if passes else "hold", model_release="hold")
 
 
