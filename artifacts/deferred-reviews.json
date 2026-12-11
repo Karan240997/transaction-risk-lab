@@ -1,0 +1,4050 @@
+{
+  "protocol": "5fbddecec6c91ebafe1bb857eee4c27fee7894ad",
+  "development_sha256": "303c00e1a888bd50be393eb945a9c57f4727ff0b68d93d24effa77fdc92cd11a",
+  "arrivals_per_credit": 2000,
+  "max_wait_seconds": 21600,
+  "pending_limit": 4,
+  "amount_cutoff": 21846,
+  "graph_cutoff": 0.5834505558013917,
+  "summary": {
+    "pooled": {
+      "immediate": {
+        "overall": {
+          "tp": 1028,
+          "fp": 1968,
+          "tn": 413038,
+          "fn": 3966,
+          "attempts": 420000,
+          "frauds": 4994,
+          "legitimate": 415006,
+          "false_alarms_per_10000_legitimate": 47.421001142152164,
+          "alerts_per_10000": 71.33333333333333,
+          "recall": 0.20584701641970365
+        },
+        "cold": {
+          "tp": 1,
+          "fp": 150,
+          "tn": 10543,
+          "fn": 40,
+          "attempts": 10734,
+          "frauds": 41,
+          "legitimate": 10693,
+          "false_alarms_per_10000_legitimate": 140.27868699148976,
+          "alerts_per_10000": 140.67449226756102,
+          "recall": 0.024390243902439025
+        }
+      },
+      "deferred": {
+        "overall": {
+          "tp": 1028,
+          "fp": 1970,
+          "tn": 413036,
+          "fn": 3966,
+          "attempts": 420000,
+          "frauds": 4994,
+          "legitimate": 415006,
+          "false_alarms_per_10000_legitimate": 47.46919321648362,
+          "alerts_per_10000": 71.38095238095238,
+          "recall": 0.20584701641970365
+        },
+        "cold": {
+          "tp": 1,
+          "fp": 152,
+          "tn": 10541,
+          "fn": 40,
+          "attempts": 10734,
+          "frauds": 41,
+          "legitimate": 10693,
+          "false_alarms_per_10000_legitimate": 142.14906948470963,
+          "alerts_per_10000": 142.53773057574062,
+          "recall": 0.024390243902439025
+        }
+      }
+    },
+    "global_limit_failures": {
+      "immediate": [
+        {
+          "seed": 1009,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1012,
+          "reasons": [
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1014,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 1015,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1017,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1018,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1021,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1028,
+          "reasons": [
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1029,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 1030,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1032,
+          "reasons": [
+            "false_alarms"
+          ]
+        }
+      ],
+      "deferred": [
+        {
+          "seed": 1009,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1012,
+          "reasons": [
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1014,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 1015,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1017,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1018,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1021,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1028,
+          "reasons": [
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1029,
+          "reasons": [
+            "false_alarms"
+          ]
+        },
+        {
+          "seed": 1030,
+          "reasons": [
+            "false_alarms",
+            "alert_demand"
+          ]
+        },
+        {
+          "seed": 1032,
+          "reasons": [
+            "false_alarms"
+          ]
+        }
+      ]
+    },
+    "cohorts_with_cold_fraud": 20,
+    "cold_sample_adequate": true,
+    "cold_recall_gain_95": [
+      0.0,
+      0.0
+    ],
+    "undefined_bootstrap_draws": 0,
+    "totals": {
+      "admitted_now": 148,
+      "admitted_from_queue": 5,
+      "expired": 72,
+      "overflow": 0,
+      "cap_violations": 0,
+      "time_violations": 0
+    },
+    "peak_pending": 2,
+    "all_wait_seconds": {
+      "n": 225,
+      "median": 0,
+      "p95": 21600,
+      "maximum": 21600
+    },
+    "queued_wait_seconds": {
+      "n": 77,
+      "median": 21600,
+      "p95": 21600,
+      "maximum": 21600
+    },
+    "added": {
+      "n": 5,
+      "fraud": 0
+    },
+    "displaced": {
+      "n": 3,
+      "fraud": 0
+    },
+    "deferred_decision": "hold",
+    "model_release": "hold"
+  },
+  "cohorts": [
+    {
+      "seed": 1009,
+      "fixture_sha256": "63daa7bf14a702aa90a013e71ee9782aecd691ea4a47f399894bac8fde726c69",
+      "entity_offset": 79000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 45,
+            "fp": 95,
+            "tn": 17178,
+            "fn": 182
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 423,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 45,
+            "fp": 95,
+            "tn": 17178,
+            "fn": 182
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 423,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 2,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 9,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 2,
+          "median": 14342,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1009:auth_085860",
+          "ordinal": 3361,
+          "arrival": 58036608,
+          "deadline": 58058208,
+          "reason": "admitted_now",
+          "decision_at": 58036608,
+          "spent_at": 3361,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_086846",
+          "ordinal": 4347,
+          "arrival": 58206988,
+          "deadline": 58228588,
+          "reason": "admitted_now",
+          "decision_at": 58206988,
+          "spent_at": 4347,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_088970",
+          "ordinal": 6471,
+          "arrival": 58574016,
+          "deadline": 58579199,
+          "reason": "admitted_now",
+          "decision_at": 58574016,
+          "spent_at": 6471,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_090740",
+          "ordinal": 8241,
+          "arrival": 58879872,
+          "deadline": 58901472,
+          "reason": "admitted_now",
+          "decision_at": 58879872,
+          "spent_at": 8241,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_090917",
+          "ordinal": 8418,
+          "arrival": 58910457,
+          "deadline": 58924799,
+          "reason": "expired",
+          "decision_at": 58924799,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_092062",
+          "ordinal": 9563,
+          "arrival": 59108313,
+          "deadline": 59129913,
+          "reason": "expired",
+          "decision_at": 59129913,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_094254",
+          "ordinal": 11755,
+          "arrival": 59487091,
+          "deadline": 59508691,
+          "reason": "admitted_now",
+          "decision_at": 59487091,
+          "spent_at": 11755,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_097385",
+          "ordinal": 14886,
+          "arrival": 60028128,
+          "deadline": 60047999,
+          "reason": "admitted_now",
+          "decision_at": 60028128,
+          "spent_at": 14886,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1009:auth_097447",
+          "ordinal": 14948,
+          "arrival": 60038841,
+          "deadline": 60047999,
+          "reason": "admitted_now",
+          "decision_at": 60038841,
+          "spent_at": 14948,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1010,
+      "fixture_sha256": "a9236a6adb76051eda8c58f61657221d9b5cf59a44a96224e1669f409a807264",
+      "entity_offset": 80000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 35,
+            "fp": 65,
+            "tn": 17219,
+            "fn": 181
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 443,
+            "fn": 4
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 35,
+            "fp": 65,
+            "tn": 17219,
+            "fn": 181
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 443,
+            "fn": 4
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 5,
+        "admitted_from_queue": 1,
+        "expired": 5,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 11,
+          "median": 11232,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 6,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1010:auth_082807",
+          "ordinal": 308,
+          "arrival": 57509049,
+          "deadline": 57530649,
+          "reason": "expired",
+          "decision_at": 57530649,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_087003",
+          "ordinal": 4504,
+          "arrival": 58234118,
+          "deadline": 58255718,
+          "reason": "admitted_now",
+          "decision_at": 58234118,
+          "spent_at": 4504,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_088133",
+          "ordinal": 5634,
+          "arrival": 58429382,
+          "deadline": 58450982,
+          "reason": "admitted_now",
+          "decision_at": 58429382,
+          "spent_at": 5634,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_088434",
+          "ordinal": 5935,
+          "arrival": 58481395,
+          "deadline": 58492799,
+          "reason": "admitted_from_queue",
+          "decision_at": 58492627,
+          "spent_at": 6000,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_088912",
+          "ordinal": 6413,
+          "arrival": 58563993,
+          "deadline": 58579199,
+          "reason": "expired",
+          "decision_at": 58579199,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_089046",
+          "ordinal": 6547,
+          "arrival": 58587148,
+          "deadline": 58608748,
+          "reason": "expired",
+          "decision_at": 58608748,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_092093",
+          "ordinal": 9594,
+          "arrival": 59113670,
+          "deadline": 59135270,
+          "reason": "admitted_now",
+          "decision_at": 59113670,
+          "spent_at": 9594,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_094037",
+          "ordinal": 11538,
+          "arrival": 59449593,
+          "deadline": 59471193,
+          "reason": "admitted_now",
+          "decision_at": 59449593,
+          "spent_at": 11538,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_094150",
+          "ordinal": 11651,
+          "arrival": 59469120,
+          "deadline": 59490720,
+          "reason": "expired",
+          "decision_at": 59490720,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_095681",
+          "ordinal": 13182,
+          "arrival": 59733676,
+          "deadline": 59755276,
+          "reason": "admitted_now",
+          "decision_at": 59733676,
+          "spent_at": 13182,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1010:auth_096071",
+          "ordinal": 13572,
+          "arrival": 59801068,
+          "deadline": 59822668,
+          "reason": "expired",
+          "decision_at": 59822668,
+          "immediate_admitted": false,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1011,
+      "fixture_sha256": "a8a59c14361c8f471f728b78fb18ac78f6f42252103bc2c0d8ba1ee680a9c2a4",
+      "entity_offset": 81000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 36,
+            "fp": 70,
+            "tn": 17246,
+            "fn": 148
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 465,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 36,
+            "fp": 70,
+            "tn": 17246,
+            "fn": 148
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 465,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 4,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 11,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 4,
+          "median": 5356,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1011:auth_085745",
+          "ordinal": 3246,
+          "arrival": 58016736,
+          "deadline": 58038336,
+          "reason": "admitted_now",
+          "decision_at": 58016736,
+          "spent_at": 3246,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_087507",
+          "ordinal": 5008,
+          "arrival": 58321209,
+          "deadline": 58342809,
+          "reason": "admitted_now",
+          "decision_at": 58321209,
+          "spent_at": 5008,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_089364",
+          "ordinal": 6865,
+          "arrival": 58642099,
+          "deadline": 58663699,
+          "reason": "admitted_now",
+          "decision_at": 58642099,
+          "spent_at": 6865,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_089785",
+          "ordinal": 7286,
+          "arrival": 58714848,
+          "deadline": 58736448,
+          "reason": "expired",
+          "decision_at": 58736448,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_091400",
+          "ordinal": 8901,
+          "arrival": 58993920,
+          "deadline": 59011199,
+          "reason": "admitted_now",
+          "decision_at": 58993920,
+          "spent_at": 8901,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_091469",
+          "ordinal": 8970,
+          "arrival": 59005843,
+          "deadline": 59011199,
+          "reason": "expired",
+          "decision_at": 59011199,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_092598",
+          "ordinal": 10099,
+          "arrival": 59200934,
+          "deadline": 59222534,
+          "reason": "admitted_now",
+          "decision_at": 59200934,
+          "spent_at": 10099,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_093150",
+          "ordinal": 10651,
+          "arrival": 59296320,
+          "deadline": 59317920,
+          "reason": "expired",
+          "decision_at": 59317920,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_093991",
+          "ordinal": 11492,
+          "arrival": 59441644,
+          "deadline": 59443199,
+          "reason": "expired",
+          "decision_at": 59443199,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_095561",
+          "ordinal": 13062,
+          "arrival": 59712940,
+          "deadline": 59734540,
+          "reason": "admitted_now",
+          "decision_at": 59712940,
+          "spent_at": 13062,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1011:auth_097961",
+          "ordinal": 15462,
+          "arrival": 60127660,
+          "deadline": 60134399,
+          "reason": "admitted_now",
+          "decision_at": 60127660,
+          "spent_at": 15462,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1012,
+      "fixture_sha256": "33bfd607490ec80b5a9b09952d3230830e65a3f165f522f4dcec025bc20b8ae1",
+      "entity_offset": 82000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 49,
+            "fp": 86,
+            "tn": 17190,
+            "fn": 175
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 442,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 49,
+            "fp": 86,
+            "tn": 17190,
+            "fn": 175
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 442,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 6,
+        "admitted_from_queue": 0,
+        "expired": 2,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 8,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 2,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1012:auth_082658",
+          "ordinal": 159,
+          "arrival": 57483302,
+          "deadline": 57504902,
+          "reason": "expired",
+          "decision_at": 57504902,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1012:auth_084159",
+          "ordinal": 1660,
+          "arrival": 57742675,
+          "deadline": 57764275,
+          "reason": "expired",
+          "decision_at": 57764275,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1012:auth_087111",
+          "ordinal": 4612,
+          "arrival": 58252780,
+          "deadline": 58274380,
+          "reason": "admitted_now",
+          "decision_at": 58252780,
+          "spent_at": 4612,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1012:auth_087203",
+          "ordinal": 4704,
+          "arrival": 58268678,
+          "deadline": 58290278,
+          "reason": "admitted_now",
+          "decision_at": 58268678,
+          "spent_at": 4704,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1012:auth_088815",
+          "ordinal": 6316,
+          "arrival": 58547232,
+          "deadline": 58568832,
+          "reason": "admitted_now",
+          "decision_at": 58547232,
+          "spent_at": 6316,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1012:auth_091177",
+          "ordinal": 8678,
+          "arrival": 58955385,
+          "deadline": 58976985,
+          "reason": "admitted_now",
+          "decision_at": 58955385,
+          "spent_at": 8678,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1012:auth_094545",
+          "ordinal": 12046,
+          "arrival": 59537376,
+          "deadline": 59558976,
+          "reason": "admitted_now",
+          "decision_at": 59537376,
+          "spent_at": 12046,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1012:auth_097731",
+          "ordinal": 15232,
+          "arrival": 60087916,
+          "deadline": 60109516,
+          "reason": "admitted_now",
+          "decision_at": 60087916,
+          "spent_at": 15232,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1013,
+      "fixture_sha256": "495fb50f948e584b3fed4fd57eb0c1f92a02a35e82eae98d0e43d059b8df365c",
+      "entity_offset": 83000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 37,
+            "fp": 70,
+            "tn": 17235,
+            "fn": 158
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 425,
+            "fn": 2
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 37,
+            "fp": 70,
+            "tn": 17235,
+            "fn": 158
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 425,
+            "fn": 2
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 8,
+        "admitted_from_queue": 0,
+        "expired": 1,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 9,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 1,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1013:auth_083032",
+          "ordinal": 533,
+          "arrival": 57547929,
+          "deadline": 57569529,
+          "reason": "expired",
+          "decision_at": 57569529,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_086451",
+          "ordinal": 3952,
+          "arrival": 58138732,
+          "deadline": 58147199,
+          "reason": "admitted_now",
+          "decision_at": 58138732,
+          "spent_at": 3952,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_087514",
+          "ordinal": 5015,
+          "arrival": 58322419,
+          "deadline": 58344019,
+          "reason": "admitted_now",
+          "decision_at": 58322419,
+          "spent_at": 5015,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_091461",
+          "ordinal": 8962,
+          "arrival": 59004460,
+          "deadline": 59011199,
+          "reason": "admitted_now",
+          "decision_at": 59004460,
+          "spent_at": 8962,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_092535",
+          "ordinal": 10036,
+          "arrival": 59190048,
+          "deadline": 59211648,
+          "reason": "admitted_now",
+          "decision_at": 59190048,
+          "spent_at": 10036,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_093361",
+          "ordinal": 10862,
+          "arrival": 59332780,
+          "deadline": 59354380,
+          "reason": "admitted_now",
+          "decision_at": 59332780,
+          "spent_at": 10862,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_096083",
+          "ordinal": 13584,
+          "arrival": 59803142,
+          "deadline": 59824742,
+          "reason": "admitted_now",
+          "decision_at": 59803142,
+          "spent_at": 13584,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_096811",
+          "ordinal": 14312,
+          "arrival": 59928940,
+          "deadline": 59950540,
+          "reason": "admitted_now",
+          "decision_at": 59928940,
+          "spent_at": 14312,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1013:auth_099517",
+          "ordinal": 17018,
+          "arrival": 60396537,
+          "deadline": 60418137,
+          "reason": "admitted_now",
+          "decision_at": 60396537,
+          "spent_at": 17018,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1014,
+      "fixture_sha256": "9d358604861660da46f028d7328942f479597f2b799e5e335bd01663ee097c5e",
+      "entity_offset": 84000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 32,
+            "fp": 90,
+            "tn": 17223,
+            "fn": 155
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 435,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 32,
+            "fp": 90,
+            "tn": 17223,
+            "fn": 155
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 435,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 1,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 8,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 1,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1014:auth_082782",
+          "ordinal": 283,
+          "arrival": 57504729,
+          "deadline": 57526329,
+          "reason": "expired",
+          "decision_at": 57526329,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1014:auth_086497",
+          "ordinal": 3998,
+          "arrival": 58146681,
+          "deadline": 58147199,
+          "reason": "admitted_now",
+          "decision_at": 58146681,
+          "spent_at": 3998,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1014:auth_089139",
+          "ordinal": 6640,
+          "arrival": 58603219,
+          "deadline": 58624819,
+          "reason": "admitted_now",
+          "decision_at": 58603219,
+          "spent_at": 6640,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1014:auth_089632",
+          "ordinal": 7133,
+          "arrival": 58688409,
+          "deadline": 58710009,
+          "reason": "admitted_now",
+          "decision_at": 58688409,
+          "spent_at": 7133,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1014:auth_090996",
+          "ordinal": 8497,
+          "arrival": 58924108,
+          "deadline": 58924799,
+          "reason": "admitted_now",
+          "decision_at": 58924108,
+          "spent_at": 8497,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1014:auth_096538",
+          "ordinal": 14039,
+          "arrival": 59881766,
+          "deadline": 59903366,
+          "reason": "admitted_now",
+          "decision_at": 59881766,
+          "spent_at": 14039,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1014:auth_098795",
+          "ordinal": 16296,
+          "arrival": 60271776,
+          "deadline": 60293376,
+          "reason": "admitted_now",
+          "decision_at": 60271776,
+          "spent_at": 16296,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1014:auth_099095",
+          "ordinal": 16596,
+          "arrival": 60323616,
+          "deadline": 60345216,
+          "reason": "admitted_now",
+          "decision_at": 60323616,
+          "spent_at": 16596,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1015,
+      "fixture_sha256": "75c3710ebf4fd593ae843bf36e4bafb0056d4af8a18154d0145b6a964f6f2708",
+      "entity_offset": 85000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 40,
+            "fp": 103,
+            "tn": 17184,
+            "fn": 173
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 453,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 40,
+            "fp": 103,
+            "tn": 17184,
+            "fn": 173
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 453,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 5,
+        "admitted_from_queue": 0,
+        "expired": 1,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 6,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 1,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1015:auth_082524",
+          "ordinal": 25,
+          "arrival": 57460147,
+          "deadline": 57481747,
+          "reason": "expired",
+          "decision_at": 57481747,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1015:auth_086500",
+          "ordinal": 4001,
+          "arrival": 58147200,
+          "deadline": 58168800,
+          "reason": "admitted_now",
+          "decision_at": 58147200,
+          "spent_at": 4001,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1015:auth_087017",
+          "ordinal": 4518,
+          "arrival": 58236537,
+          "deadline": 58258137,
+          "reason": "admitted_now",
+          "decision_at": 58236537,
+          "spent_at": 4518,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1015:auth_088746",
+          "ordinal": 6247,
+          "arrival": 58535308,
+          "deadline": 58556908,
+          "reason": "admitted_now",
+          "decision_at": 58535308,
+          "spent_at": 6247,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1015:auth_095093",
+          "ordinal": 12594,
+          "arrival": 59632070,
+          "deadline": 59653670,
+          "reason": "admitted_now",
+          "decision_at": 59632070,
+          "spent_at": 12594,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1015:auth_099577",
+          "ordinal": 17078,
+          "arrival": 60406905,
+          "deadline": 60428505,
+          "reason": "admitted_now",
+          "decision_at": 60406905,
+          "spent_at": 17078,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1016,
+      "fixture_sha256": "deb05f0dc8e0797c4c8ced99eaca29ff25fdd8623e967b5712749519e2c2d8fc",
+      "entity_offset": 86000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 34,
+            "fp": 60,
+            "tn": 17228,
+            "fn": 178
+          },
+          "cold": {
+            "tp": 1,
+            "fp": 6,
+            "tn": 441,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 34,
+            "fp": 60,
+            "tn": 17228,
+            "fn": 178
+          },
+          "cold": {
+            "tp": 1,
+            "fp": 6,
+            "tn": 441,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 4,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 11,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 4,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1016:auth_083660",
+          "ordinal": 1161,
+          "arrival": 57656448,
+          "deadline": 57678048,
+          "reason": "expired",
+          "decision_at": 57678048,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_084125",
+          "ordinal": 1626,
+          "arrival": 57736800,
+          "deadline": 57758400,
+          "reason": "expired",
+          "decision_at": 57758400,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_084352",
+          "ordinal": 1853,
+          "arrival": 57776025,
+          "deadline": 57797625,
+          "reason": "expired",
+          "decision_at": 57797625,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_085391",
+          "ordinal": 2892,
+          "arrival": 57955564,
+          "deadline": 57974399,
+          "reason": "admitted_now",
+          "decision_at": 57955564,
+          "spent_at": 2892,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_085647",
+          "ordinal": 3148,
+          "arrival": 57999801,
+          "deadline": 58021401,
+          "reason": "expired",
+          "decision_at": 58021401,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_087747",
+          "ordinal": 5248,
+          "arrival": 58362681,
+          "deadline": 58384281,
+          "reason": "admitted_now",
+          "decision_at": 58362681,
+          "spent_at": 5248,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_091922",
+          "ordinal": 9423,
+          "arrival": 59084121,
+          "deadline": 59097599,
+          "reason": "admitted_now",
+          "decision_at": 59084121,
+          "spent_at": 9423,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_092769",
+          "ordinal": 10270,
+          "arrival": 59230483,
+          "deadline": 59252083,
+          "reason": "admitted_now",
+          "decision_at": 59230483,
+          "spent_at": 10270,
+          "immediate_admitted": true,
+          "fraud": 1
+        },
+        {
+          "id": "s1016:auth_094267",
+          "ordinal": 11768,
+          "arrival": 59489337,
+          "deadline": 59510937,
+          "reason": "admitted_now",
+          "decision_at": 59489337,
+          "spent_at": 11768,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_095020",
+          "ordinal": 12521,
+          "arrival": 59619456,
+          "deadline": 59641056,
+          "reason": "admitted_now",
+          "decision_at": 59619456,
+          "spent_at": 12521,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1016:auth_098754",
+          "ordinal": 16255,
+          "arrival": 60264691,
+          "deadline": 60286291,
+          "reason": "admitted_now",
+          "decision_at": 60264691,
+          "spent_at": 16255,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1017,
+      "fixture_sha256": "56b5ee9d30773b75d5c05a568eca70de204f063d4e262dff32ddb34fd3033bf0",
+      "entity_offset": 87000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 51,
+            "fp": 103,
+            "tn": 17204,
+            "fn": 142
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 439,
+            "fn": 0
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 51,
+            "fp": 103,
+            "tn": 17204,
+            "fn": 142
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 439,
+            "fn": 0
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 5,
+        "admitted_from_queue": 0,
+        "expired": 2,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 7,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 2,
+          "median": 15206,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1017:auth_083912",
+          "ordinal": 1413,
+          "arrival": 57699993,
+          "deadline": 57715199,
+          "reason": "expired",
+          "decision_at": 57715199,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1017:auth_084329",
+          "ordinal": 1830,
+          "arrival": 57772051,
+          "deadline": 57793651,
+          "reason": "expired",
+          "decision_at": 57793651,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1017:auth_089296",
+          "ordinal": 6797,
+          "arrival": 58630348,
+          "deadline": 58651948,
+          "reason": "admitted_now",
+          "decision_at": 58630348,
+          "spent_at": 6797,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1017:auth_094451",
+          "ordinal": 11952,
+          "arrival": 59521132,
+          "deadline": 59529599,
+          "reason": "admitted_now",
+          "decision_at": 59521132,
+          "spent_at": 11952,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1017:auth_096831",
+          "ordinal": 14332,
+          "arrival": 59932396,
+          "deadline": 59953996,
+          "reason": "admitted_now",
+          "decision_at": 59932396,
+          "spent_at": 14332,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1017:auth_097001",
+          "ordinal": 14502,
+          "arrival": 59961772,
+          "deadline": 59983372,
+          "reason": "admitted_now",
+          "decision_at": 59961772,
+          "spent_at": 14502,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1017:auth_099673",
+          "ordinal": 17174,
+          "arrival": 60423494,
+          "deadline": 60445094,
+          "reason": "admitted_now",
+          "decision_at": 60423494,
+          "spent_at": 17174,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1018,
+      "fixture_sha256": "b25b0cfdb26431add261253578e812a272956684cfbf54568217a8b78aa2befa",
+      "entity_offset": 88000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 44,
+            "fp": 98,
+            "tn": 17200,
+            "fn": 158
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 439,
+            "fn": 2
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 44,
+            "fp": 98,
+            "tn": 17200,
+            "fn": 158
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 439,
+            "fn": 2
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 6,
+        "admitted_from_queue": 0,
+        "expired": 2,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 8,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 2,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1018:auth_083714",
+          "ordinal": 1215,
+          "arrival": 57665779,
+          "deadline": 57687379,
+          "reason": "expired",
+          "decision_at": 57687379,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1018:auth_087511",
+          "ordinal": 5012,
+          "arrival": 58321900,
+          "deadline": 58343500,
+          "reason": "admitted_now",
+          "decision_at": 58321900,
+          "spent_at": 5012,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1018:auth_089640",
+          "ordinal": 7141,
+          "arrival": 58689792,
+          "deadline": 58711392,
+          "reason": "admitted_now",
+          "decision_at": 58689792,
+          "spent_at": 7141,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1018:auth_089835",
+          "ordinal": 7336,
+          "arrival": 58723488,
+          "deadline": 58745088,
+          "reason": "admitted_now",
+          "decision_at": 58723488,
+          "spent_at": 7336,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1018:auth_090090",
+          "ordinal": 7591,
+          "arrival": 58767552,
+          "deadline": 58789152,
+          "reason": "expired",
+          "decision_at": 58789152,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1018:auth_093135",
+          "ordinal": 10636,
+          "arrival": 59293728,
+          "deadline": 59315328,
+          "reason": "admitted_now",
+          "decision_at": 59293728,
+          "spent_at": 10636,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1018:auth_096140",
+          "ordinal": 13641,
+          "arrival": 59812992,
+          "deadline": 59834592,
+          "reason": "admitted_now",
+          "decision_at": 59812992,
+          "spent_at": 13641,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1018:auth_098977",
+          "ordinal": 16478,
+          "arrival": 60303225,
+          "deadline": 60307199,
+          "reason": "admitted_now",
+          "decision_at": 60303225,
+          "spent_at": 16478,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1019,
+      "fixture_sha256": "129de5fae233ca799e6a554d0a1624df14e83cdc3f5dac0ea32c736cb8e41330",
+      "entity_offset": 89000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 49,
+            "fp": 80,
+            "tn": 17204,
+            "fn": 167
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 446,
+            "fn": 0
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 49,
+            "fp": 80,
+            "tn": 17204,
+            "fn": 167
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 446,
+            "fn": 0
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 3,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 10,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 3,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1019:auth_082946",
+          "ordinal": 447,
+          "arrival": 57533068,
+          "deadline": 57542399,
+          "reason": "expired",
+          "decision_at": 57542399,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_084040",
+          "ordinal": 1541,
+          "arrival": 57722112,
+          "deadline": 57743712,
+          "reason": "expired",
+          "decision_at": 57743712,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_084241",
+          "ordinal": 1742,
+          "arrival": 57756844,
+          "deadline": 57778444,
+          "reason": "expired",
+          "decision_at": 57778444,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_085077",
+          "ordinal": 2578,
+          "arrival": 57901305,
+          "deadline": 57922905,
+          "reason": "admitted_now",
+          "decision_at": 57901305,
+          "spent_at": 2578,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_086921",
+          "ordinal": 4422,
+          "arrival": 58219948,
+          "deadline": 58233599,
+          "reason": "admitted_now",
+          "decision_at": 58219948,
+          "spent_at": 4422,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_088817",
+          "ordinal": 6318,
+          "arrival": 58547577,
+          "deadline": 58569177,
+          "reason": "admitted_now",
+          "decision_at": 58547577,
+          "spent_at": 6318,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_091506",
+          "ordinal": 9007,
+          "arrival": 59012236,
+          "deadline": 59033836,
+          "reason": "admitted_now",
+          "decision_at": 59012236,
+          "spent_at": 9007,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_094503",
+          "ordinal": 12004,
+          "arrival": 59530118,
+          "deadline": 59551718,
+          "reason": "admitted_now",
+          "decision_at": 59530118,
+          "spent_at": 12004,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_096734",
+          "ordinal": 14235,
+          "arrival": 59915635,
+          "deadline": 59937235,
+          "reason": "admitted_now",
+          "decision_at": 59915635,
+          "spent_at": 14235,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1019:auth_099138",
+          "ordinal": 16639,
+          "arrival": 60331046,
+          "deadline": 60352646,
+          "reason": "admitted_now",
+          "decision_at": 60331046,
+          "spent_at": 16639,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1020,
+      "fixture_sha256": "b7e1a3e1204fe730f3a5156d44fc31044a2f893ebb1f136eab28b7e98f1b68fa",
+      "entity_offset": 90000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 51,
+            "fp": 78,
+            "tn": 17236,
+            "fn": 135
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 424,
+            "fn": 0
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 51,
+            "fp": 78,
+            "tn": 17236,
+            "fn": 135
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 424,
+            "fn": 0
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 4,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 11,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 4,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1020:auth_083226",
+          "ordinal": 727,
+          "arrival": 57581452,
+          "deadline": 57603052,
+          "reason": "expired",
+          "decision_at": 57603052,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_084635",
+          "ordinal": 2136,
+          "arrival": 57824928,
+          "deadline": 57846528,
+          "reason": "admitted_now",
+          "decision_at": 57824928,
+          "spent_at": 2136,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_085239",
+          "ordinal": 2740,
+          "arrival": 57929299,
+          "deadline": 57950899,
+          "reason": "expired",
+          "decision_at": 57950899,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_088010",
+          "ordinal": 5511,
+          "arrival": 58408128,
+          "deadline": 58429728,
+          "reason": "admitted_now",
+          "decision_at": 58408128,
+          "spent_at": 5511,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_088341",
+          "ordinal": 5842,
+          "arrival": 58465324,
+          "deadline": 58486924,
+          "reason": "expired",
+          "decision_at": 58486924,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_089822",
+          "ordinal": 7323,
+          "arrival": 58721241,
+          "deadline": 58742841,
+          "reason": "admitted_now",
+          "decision_at": 58721241,
+          "spent_at": 7323,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_091205",
+          "ordinal": 8706,
+          "arrival": 58960224,
+          "deadline": 58981824,
+          "reason": "admitted_now",
+          "decision_at": 58960224,
+          "spent_at": 8706,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_093026",
+          "ordinal": 10527,
+          "arrival": 59274892,
+          "deadline": 59296492,
+          "reason": "admitted_now",
+          "decision_at": 59274892,
+          "spent_at": 10527,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_093185",
+          "ordinal": 10686,
+          "arrival": 59302368,
+          "deadline": 59323968,
+          "reason": "expired",
+          "decision_at": 59323968,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_096608",
+          "ordinal": 14109,
+          "arrival": 59893862,
+          "deadline": 59915462,
+          "reason": "admitted_now",
+          "decision_at": 59893862,
+          "spent_at": 14109,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1020:auth_098947",
+          "ordinal": 16448,
+          "arrival": 60298041,
+          "deadline": 60307199,
+          "reason": "admitted_now",
+          "decision_at": 60298041,
+          "spent_at": 16448,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1021,
+      "fixture_sha256": "a8b995b085b8e720669ffd09e0ae7100b9ff9b8c3112a0002e2f2d6b3b26e981",
+      "entity_offset": 91000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 52,
+            "fp": 100,
+            "tn": 17165,
+            "fn": 183
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 444,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 52,
+            "fp": 100,
+            "tn": 17165,
+            "fn": 183
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 444,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 2,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 9,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 2,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1021:auth_082536",
+          "ordinal": 37,
+          "arrival": 57462220,
+          "deadline": 57483820,
+          "reason": "expired",
+          "decision_at": 57483820,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_083542",
+          "ordinal": 1043,
+          "arrival": 57636057,
+          "deadline": 57657657,
+          "reason": "expired",
+          "decision_at": 57657657,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_087911",
+          "ordinal": 5412,
+          "arrival": 58391020,
+          "deadline": 58406399,
+          "reason": "admitted_now",
+          "decision_at": 58391020,
+          "spent_at": 5412,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_090037",
+          "ordinal": 7538,
+          "arrival": 58758393,
+          "deadline": 58779993,
+          "reason": "admitted_now",
+          "decision_at": 58758393,
+          "spent_at": 7538,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_090200",
+          "ordinal": 7701,
+          "arrival": 58786560,
+          "deadline": 58808160,
+          "reason": "admitted_now",
+          "decision_at": 58786560,
+          "spent_at": 7701,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_092994",
+          "ordinal": 10495,
+          "arrival": 59269363,
+          "deadline": 59270399,
+          "reason": "admitted_now",
+          "decision_at": 59269363,
+          "spent_at": 10495,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_094627",
+          "ordinal": 12128,
+          "arrival": 59551545,
+          "deadline": 59573145,
+          "reason": "admitted_now",
+          "decision_at": 59551545,
+          "spent_at": 12128,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_095056",
+          "ordinal": 12557,
+          "arrival": 59625676,
+          "deadline": 59647276,
+          "reason": "admitted_now",
+          "decision_at": 59625676,
+          "spent_at": 12557,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1021:auth_097627",
+          "ordinal": 15128,
+          "arrival": 60069945,
+          "deadline": 60091545,
+          "reason": "admitted_now",
+          "decision_at": 60069945,
+          "spent_at": 15128,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1022,
+      "fixture_sha256": "5bdcb85ddc723afc61067cf1a281b7972b0fc232cf47245e35830dda11a38ef0",
+      "entity_offset": 92000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 48,
+            "fp": 82,
+            "tn": 17174,
+            "fn": 196
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 424,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 48,
+            "fp": 82,
+            "tn": 17174,
+            "fn": 196
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 424,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 2,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 1,
+        "expired": 3,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 11,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 4,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1022:auth_083325",
+          "ordinal": 826,
+          "arrival": 57598560,
+          "deadline": 57620160,
+          "reason": "expired",
+          "decision_at": 57620160,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_084668",
+          "ordinal": 2169,
+          "arrival": 57830630,
+          "deadline": 57852230,
+          "reason": "admitted_now",
+          "decision_at": 57830630,
+          "spent_at": 2169,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_086785",
+          "ordinal": 4286,
+          "arrival": 58196448,
+          "deadline": 58218048,
+          "reason": "admitted_now",
+          "decision_at": 58196448,
+          "spent_at": 4286,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_090738",
+          "ordinal": 8239,
+          "arrival": 58879526,
+          "deadline": 58901126,
+          "reason": "admitted_now",
+          "decision_at": 58879526,
+          "spent_at": 8239,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_091550",
+          "ordinal": 9051,
+          "arrival": 59019840,
+          "deadline": 59041440,
+          "reason": "admitted_now",
+          "decision_at": 59019840,
+          "spent_at": 9051,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_092423",
+          "ordinal": 9924,
+          "arrival": 59170694,
+          "deadline": 59183999,
+          "reason": "admitted_from_queue",
+          "decision_at": 59183827,
+          "spent_at": 10000,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_093697",
+          "ordinal": 11198,
+          "arrival": 59390841,
+          "deadline": 59412441,
+          "reason": "expired",
+          "decision_at": 59412441,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_093799",
+          "ordinal": 11300,
+          "arrival": 59408467,
+          "deadline": 59430067,
+          "reason": "expired",
+          "decision_at": 59430067,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_095259",
+          "ordinal": 12760,
+          "arrival": 59660755,
+          "deadline": 59682355,
+          "reason": "admitted_now",
+          "decision_at": 59660755,
+          "spent_at": 12760,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_096540",
+          "ordinal": 14041,
+          "arrival": 59882112,
+          "deadline": 59903712,
+          "reason": "admitted_now",
+          "decision_at": 59882112,
+          "spent_at": 14041,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1022:auth_099507",
+          "ordinal": 17008,
+          "arrival": 60394809,
+          "deadline": 60416409,
+          "reason": "admitted_now",
+          "decision_at": 60394809,
+          "spent_at": 17008,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1023,
+      "fixture_sha256": "686fabc893b34b4be35727a9b77ff90e27e45eb92532181422332d83c75aa7ec",
+      "entity_offset": 93000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 47,
+            "fp": 77,
+            "tn": 17218,
+            "fn": 158
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 436,
+            "fn": 3
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 47,
+            "fp": 77,
+            "tn": 17218,
+            "fn": 158
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 436,
+            "fn": 3
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 6,
+        "admitted_from_queue": 0,
+        "expired": 4,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 10,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 4,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1023:auth_083182",
+          "ordinal": 683,
+          "arrival": 57573849,
+          "deadline": 57595449,
+          "reason": "expired",
+          "decision_at": 57595449,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_084537",
+          "ordinal": 2038,
+          "arrival": 57807993,
+          "deadline": 57829593,
+          "reason": "admitted_now",
+          "decision_at": 57807993,
+          "spent_at": 2038,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_086235",
+          "ordinal": 3736,
+          "arrival": 58101408,
+          "deadline": 58123008,
+          "reason": "expired",
+          "decision_at": 58123008,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_087168",
+          "ordinal": 4669,
+          "arrival": 58262630,
+          "deadline": 58284230,
+          "reason": "admitted_now",
+          "decision_at": 58262630,
+          "spent_at": 4669,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_087332",
+          "ordinal": 4833,
+          "arrival": 58290969,
+          "deadline": 58312569,
+          "reason": "expired",
+          "decision_at": 58312569,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_089101",
+          "ordinal": 6602,
+          "arrival": 58596652,
+          "deadline": 58618252,
+          "reason": "admitted_now",
+          "decision_at": 58596652,
+          "spent_at": 6602,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_090794",
+          "ordinal": 8295,
+          "arrival": 58889203,
+          "deadline": 58910803,
+          "reason": "admitted_now",
+          "decision_at": 58889203,
+          "spent_at": 8295,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_091058",
+          "ordinal": 8559,
+          "arrival": 58934822,
+          "deadline": 58956422,
+          "reason": "expired",
+          "decision_at": 58956422,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_094467",
+          "ordinal": 11968,
+          "arrival": 59523897,
+          "deadline": 59529599,
+          "reason": "admitted_now",
+          "decision_at": 59523897,
+          "spent_at": 11968,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1023:auth_094648",
+          "ordinal": 12149,
+          "arrival": 59555174,
+          "deadline": 59576774,
+          "reason": "admitted_now",
+          "decision_at": 59555174,
+          "spent_at": 12149,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1024,
+      "fixture_sha256": "87faafd86fcc21440f75841af1b6c51a48e18448390258c2d5b61126c9c3a62a",
+      "entity_offset": 94000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 44,
+            "fp": 70,
+            "tn": 17225,
+            "fn": 161
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 445,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 44,
+            "fp": 70,
+            "tn": 17225,
+            "fn": 161
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 445,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 6,
+        "admitted_from_queue": 0,
+        "expired": 6,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 12,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 6,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1024:auth_082680",
+          "ordinal": 181,
+          "arrival": 57487104,
+          "deadline": 57508704,
+          "reason": "expired",
+          "decision_at": 57508704,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_083750",
+          "ordinal": 1251,
+          "arrival": 57672000,
+          "deadline": 57693600,
+          "reason": "expired",
+          "decision_at": 57693600,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_084851",
+          "ordinal": 2352,
+          "arrival": 57862252,
+          "deadline": 57883852,
+          "reason": "admitted_now",
+          "decision_at": 57862252,
+          "spent_at": 2352,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_087936",
+          "ordinal": 5437,
+          "arrival": 58395340,
+          "deadline": 58406399,
+          "reason": "admitted_now",
+          "decision_at": 58395340,
+          "spent_at": 5437,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_088282",
+          "ordinal": 5783,
+          "arrival": 58455129,
+          "deadline": 58476729,
+          "reason": "expired",
+          "decision_at": 58476729,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_088848",
+          "ordinal": 6349,
+          "arrival": 58552934,
+          "deadline": 58574534,
+          "reason": "admitted_now",
+          "decision_at": 58552934,
+          "spent_at": 6349,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_089504",
+          "ordinal": 7005,
+          "arrival": 58666291,
+          "deadline": 58687891,
+          "reason": "expired",
+          "decision_at": 58687891,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_091035",
+          "ordinal": 8536,
+          "arrival": 58930848,
+          "deadline": 58952448,
+          "reason": "admitted_now",
+          "decision_at": 58930848,
+          "spent_at": 8536,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_091091",
+          "ordinal": 8592,
+          "arrival": 58940524,
+          "deadline": 58962124,
+          "reason": "expired",
+          "decision_at": 58962124,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_091826",
+          "ordinal": 9327,
+          "arrival": 59067532,
+          "deadline": 59089132,
+          "reason": "expired",
+          "decision_at": 59089132,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_096038",
+          "ordinal": 13539,
+          "arrival": 59795366,
+          "deadline": 59816966,
+          "reason": "admitted_now",
+          "decision_at": 59795366,
+          "spent_at": 13539,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1024:auth_096227",
+          "ordinal": 13728,
+          "arrival": 59828025,
+          "deadline": 59849625,
+          "reason": "admitted_now",
+          "decision_at": 59828025,
+          "spent_at": 13728,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1025,
+      "fixture_sha256": "c56ce948228e5209ca05d497ea367841b2dc6ad24b3159fc55ee26179876a7a7",
+      "entity_offset": 95000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 42,
+            "fp": 72,
+            "tn": 17238,
+            "fn": 148
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 444,
+            "fn": 3
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 42,
+            "fp": 72,
+            "tn": 17238,
+            "fn": 148
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 5,
+            "tn": 444,
+            "fn": 3
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 5,
+        "admitted_from_queue": 0,
+        "expired": 1,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 6,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 1,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1025:auth_083640",
+          "ordinal": 1141,
+          "arrival": 57652992,
+          "deadline": 57674592,
+          "reason": "expired",
+          "decision_at": 57674592,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1025:auth_086534",
+          "ordinal": 4035,
+          "arrival": 58153075,
+          "deadline": 58174675,
+          "reason": "admitted_now",
+          "decision_at": 58153075,
+          "spent_at": 4035,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1025:auth_087230",
+          "ordinal": 4731,
+          "arrival": 58273344,
+          "deadline": 58294944,
+          "reason": "admitted_now",
+          "decision_at": 58273344,
+          "spent_at": 4731,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1025:auth_090291",
+          "ordinal": 7792,
+          "arrival": 58802284,
+          "deadline": 58823884,
+          "reason": "admitted_now",
+          "decision_at": 58802284,
+          "spent_at": 7792,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1025:auth_090767",
+          "ordinal": 8268,
+          "arrival": 58884537,
+          "deadline": 58906137,
+          "reason": "admitted_now",
+          "decision_at": 58884537,
+          "spent_at": 8268,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1025:auth_098013",
+          "ordinal": 15514,
+          "arrival": 60136646,
+          "deadline": 60158246,
+          "reason": "admitted_now",
+          "decision_at": 60136646,
+          "spent_at": 15514,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1026,
+      "fixture_sha256": "cb67c0b0b6ba38cdb8a426081eea77fd5aa1803a9623f576031d0396ad7e1e78",
+      "entity_offset": 96000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 35,
+            "fp": 71,
+            "tn": 17245,
+            "fn": 149
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 446,
+            "fn": 4
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 35,
+            "fp": 71,
+            "tn": 17245,
+            "fn": 149
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 446,
+            "fn": 4
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 3,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 10,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 3,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1026:auth_083851",
+          "ordinal": 1352,
+          "arrival": 57689452,
+          "deadline": 57711052,
+          "reason": "expired",
+          "decision_at": 57711052,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_085345",
+          "ordinal": 2846,
+          "arrival": 57947616,
+          "deadline": 57969216,
+          "reason": "admitted_now",
+          "decision_at": 57947616,
+          "spent_at": 2846,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_085488",
+          "ordinal": 2989,
+          "arrival": 57972326,
+          "deadline": 57974399,
+          "reason": "expired",
+          "decision_at": 57974399,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_088701",
+          "ordinal": 6202,
+          "arrival": 58527532,
+          "deadline": 58549132,
+          "reason": "admitted_now",
+          "decision_at": 58527532,
+          "spent_at": 6202,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_090385",
+          "ordinal": 7886,
+          "arrival": 58818528,
+          "deadline": 58838399,
+          "reason": "admitted_now",
+          "decision_at": 58818528,
+          "spent_at": 7886,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_091312",
+          "ordinal": 8813,
+          "arrival": 58978713,
+          "deadline": 59000313,
+          "reason": "admitted_now",
+          "decision_at": 58978713,
+          "spent_at": 8813,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_093630",
+          "ordinal": 11131,
+          "arrival": 59379264,
+          "deadline": 59400864,
+          "reason": "admitted_now",
+          "decision_at": 59379264,
+          "spent_at": 11131,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_094272",
+          "ordinal": 11773,
+          "arrival": 59490201,
+          "deadline": 59511801,
+          "reason": "expired",
+          "decision_at": 59511801,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_095144",
+          "ordinal": 12645,
+          "arrival": 59640883,
+          "deadline": 59662483,
+          "reason": "admitted_now",
+          "decision_at": 59640883,
+          "spent_at": 12645,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1026:auth_097590",
+          "ordinal": 15091,
+          "arrival": 60063552,
+          "deadline": 60085152,
+          "reason": "admitted_now",
+          "decision_at": 60063552,
+          "spent_at": 15091,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1027,
+      "fixture_sha256": "37d6d73fcb06d792f88ab1cb16c2caebe7373b25ab63f4e0b4417c7ac4411258",
+      "entity_offset": 97000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 35,
+            "fp": 72,
+            "tn": 17219,
+            "fn": 174
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 451,
+            "fn": 2
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 35,
+            "fp": 73,
+            "tn": 17218,
+            "fn": 174
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 450,
+            "fn": 2
+          }
+        }
+      },
+      "peak_pending": 2,
+      "operations": {
+        "admitted_now": 6,
+        "admitted_from_queue": 1,
+        "expired": 2,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 9,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 3,
+          "median": 19354,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1027:auth_085840",
+          "ordinal": 3341,
+          "arrival": 58033152,
+          "deadline": 58054752,
+          "reason": "admitted_now",
+          "decision_at": 58033152,
+          "spent_at": 3341,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_086763",
+          "ordinal": 4264,
+          "arrival": 58192646,
+          "deadline": 58214246,
+          "reason": "admitted_now",
+          "decision_at": 58192646,
+          "spent_at": 4264,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_088580",
+          "ordinal": 6081,
+          "arrival": 58506624,
+          "deadline": 58528224,
+          "reason": "admitted_now",
+          "decision_at": 58506624,
+          "spent_at": 6081,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_091137",
+          "ordinal": 8638,
+          "arrival": 58948473,
+          "deadline": 58970073,
+          "reason": "admitted_now",
+          "decision_at": 58948473,
+          "spent_at": 8638,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_091563",
+          "ordinal": 9064,
+          "arrival": 59022086,
+          "deadline": 59043686,
+          "reason": "expired",
+          "decision_at": 59043686,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_093794",
+          "ordinal": 11295,
+          "arrival": 59407603,
+          "deadline": 59429203,
+          "reason": "admitted_now",
+          "decision_at": 59407603,
+          "spent_at": 11295,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_094387",
+          "ordinal": 11888,
+          "arrival": 59510073,
+          "deadline": 59529599,
+          "reason": "admitted_from_queue",
+          "decision_at": 59529427,
+          "spent_at": 12000,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_094416",
+          "ordinal": 11917,
+          "arrival": 59515084,
+          "deadline": 59529599,
+          "reason": "expired",
+          "decision_at": 59529599,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1027:auth_099242",
+          "ordinal": 16743,
+          "arrival": 60349017,
+          "deadline": 60370617,
+          "reason": "admitted_now",
+          "decision_at": 60349017,
+          "spent_at": 16743,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1028,
+      "fixture_sha256": "3b86376496a7a82431b7abf12b5b51291a47b12caa668c97d10147d7675f6048",
+      "entity_offset": 98000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 57,
+            "fp": 78,
+            "tn": 17193,
+            "fn": 172
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 3,
+            "tn": 422,
+            "fn": 0
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 57,
+            "fp": 79,
+            "tn": 17192,
+            "fn": 172
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 4,
+            "tn": 421,
+            "fn": 0
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 3,
+        "admitted_from_queue": 1,
+        "expired": 1,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 5,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 2,
+          "median": 4320,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1028:auth_084666",
+          "ordinal": 2167,
+          "arrival": 57830284,
+          "deadline": 57851884,
+          "reason": "admitted_now",
+          "decision_at": 57830284,
+          "spent_at": 2167,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1028:auth_084832",
+          "ordinal": 2333,
+          "arrival": 57858969,
+          "deadline": 57880569,
+          "reason": "expired",
+          "decision_at": 57880569,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1028:auth_086474",
+          "ordinal": 3975,
+          "arrival": 58142707,
+          "deadline": 58147199,
+          "reason": "admitted_from_queue",
+          "decision_at": 58147027,
+          "spent_at": 4000,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1028:auth_096076",
+          "ordinal": 13577,
+          "arrival": 59801932,
+          "deadline": 59823532,
+          "reason": "admitted_now",
+          "decision_at": 59801932,
+          "spent_at": 13577,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1028:auth_097869",
+          "ordinal": 15370,
+          "arrival": 60111763,
+          "deadline": 60133363,
+          "reason": "admitted_now",
+          "decision_at": 60111763,
+          "spent_at": 15370,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1029,
+      "fixture_sha256": "6a87dfd77adc74663ec6851bc57028c6ce855f3d8c4baa3c5337b8fae8cb004f",
+      "entity_offset": 99000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 30,
+            "fp": 97,
+            "tn": 17200,
+            "fn": 173
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 446,
+            "fn": 3
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 30,
+            "fp": 97,
+            "tn": 17200,
+            "fn": 173
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 6,
+            "tn": 446,
+            "fn": 3
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 5,
+        "admitted_from_queue": 1,
+        "expired": 6,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 12,
+          "median": 2765,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 7,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1029:auth_082889",
+          "ordinal": 390,
+          "arrival": 57523219,
+          "deadline": 57542399,
+          "reason": "expired",
+          "decision_at": 57542399,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_087306",
+          "ordinal": 4807,
+          "arrival": 58286476,
+          "deadline": 58308076,
+          "reason": "admitted_now",
+          "decision_at": 58286476,
+          "spent_at": 4807,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_087445",
+          "ordinal": 4946,
+          "arrival": 58310496,
+          "deadline": 58319999,
+          "reason": "admitted_now",
+          "decision_at": 58310496,
+          "spent_at": 4946,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_089489",
+          "ordinal": 6990,
+          "arrival": 58663699,
+          "deadline": 58665599,
+          "reason": "admitted_now",
+          "decision_at": 58663699,
+          "spent_at": 6990,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_090483",
+          "ordinal": 7984,
+          "arrival": 58835462,
+          "deadline": 58838399,
+          "reason": "admitted_from_queue",
+          "decision_at": 58838227,
+          "spent_at": 8000,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_091104",
+          "ordinal": 8605,
+          "arrival": 58942771,
+          "deadline": 58964371,
+          "reason": "expired",
+          "decision_at": 58964371,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_091792",
+          "ordinal": 9293,
+          "arrival": 59061657,
+          "deadline": 59083257,
+          "reason": "expired",
+          "decision_at": 59083257,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_092589",
+          "ordinal": 10090,
+          "arrival": 59199379,
+          "deadline": 59220979,
+          "reason": "admitted_now",
+          "decision_at": 59199379,
+          "spent_at": 10090,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_093095",
+          "ordinal": 10596,
+          "arrival": 59286816,
+          "deadline": 59308416,
+          "reason": "expired",
+          "decision_at": 59308416,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_093293",
+          "ordinal": 10794,
+          "arrival": 59321030,
+          "deadline": 59342630,
+          "reason": "expired",
+          "decision_at": 59342630,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_093768",
+          "ordinal": 11269,
+          "arrival": 59403110,
+          "deadline": 59424710,
+          "reason": "expired",
+          "decision_at": 59424710,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1029:auth_098628",
+          "ordinal": 16129,
+          "arrival": 60242918,
+          "deadline": 60264518,
+          "reason": "admitted_now",
+          "decision_at": 60242918,
+          "spent_at": 16129,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1030,
+      "fixture_sha256": "544587bf3256dddfca1bbb920bfee4c03b84856c1db79a7580b96a96e57858e1",
+      "entity_offset": 100000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 50,
+            "fp": 91,
+            "tn": 17185,
+            "fn": 174
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 424,
+            "fn": 1
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 50,
+            "fp": 91,
+            "tn": 17185,
+            "fn": 174
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 7,
+            "tn": 424,
+            "fn": 1
+          }
+        }
+      },
+      "peak_pending": 2,
+      "operations": {
+        "admitted_now": 7,
+        "admitted_from_queue": 0,
+        "expired": 7,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 14,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 7,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1030:auth_082821",
+          "ordinal": 322,
+          "arrival": 57511468,
+          "deadline": 57533068,
+          "reason": "expired",
+          "decision_at": 57533068,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_082849",
+          "ordinal": 350,
+          "arrival": 57516307,
+          "deadline": 57537907,
+          "reason": "expired",
+          "decision_at": 57537907,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_083986",
+          "ordinal": 1487,
+          "arrival": 57712780,
+          "deadline": 57715199,
+          "reason": "expired",
+          "decision_at": 57715199,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_088557",
+          "ordinal": 6058,
+          "arrival": 58502649,
+          "deadline": 58524249,
+          "reason": "admitted_now",
+          "decision_at": 58502649,
+          "spent_at": 6058,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_089816",
+          "ordinal": 7317,
+          "arrival": 58720204,
+          "deadline": 58741804,
+          "reason": "admitted_now",
+          "decision_at": 58720204,
+          "spent_at": 7317,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_090044",
+          "ordinal": 7545,
+          "arrival": 58759603,
+          "deadline": 58781203,
+          "reason": "admitted_now",
+          "decision_at": 58759603,
+          "spent_at": 7545,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_092112",
+          "ordinal": 9613,
+          "arrival": 59116953,
+          "deadline": 59138553,
+          "reason": "admitted_now",
+          "decision_at": 59116953,
+          "spent_at": 9613,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_092587",
+          "ordinal": 10088,
+          "arrival": 59199033,
+          "deadline": 59220633,
+          "reason": "admitted_now",
+          "decision_at": 59199033,
+          "spent_at": 10088,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_092895",
+          "ordinal": 10396,
+          "arrival": 59252256,
+          "deadline": 59270399,
+          "reason": "expired",
+          "decision_at": 59270399,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_094147",
+          "ordinal": 11648,
+          "arrival": 59468601,
+          "deadline": 59490201,
+          "reason": "expired",
+          "decision_at": 59490201,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_094265",
+          "ordinal": 11766,
+          "arrival": 59488992,
+          "deadline": 59510592,
+          "reason": "expired",
+          "decision_at": 59510592,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_095610",
+          "ordinal": 13111,
+          "arrival": 59721408,
+          "deadline": 59743008,
+          "reason": "admitted_now",
+          "decision_at": 59721408,
+          "spent_at": 13111,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_096804",
+          "ordinal": 14305,
+          "arrival": 59927731,
+          "deadline": 59949331,
+          "reason": "admitted_now",
+          "decision_at": 59927731,
+          "spent_at": 14305,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1030:auth_096902",
+          "ordinal": 14403,
+          "arrival": 59944665,
+          "deadline": 59961599,
+          "reason": "expired",
+          "decision_at": 59961599,
+          "immediate_admitted": false,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1031,
+      "fixture_sha256": "2c714f64d293c85acc4d76df113147ac1612034f5c0d83fcfd39b153a88e99c3",
+      "entity_offset": 101000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 43,
+            "fp": 71,
+            "tn": 17227,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 4,
+            "tn": 453,
+            "fn": 2
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 43,
+            "fp": 71,
+            "tn": 17227,
+            "fn": 159
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 4,
+            "tn": 453,
+            "fn": 2
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 4,
+        "admitted_from_queue": 0,
+        "expired": 2,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 6,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 2,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1031:auth_083179",
+          "ordinal": 680,
+          "arrival": 57573331,
+          "deadline": 57594931,
+          "reason": "expired",
+          "decision_at": 57594931,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1031:auth_085664",
+          "ordinal": 3165,
+          "arrival": 58002739,
+          "deadline": 58024339,
+          "reason": "admitted_now",
+          "decision_at": 58002739,
+          "spent_at": 3165,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1031:auth_088407",
+          "ordinal": 5908,
+          "arrival": 58476729,
+          "deadline": 58492799,
+          "reason": "admitted_now",
+          "decision_at": 58476729,
+          "spent_at": 5908,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1031:auth_089067",
+          "ordinal": 6568,
+          "arrival": 58590777,
+          "deadline": 58612377,
+          "reason": "admitted_now",
+          "decision_at": 58590777,
+          "spent_at": 6568,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1031:auth_091422",
+          "ordinal": 8923,
+          "arrival": 58997721,
+          "deadline": 59011199,
+          "reason": "admitted_now",
+          "decision_at": 58997721,
+          "spent_at": 8923,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1031:auth_091760",
+          "ordinal": 9261,
+          "arrival": 59056128,
+          "deadline": 59077728,
+          "reason": "expired",
+          "decision_at": 59077728,
+          "immediate_admitted": false,
+          "fraud": 0
+        }
+      ]
+    },
+    {
+      "seed": 1032,
+      "fixture_sha256": "e3b3456152b3594b30dd2397c71ef7c0f51f171bdd4fda7a5c1f0eb91040866c",
+      "entity_offset": 102000000,
+      "policies": {
+        "immediate": {
+          "overall": {
+            "tp": 42,
+            "fp": 89,
+            "tn": 17202,
+            "fn": 167
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 433,
+            "fn": 5
+          }
+        },
+        "deferred": {
+          "overall": {
+            "tp": 42,
+            "fp": 89,
+            "tn": 17202,
+            "fn": 167
+          },
+          "cold": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 433,
+            "fn": 5
+          }
+        }
+      },
+      "peak_pending": 1,
+      "operations": {
+        "admitted_now": 8,
+        "admitted_from_queue": 0,
+        "expired": 4,
+        "overflow": 0,
+        "cap_violations": 0,
+        "time_violations": 0,
+        "all_wait_seconds": {
+          "n": 12,
+          "median": 0,
+          "p95": 21600,
+          "maximum": 21600
+        },
+        "queued_wait_seconds": {
+          "n": 4,
+          "median": 21600,
+          "p95": 21600,
+          "maximum": 21600
+        }
+      },
+      "opportunities": [
+        {
+          "id": "s1032:auth_082750",
+          "ordinal": 251,
+          "arrival": 57499200,
+          "deadline": 57520800,
+          "reason": "expired",
+          "decision_at": 57520800,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_085790",
+          "ordinal": 3291,
+          "arrival": 58024512,
+          "deadline": 58046112,
+          "reason": "admitted_now",
+          "decision_at": 58024512,
+          "spent_at": 3291,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_085845",
+          "ordinal": 3346,
+          "arrival": 58034016,
+          "deadline": 58055616,
+          "reason": "expired",
+          "decision_at": 58055616,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_089055",
+          "ordinal": 6556,
+          "arrival": 58588704,
+          "deadline": 58610304,
+          "reason": "admitted_now",
+          "decision_at": 58588704,
+          "spent_at": 6556,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_093559",
+          "ordinal": 11060,
+          "arrival": 59366995,
+          "deadline": 59388595,
+          "reason": "admitted_now",
+          "decision_at": 59366995,
+          "spent_at": 11060,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_094835",
+          "ordinal": 12336,
+          "arrival": 59587488,
+          "deadline": 59609088,
+          "reason": "admitted_now",
+          "decision_at": 59587488,
+          "spent_at": 12336,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_096256",
+          "ordinal": 13757,
+          "arrival": 59833036,
+          "deadline": 59854636,
+          "reason": "admitted_now",
+          "decision_at": 59833036,
+          "spent_at": 13757,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_096762",
+          "ordinal": 14263,
+          "arrival": 59920473,
+          "deadline": 59942073,
+          "reason": "admitted_now",
+          "decision_at": 59920473,
+          "spent_at": 14263,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_097288",
+          "ordinal": 14789,
+          "arrival": 60011366,
+          "deadline": 60032966,
+          "reason": "admitted_now",
+          "decision_at": 60011366,
+          "spent_at": 14789,
+          "immediate_admitted": true,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_097936",
+          "ordinal": 15437,
+          "arrival": 60123340,
+          "deadline": 60134399,
+          "reason": "expired",
+          "decision_at": 60134399,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_098213",
+          "ordinal": 15714,
+          "arrival": 60171206,
+          "deadline": 60192806,
+          "reason": "expired",
+          "decision_at": 60192806,
+          "immediate_admitted": false,
+          "fraud": 0
+        },
+        {
+          "id": "s1032:auth_098544",
+          "ordinal": 16045,
+          "arrival": 60228403,
+          "deadline": 60250003,
+          "reason": "admitted_now",
+          "decision_at": 60228403,
+          "spent_at": 16045,
+          "immediate_admitted": true,
+          "fraud": 0
+        }
+      ]
+    }
+  ]
+}
