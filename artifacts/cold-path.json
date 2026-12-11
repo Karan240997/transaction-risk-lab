@@ -1,0 +1,2973 @@
+{
+  "protocol": "157edc9abb31a5e478d969205630f347b22a892a",
+  "historical_cohorts": 72,
+  "upstream": {
+    "legitimate": {
+      "graph_hit": 0,
+      "amount_ineligible": 31343,
+      "amount_eligible": 683
+    },
+    "fraud": {
+      "graph_hit": 0,
+      "amount_ineligible": 105,
+      "amount_eligible": 4
+    }
+  },
+  "device_audit_cohorts": 24,
+  "device_support": {
+    "legitimate": {
+      "missing_device": 367,
+      "present_no_visible_link": 8542,
+      "present_visible_link": 1560
+    },
+    "fraud": {
+      "missing_device": 1,
+      "present_no_visible_link": 34,
+      "present_visible_link": 5
+    }
+  },
+  "studies": {
+    "cold-fallback": {
+      "source_sha256": "f08f95b4e403806b1d6410d6b7e374b0f60fecf4144d7c88748993278a6913d3",
+      "pooled_paths": {
+        "uncapped": {
+          "legitimate": {
+            "graph_hit": 0,
+            "amount_ineligible": 10453,
+            "admitted_now": 232,
+            "admitted_from_queue": 0,
+            "before_first_credit": 0,
+            "credits_spent": 0,
+            "expired": 0,
+            "overflow": 0
+          },
+          "fraud": {
+            "graph_hit": 0,
+            "amount_ineligible": 29,
+            "admitted_now": 2,
+            "admitted_from_queue": 0,
+            "before_first_credit": 0,
+            "credits_spent": 0,
+            "expired": 0,
+            "overflow": 0
+          }
+        }
+      },
+      "cohorts": [
+        {
+          "seed": 961,
+          "fixture_sha256": "f2f1c2a3e2254710cd9b0f10b7e6b1dd3e975180f228b4e3beeb55989d7e5ec9",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 435,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 962,
+          "fixture_sha256": "5bd1499c25db214e34b1e6dee8af1e9d16240f1a2056e735d197614df5962b89",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 449,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 963,
+          "fixture_sha256": "857818d5268f849442f1de1266f24e8c5cce2308568c1b602d272793cc22d78f",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 436,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 1,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 964,
+          "fixture_sha256": "bfa909f07fa5ae93df03341183a0396830f4e6d2b0687eaf36bfc7c148131527",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 9,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 965,
+          "fixture_sha256": "79305d6783020936939704ebb75a83ad8cac90b8ac18c309579b987d536fded3",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 445,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 966,
+          "fixture_sha256": "a92db4225c1c238ec3f6c9c6beb6a0396f118fcf8b277312732158953d4242fe",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 424,
+                "admitted_now": 10,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 967,
+          "fixture_sha256": "ecceef26791143539feb9a8d363b8389b46d660de3376a9c44811d514cedfa50",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 436,
+                "admitted_now": 10,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 968,
+          "fixture_sha256": "a99c4ff8fe41a532f88433bc7dbc17680d24b7e4bc7648b96ac63e1cfaedd3b5",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 436,
+                "admitted_now": 13,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 969,
+          "fixture_sha256": "06e9bc0860c6558f9eeb84f545c162c64fee55c5ecdbe667d8783b873518844f",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 432,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 970,
+          "fixture_sha256": "29f7a35f197d9829c8660f01fffb0f1892cef51e1493afdfa4fa3c59816e0fa6",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 428,
+                "admitted_now": 13,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 971,
+          "fixture_sha256": "37587d96559b65efd51cbf5fe1ecfb882d2091b940d5e2c7b9268162328ad019",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 442,
+                "admitted_now": 9,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 972,
+          "fixture_sha256": "0fe8f8e219775475dc0c9e6977561127a4f8732bea43c0d96892e3bf8811116e",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 449,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 973,
+          "fixture_sha256": "dbb12894c9a83e618222a849654fb9541a684eb73a204ec3808283e70e271612",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 442,
+                "admitted_now": 10,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 974,
+          "fixture_sha256": "031d3833a74c5b9e5c22d3adab9a1447d37159d9b73130766f217b8fbe2aa451",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 427,
+                "admitted_now": 9,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 975,
+          "fixture_sha256": "773be2cb6bca21bc438ae766a476f1c7b74925d26b0dc5d4791a8e73c34d50b9",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 422,
+                "admitted_now": 9,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 976,
+          "fixture_sha256": "e4c9fe91b6cec4ea89c0b1bf0011dae3ac3d2e26edc11af16815837daee2b46b",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 445,
+                "admitted_now": 14,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 977,
+          "fixture_sha256": "2ea6d5c2c5b65490ed2d8e044f29db0d7aa4b7284988fed24989a2a7c4443f03",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 435,
+                "admitted_now": 14,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 978,
+          "fixture_sha256": "4f9f028eeafcc8b4aca4ccfba6daf58b144d71f7dded1a930f384d65f3afe811",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 10,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 979,
+          "fixture_sha256": "659fe5ba85fa37b750a99bf24212ddae475499f82948eac7753a3f86f2aeb3cd",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 13,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 980,
+          "fixture_sha256": "2c66561bd6aa27121f3406571469c69bd0245f568012ad913b5b9403e4e71518",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 431,
+                "admitted_now": 9,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 981,
+          "fixture_sha256": "a4a0f970f84a09f9a49369a84d6273ae43a2844d2cadb837a5974f4359e70756",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 431,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 982,
+          "fixture_sha256": "4e90c4cc18af91af64517bdaf1019c72ecb1d403c5484692045307fcf552f126",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 439,
+                "admitted_now": 12,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 983,
+          "fixture_sha256": "03c2f5b8ad87f12931266d94d6e3e343606434924b1533b2c07cbdc047ff0675",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 423,
+                "admitted_now": 13,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 1,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 984,
+          "fixture_sha256": "4ebea6089a6b6e164a2ddf96ac1273d4489b02982f6f7d84f7b2440a71180ff2",
+          "paths": {
+            "uncapped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 429,
+                "admitted_now": 11,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 6,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "chronological-cap": {
+      "source_sha256": "86abdccbfa094a7b706ddd49f72228dbc46081ab110e6fa1a2afa7f93754fec4",
+      "pooled_paths": {
+        "capped": {
+          "legitimate": {
+            "graph_hit": 0,
+            "amount_ineligible": 10421,
+            "admitted_now": 146,
+            "admitted_from_queue": 0,
+            "before_first_credit": 28,
+            "credits_spent": 53,
+            "expired": 0,
+            "overflow": 0
+          },
+          "fraud": {
+            "graph_hit": 0,
+            "amount_ineligible": 36,
+            "admitted_now": 0,
+            "admitted_from_queue": 0,
+            "before_first_credit": 0,
+            "credits_spent": 1,
+            "expired": 0,
+            "overflow": 0
+          }
+        }
+      },
+      "cohorts": [
+        {
+          "seed": 985,
+          "fixture_sha256": "97df9f16ffb946f00880b178696f10f655f89201d3558da673619cb5b0f3582e",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 434,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 986,
+          "fixture_sha256": "766ad3dc63f6c1884cbd1bfa68f6e764a4a5e2f3678bf84abc671b45891c4b80",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 442,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 987,
+          "fixture_sha256": "8abeae6e00b4ea58f74828b8d2dc9cfb85d0baf646503308b1e77c6df3f183cb",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 442,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 5,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 988,
+          "fixture_sha256": "323121da89590dd91a4976eb563fe7117d16f885d50bb138ceb56191f9db2ad3",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 428,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 2,
+                "credits_spent": 3,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 6,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 989,
+          "fixture_sha256": "9280b9cebdffd4356ae6822d4f11469051de4a7048d2af7ee6b0f5d8e5ba2cde",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 2,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 990,
+          "fixture_sha256": "ce7a4a67f029a11e9ef6837322738327e3ae83e8325b98551d2296e6113331ad",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 426,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 7,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 991,
+          "fixture_sha256": "d63165d328e836530a68ee63f8111367d5268c3d753cdea5479e8ecead65adb4",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 438,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 3,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 992,
+          "fixture_sha256": "182ef7e2a8fa589b8521103300a918adee57dc5c8ae5dc35a5f152f3450f5af4",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 2,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 993,
+          "fixture_sha256": "10907af47b45cfa3fcd151b1b113b2d1dee4a6aba982cb82f15e0b63e7b03582",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 430,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 994,
+          "fixture_sha256": "0a859f979ffe7ead9ba9d696acfabe11e88c31d277a4d8b74a7d6d94c19e59ae",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 461,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 995,
+          "fixture_sha256": "0747a7529b08d1dec0c3f9cb4552d2cb9f004f68f5ae76b2fbf9f19d1534c105",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 432,
+                "admitted_now": 2,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 996,
+          "fixture_sha256": "8c47c83869f8330d355006c03a15fde629333982dc7e6338e46e20f29f37227a",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 439,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 5,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 997,
+          "fixture_sha256": "b52794c9eccc2a3adb259e68cf034ce4f7dad06ecf0f386f2f0981a3ef4dbf53",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 436,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 998,
+          "fixture_sha256": "eaec69cd9fc1e9872686f3253722478e3682f5f074b2f15848e2399619de046a",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 429,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 999,
+          "fixture_sha256": "7d25f49a0202424241bafba1bb1f317d968220d9e468cc1c833db62350284234",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 442,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1000,
+          "fixture_sha256": "599b2cde14fe995f5890eeb3a18eec6f5649b4a3995b336b8e53d5818382d7da",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 428,
+                "admitted_now": 4,
+                "admitted_from_queue": 0,
+                "before_first_credit": 3,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1001,
+          "fixture_sha256": "fde2cc4a44c61e5e365fba0d976ee4f59a3c0f47bcd4069aed70981a46dcfe80",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 429,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 2,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1002,
+          "fixture_sha256": "e42de8c70dd9b0a82dc747b8aba0d1eed59a49a9cf43d38a91b72f0c72a06c7f",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 431,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 3,
+                "credits_spent": 4,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1003,
+          "fixture_sha256": "e3280d785fdcbcfa2353d7c2aeb662947d5dfcfd164efbddc2c03ca30eb6b1a2",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 435,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 2,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1004,
+          "fixture_sha256": "cc220b016dd7160e15eeee27b33896ac9cecc6ce7ae6a80544a05b3abf789eea",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 424,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 4,
+                "credits_spent": 4,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1005,
+          "fixture_sha256": "23f9936bc23c01c0bce6f2710af986bbaa43a5696dd6ad7438bbbf3a0e3f55fe",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 429,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 2,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1006,
+          "fixture_sha256": "eb70cb606da5fb6ea15e6eb1bc7997dcea9a192444f5c3242fce03efe57acb06",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 426,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 5,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1007,
+          "fixture_sha256": "47c5527f2e6943ffb37517250c8d83aa73e206c2410b046f6bc5107e502992ed",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 429,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 3,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        },
+        {
+          "seed": 1008,
+          "fixture_sha256": "70e2c5fb510f4525589018c1e7df49696b6bc670bded7bed8be872e0b4bb9ab8",
+          "paths": {
+            "capped": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 431,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 3,
+                "credits_spent": 5,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          }
+        }
+      ]
+    },
+    "deferred-reviews": {
+      "source_sha256": "83ad1c464e9a61aa4b611d2ad7b8082b8fb4798d645f4711f15d697611d42c67",
+      "pooled_paths": {
+        "immediate": {
+          "legitimate": {
+            "graph_hit": 0,
+            "amount_ineligible": 10469,
+            "admitted_now": 150,
+            "admitted_from_queue": 0,
+            "before_first_credit": 30,
+            "credits_spent": 44,
+            "expired": 0,
+            "overflow": 0
+          },
+          "fraud": {
+            "graph_hit": 0,
+            "amount_ineligible": 40,
+            "admitted_now": 1,
+            "admitted_from_queue": 0,
+            "before_first_credit": 0,
+            "credits_spent": 0,
+            "expired": 0,
+            "overflow": 0
+          }
+        },
+        "deferred": {
+          "legitimate": {
+            "graph_hit": 0,
+            "amount_ineligible": 10469,
+            "admitted_now": 147,
+            "admitted_from_queue": 5,
+            "before_first_credit": 0,
+            "credits_spent": 0,
+            "expired": 72,
+            "overflow": 0
+          },
+          "fraud": {
+            "graph_hit": 0,
+            "amount_ineligible": 40,
+            "admitted_now": 1,
+            "admitted_from_queue": 0,
+            "before_first_credit": 0,
+            "credits_spent": 0,
+            "expired": 0,
+            "overflow": 0
+          }
+        }
+      },
+      "cohorts": [
+        {
+          "seed": 1009,
+          "fixture_sha256": "63daa7bf14a702aa90a013e71ee9782aecd691ea4a47f399894bac8fde726c69",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 421,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 2,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 421,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 2,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 17,
+              "present_no_visible_link": 350,
+              "present_visible_link": 54
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1010,
+          "fixture_sha256": "a9236a6adb76051eda8c58f61657221d9b5cf59a44a96224e1669f409a807264",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 438,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 4,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 4,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 438,
+                "admitted_now": 5,
+                "admitted_from_queue": 1,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 5,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 4,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 21,
+              "present_no_visible_link": 356,
+              "present_visible_link": 61
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 4,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1011,
+          "fixture_sha256": "a8a59c14361c8f471f728b78fb18ac78f6f42252103bc2c0d8ba1ee680a9c2a4",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 461,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 4,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 461,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 4,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 18,
+              "present_no_visible_link": 365,
+              "present_visible_link": 78
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1012,
+          "fixture_sha256": "33bfd607490ec80b5a9b09952d3230830e65a3f165f522f4dcec025bc20b8ae1",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 440,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 2,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 440,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 2,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 12,
+              "present_no_visible_link": 375,
+              "present_visible_link": 53
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1013,
+          "fixture_sha256": "495fb50f948e584b3fed4fd57eb0c1f92a02a35e82eae98d0e43d059b8df365c",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 424,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 424,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 1,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 16,
+              "present_no_visible_link": 359,
+              "present_visible_link": 49
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 2,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1014,
+          "fixture_sha256": "9d358604861660da46f028d7328942f479597f2b799e5e335bd01663ee097c5e",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 434,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 434,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 1,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 10,
+              "present_no_visible_link": 361,
+              "present_visible_link": 63
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1015,
+          "fixture_sha256": "75c3710ebf4fd593ae843bf36e4bafb0056d4af8a18154d0145b6a964f6f2708",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 452,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 452,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 1,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 12,
+              "present_no_visible_link": 374,
+              "present_visible_link": 66
+            },
+            "fraud": {
+              "missing_device": 1,
+              "present_no_visible_link": 0,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1016,
+          "fixture_sha256": "deb05f0dc8e0797c4c8ced99eaca29ff25fdd8623e967b5712749519e2c2d8fc",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 3,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 1,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 4,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 1,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 14,
+              "present_no_visible_link": 354,
+              "present_visible_link": 69
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1017,
+          "fixture_sha256": "56b5ee9d30773b75d5c05a568eca70de204f063d4e262dff32ddb34fd3033bf0",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 2,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 2,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 14,
+              "present_no_visible_link": 371,
+              "present_visible_link": 52
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 0,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1018,
+          "fixture_sha256": "b25b0cfdb26431add261253578e812a272956684cfbf54568217a8b78aa2befa",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 437,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 2,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 15,
+              "present_no_visible_link": 366,
+              "present_visible_link": 56
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 2,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1019,
+          "fixture_sha256": "129de5fae233ca799e6a554d0a1624df14e83cdc3f5dac0ea32c736cb8e41330",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 3,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 3,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 10,
+              "present_no_visible_link": 363,
+              "present_visible_link": 70
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 0,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1020,
+          "fixture_sha256": "b7e1a3e1204fe730f3a5156d44fc31044a2f893ebb1f136eab28b7e98f1b68fa",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 420,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 3,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 420,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 4,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 17,
+              "present_no_visible_link": 343,
+              "present_visible_link": 60
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 0,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1021,
+          "fixture_sha256": "a8b995b085b8e720669ffd09e0ae7100b9ff9b8c3112a0002e2f2d6b3b26e981",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 442,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 2,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 442,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 2,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 29,
+              "present_no_visible_link": 362,
+              "present_visible_link": 51
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1022,
+          "fixture_sha256": "5bdcb85ddc723afc61067cf1a281b7972b0fc232cf47245e35830dda11a38ef0",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 421,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 2,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 421,
+                "admitted_now": 7,
+                "admitted_from_queue": 1,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 3,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 10,
+              "present_no_visible_link": 340,
+              "present_visible_link": 71
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1023,
+          "fixture_sha256": "686fabc893b34b4be35727a9b77ff90e27e45eb92532181422332d83c75aa7ec",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 432,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 3,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 432,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 4,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 16,
+              "present_no_visible_link": 346,
+              "present_visible_link": 70
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 3,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1024,
+          "fixture_sha256": "87faafd86fcc21440f75841af1b6c51a48e18448390258c2d5b61126c9c3a62a",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 439,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 2,
+                "credits_spent": 4,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 439,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 6,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 12,
+              "present_no_visible_link": 366,
+              "present_visible_link": 61
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1025,
+          "fixture_sha256": "c56ce948228e5209ca05d497ea367841b2dc6ad24b3159fc55ee26179876a7a7",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 5,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 1,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 19,
+              "present_no_visible_link": 351,
+              "present_visible_link": 73
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 3,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1026,
+          "fixture_sha256": "cb67c0b0b6ba38cdb8a426081eea77fd5aa1803a9623f576031d0396ad7e1e78",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 2,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 4,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 443,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 3,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 4,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 17,
+              "present_no_visible_link": 348,
+              "present_visible_link": 78
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 2,
+              "present_visible_link": 2
+            }
+          }
+        },
+        {
+          "seed": 1027,
+          "fixture_sha256": "37d6d73fcb06d792f88ab1cb16c2caebe7373b25ab63f4e0b4417c7ac4411258",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 448,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 3,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 448,
+                "admitted_now": 6,
+                "admitted_from_queue": 1,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 2,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 11,
+              "present_no_visible_link": 371,
+              "present_visible_link": 66
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 2,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1028,
+          "fixture_sha256": "3b86376496a7a82431b7abf12b5b51291a47b12caa668c97d10147d7675f6048",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 420,
+                "admitted_now": 3,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 2,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 420,
+                "admitted_now": 3,
+                "admitted_from_queue": 1,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 1,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 0,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 11,
+              "present_no_visible_link": 337,
+              "present_visible_link": 72
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 0,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1029,
+          "fixture_sha256": "6a87dfd77adc74663ec6851bc57028c6ce855f3d8c4baa3c5337b8fae8cb004f",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 440,
+                "admitted_now": 6,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 5,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 440,
+                "admitted_now": 5,
+                "admitted_from_queue": 1,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 6,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 3,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 18,
+              "present_no_visible_link": 356,
+              "present_visible_link": 66
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 3,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1030,
+          "fixture_sha256": "544587bf3256dddfca1bbb920bfee4c03b84856c1db79a7580b96a96e57858e1",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 417,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 3,
+                "credits_spent": 4,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 417,
+                "admitted_now": 7,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 7,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 1,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 14,
+              "present_no_visible_link": 323,
+              "present_visible_link": 80
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 0
+            }
+          }
+        },
+        {
+          "seed": 1031,
+          "fixture_sha256": "2c714f64d293c85acc4d76df113147ac1612034f5c0d83fcfd39b153a88e99c3",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 451,
+                "admitted_now": 4,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 1,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 451,
+                "admitted_now": 4,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 2,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 2,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 12,
+              "present_no_visible_link": 365,
+              "present_visible_link": 74
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 1,
+              "present_visible_link": 1
+            }
+          }
+        },
+        {
+          "seed": 1032,
+          "fixture_sha256": "e3b3456152b3594b30dd2397c71ef7c0f51f171bdd4fda7a5c1f0eb91040866c",
+          "paths": {
+            "immediate": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 429,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 1,
+                "credits_spent": 3,
+                "expired": 0,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 5,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            },
+            "deferred": {
+              "legitimate": {
+                "graph_hit": 0,
+                "amount_ineligible": 429,
+                "admitted_now": 8,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 4,
+                "overflow": 0
+              },
+              "fraud": {
+                "graph_hit": 0,
+                "amount_ineligible": 5,
+                "admitted_now": 0,
+                "admitted_from_queue": 0,
+                "before_first_credit": 0,
+                "credits_spent": 0,
+                "expired": 0,
+                "overflow": 0
+              }
+            }
+          },
+          "device_support": {
+            "legitimate": {
+              "missing_device": 22,
+              "present_no_visible_link": 340,
+              "present_visible_link": 67
+            },
+            "fraud": {
+              "missing_device": 0,
+              "present_no_visible_link": 3,
+              "present_visible_link": 2
+            }
+          }
+        }
+      ]
+    }
+  },
+  "model_release": "hold"
+}

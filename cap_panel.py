@@ -50,3 +50,25 @@ def render_deferred(report):
             f'</tbody></table></div><p>Relative to immediate expiry, deferral added {added["n"]} reviews '
             f'({added["fraud"]} frauds) and displaced {displaced["n"]} ({displaced["fraud"]} frauds). '
             f'Decision: <strong>{escape(summary["deferred_decision"].upper())}</strong>.</p>')
+
+
+def render_cold_path(report):
+    gates = report["upstream"]["fraud"]
+    frauds = sum(gates.values())
+    ceiling = gates["graph_hit"] + gates["amount_eligible"]
+    support = report["device_support"]
+    rows = []
+    for field, label in (("missing_device", "Device missing"), ("present_no_visible_link", "No visible device link"),
+                         ("present_visible_link", "Prior device link visible")):
+        rows.append(f'<tr><th scope="row">{label}</th><td>{support["fraud"][field]:,}</td>'
+                    f'<td>{support["legitimate"][field]:,}</td></tr>')
+    return (f'<h3>Where cold-start fraud missed review</h3><p>Across {report["historical_cohorts"]} historical '
+            f'synthetic cohorts, {gates["amount_ineligible"]} of {frauds} cold frauds fell below or exactly '
+            f'at the fallback amount cutoff after the graph model left them unflagged. '
+            f'Even with unlimited review slots, the two gates could flag at most {ceiling} of {frauds}.</p>'
+            '<p>The latest 24 cohorts were reconstructed from raw events. This table covers only cold '
+            'transactions excluded by the amount gate. A prior link requires an earlier device transaction '
+            'visible at decision time within seven days.</p><div style="overflow-x:auto"><table><thead><tr>'
+            '<th scope="col">Device evidence at authorization</th><th scope="col">Mature frauds</th>'
+            '<th scope="col">Mature legitimate attempts</th></tr></thead><tbody>' + "".join(rows) +
+            '</tbody></table></div>')
