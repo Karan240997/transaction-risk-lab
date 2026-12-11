@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from html import escape
 from shadow_panel import render as render_shadow
-from cap_panel import render as render_cap, render_deferred
+from cap_panel import render as render_cap, render_cold_path, render_deferred
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--report", type=Path, default=Path("artifacts/report.json"))
@@ -13,6 +13,7 @@ parser.add_argument("--reassessment", type=Path, default=Path("artifacts/reasses
 parser.add_argument('--shadow', type=Path, default=Path('artifacts/shadow_queue.json'))
 parser.add_argument("--chronological-cap", type=Path, default=Path("artifacts/chronological-cap.json"))
 parser.add_argument("--deferred-reviews", type=Path, default=Path("artifacts/deferred-reviews.json"))
+parser.add_argument("--cold-path", type=Path, default=Path("artifacts/cold-path.json"))
 args = parser.parse_args()
 report = json.loads(args.report.read_text())
 assert report["schema_version"] == 1 and report["fixture_type"] == "synthetic"
@@ -45,6 +46,7 @@ shadow = render_shadow(json.loads(args.shadow.read_text()))
 assert template.count("__COLD_CAP__") == 1
 cap = render_cap(json.loads(args.chronological_cap.read_text()))
 cap += render_deferred(json.loads(args.deferred_reviews.read_text()))
+cap += render_cold_path(json.loads(args.cold_path.read_text()))
 page = template.replace("__REPORT__", safe_json).replace("__FOLLOWUP__", "".join(parts))
 args.output.write_text(page.replace("__SHADOW__", shadow).replace("__COLD_CAP__", cap))
 print(args.output)

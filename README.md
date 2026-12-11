@@ -217,3 +217,18 @@ On 420,000 fresh mature synthetic authorizations, immediate expiry and deferral 
 Deferral added five reviews and displaced three that immediate expiry would have admitted. All eight were legitimate authorizations. Every incremental credit and time bound held, but both policies breached at least one global operating limit in the same 11 of 24 cohorts. **Hold.** Recorded waits are simulated shadow-review time. No payment authorization was delayed.
 
 Generate the [cohort scorecard and decision ledger](artifacts/deferred-reviews.json) with `python deferred_reviews.py`, then run `cmp artifacts/deferred-reviews.json build/deferred-reviews.json`. Open the cold-start panel with `python demo.py` to compare operating limits, wait and displacement.
+
+### Why most cold-start fraud never reached a queue
+
+[Diagnostic 015](docs/DIAGNOSTIC-015.md) traces 72 previously studied synthetic cohorts through the frozen graph and amount gates. Across 1,260,000 authorizations, 32,135 had no visible account history. Among their 109 mature frauds, the graph raised zero alerts and 105 fell at or below the amount cutoff. Only four qualified for discretionary review. Reviewing every qualifying request without a capacity or time constraint could therefore have caught at most 4/109 (3.67%) on these historical populations. The same gate also qualified 683 of 32,026 legitimate cold authorizations.
+
+| Historical policy | Cold frauds | Amount-ineligible | Denied after credit was spent | Admitted | Expired or overflowed |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 012 · Uncapped amount rule | 31 | 29 | 0 | 2 | 0 |
+| 013 · Immediate expiry | 37 | 36 | 1 | 0 | 0 |
+| 014 · Immediate expiry | 41 | 40 | 0 | 1 | 0 |
+| 014 · Bounded wait (same 41 frauds) | 41 | 40 | 0 | 1 | 0 |
+
+For the latest 24 cohorts, raw reconstruction matched each published fixture digest and gate count. Among 40 amount-ineligible frauds, one had no device, 34 had a device with no visible account link in the preceding seven days, and five had a visible link. Among 10,469 amount-ineligible legitimate attempts, the same three counts were 367, 8,542 and 1,560. Device presence alone leaves most missed frauds without prior linkage. A new eligibility study would need to evaluate an authorization-time signal that covers this population, check its legitimate-alert demand on development data, and freeze it before testing new cohorts. Historical device availability establishes neither predictive benefit nor rollout readiness.
+
+Run `python cold_path.py` and `cmp artifacts/cold-path.json build/cold-path.json`. The [diagnostic report](artifacts/cold-path.json) contains per-seed cold fraud and legitimate paths, source and fixture digests, and point-in-time device availability. Open the offline desk with `python demo.py`. The model remains on hold.
