@@ -55,7 +55,7 @@ def summarize_admissions(log, attempts):
 def metrics(cells):
     tp, fp, tn, fn = (cells[k] for k in CELLS)
     attempts, frauds, legitimate = tp + fp + tn + fn, tp + fn, fp + tn
-    return dict(**cells, attempts=attempts, frauds=frauds, legitimate=legitimate,
+    return dict(tp=tp, fp=fp, tn=tn, fn=fn, attempts=attempts, frauds=frauds, legitimate=legitimate,
                 false_alarms_per_10000_legitimate=10_000 * fp / legitimate if legitimate else None,
                 alerts_per_10000=10_000 * (tp + fp) / attempts if attempts else None,
                 recall=tp / frauds if frauds else None)
@@ -85,13 +85,13 @@ def evaluate(seed, model):
                 admission_totals=summarize_admissions(log, len(rows)), opportunities=log)
 
 
-def compare_operating_limits(cohorts, policies):
+def compare_operating_limits(cohorts, policies, *, groups=("overall", "cold")):
     pooled = {}
     failures = {}
     for p in policies:
         pooled[p] = {}
         failures[p] = []
-        for group in ("overall", "cold"):
+        for group in groups:
             cells = {k: sum(c["policies"][p][group][k] for c in cohorts) for k in CELLS}
             pooled[p][group] = metrics(cells)
         for c in cohorts:

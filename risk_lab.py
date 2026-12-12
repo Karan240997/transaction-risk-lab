@@ -172,7 +172,7 @@ def stats(y, scores, cut):
             "pr_auc_average_precision": float(average_precision_score(y, scores)) if pos else None}
 
 
-def bootstrap(accounts, y, scores, cut, seed, repeats=200):
+def bootstrap(accounts, y, scores, cut, seed, repeats=200, *, include_demand=False):
     """Account-cluster percentile intervals for fixed decision threshold."""
     _, ids = np.unique(accounts, return_inverse=True)
     groups = int(ids.max()) + 1
@@ -181,15 +181,21 @@ def bootstrap(accounts, y, scores, cut, seed, repeats=200):
     counts = np.stack([np.bincount(ids, weights=mask.astype(int), minlength=groups) for mask in masks])
     rng = np.random.default_rng(seed)
     draws = [[], []]
+    demand = []
     for _ in range(repeats):
         p, n, tp, fp = counts[:, rng.integers(groups, size=groups)].sum(axis=1)
         if p:
             draws[0].append(tp/p)
         if n:
             draws[1].append(fp/n)
-    return {"repeat_count": repeats, "unique_accounts": groups, **{
+        if include_demand:
+            demand.append(10_000 * (tp + fp) / (p + n))
+    result = {"repeat_count": repeats, "unique_accounts": groups, **{
         name: np.quantile(draw, [.025, .975]).tolist() if draw else None
         for name, draw in zip(("recall_95_interval", "fpr_95_interval"), draws)}}
+    if include_demand:
+        result["alerts_per_10000_95_interval"] = np.quantile(demand, [.025, .975]).tolist()
+    return result
 
 
 def predict_time(fn, x):
