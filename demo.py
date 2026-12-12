@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from html import escape
 from shadow_panel import render as render_shadow
-from cap_panel import render as render_cap, render_cold_path, render_deferred, render_merchant_volume
+from cap_panel import render as render_cap, render_cold_path, render_deferred, render_merchant_holdout, render_merchant_volume
 
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument("--report", type=Path, default=Path("artifacts/report.json"))
@@ -15,6 +15,7 @@ parser.add_argument("--chronological-cap", type=Path, default=Path("artifacts/ch
 parser.add_argument("--deferred-reviews", type=Path, default=Path("artifacts/deferred-reviews.json"))
 parser.add_argument("--cold-path", type=Path, default=Path("artifacts/cold-path.json"))
 parser.add_argument("--merchant-volume", type=Path, default=Path("artifacts/merchant-volume.json"))
+parser.add_argument("--merchant-holdout", type=Path, default=Path("artifacts/merchant-holdout.json"))
 args = parser.parse_args()
 report = json.loads(args.report.read_text())
 assert report["schema_version"] == 1 and report["fixture_type"] == "synthetic"
@@ -49,6 +50,7 @@ cap = render_cap(json.loads(args.chronological_cap.read_text()))
 cap += render_deferred(json.loads(args.deferred_reviews.read_text()))
 cap += render_cold_path(json.loads(args.cold_path.read_text()))
 cap += render_merchant_volume(json.loads(args.merchant_volume.read_text()))
+cap += render_merchant_holdout(json.loads(args.merchant_holdout.read_text()))
 page = template.replace("__REPORT__", safe_json).replace("__FOLLOWUP__", "".join(parts))
 args.output.write_text(page.replace("__SHADOW__", shadow).replace("__COLD_CAP__", cap))
 print(args.output)

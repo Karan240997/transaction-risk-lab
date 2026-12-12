@@ -247,3 +247,17 @@ The [strict cutoff of 6731/1406](https://github.com/Karan240997/transaction-risk
 **Decision:** carry the replacement cutoff forward for prospective preregistration. Coverage and workload are development measurements from one seed. Cold-fraud recall, false-positive rate and production demand remain unmeasured for this candidate. Model release stays on hold.
 
 Run `python merchant_volume.py` and `cmp artifacts/merchant-volume.json build/merchant-volume.json`. The [scorecard](artifacts/merchant-volume.json) lists all selected IDs, device strata, eligibility denominators and separate combined budgets. To regenerate the original calibration prefix alone, use `python merchant_volume.py --calibration-only --output build/merchant-calibration.json`. View the comparison in the offline desk with `python demo.py`.
+
+### Did the locked merchant replacement catch more fraud?
+
+[Experiment 017](docs/EXPERIMENT-017.md) fixed 24 new populations and both workload limits before evaluation. Across 420,000 synthetic authorizations with mature outcomes, 4,913 were fraud and 415,087 were legitimate. Of 10,820 cold requests, 36 were fraud, spread across 22 cohorts.
+
+| Policy | All frauds flagged | All false alarms | Cold frauds flagged / observed | Alerts / 10,000 | Cohorts over a global limit |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Graph alone | 975 | 1,775 | 0 / 36 | 65.48 | 5 |
+| Graph + original amount rule | 977 | 2,000 | 2 / 36 | 70.88 | 9 |
+| Graph + merchant replacement | 975 | 1,994 | 0 / 36 | 70.69 | 11 |
+
+The merchant signal had sufficient history for 8,628 of 8,915 targeted requests, including 30 of 31 targeted frauds. All 219 merchant alerts were legitimate. The replacement lost the two cold detections from the original amount rule and raised six fewer false alarms overall. Extra merchant demand rose from 2.67 per 10,000 in later development to 5.21 on the fresh populations. Eighteen cohorts exceeded the five-extra-alert limit and 19 exceeded at least one operating limit. All 24 passed the coverage requirement.
+
+**Decision: hold.** Cold recall fell 5.56 percentage points relative to the amount rule, with a paired whole-cohort empirical 95% interval from −14.81 to 0 points. The change versus the graph was zero in every cohort. Sparse positive outcomes and one synthetic generator limit extrapolation. Run `python merchant_holdout.py` and `cmp artifacts/merchant-holdout.json build/merchant-holdout.json`. The [scorecard](artifacts/merchant-holdout.json) includes each failed seed, changed request IDs, subgroup denominators and account-bootstrap intervals. Run `python demo.py` and open `build/risk-desk.html` to compare the policies.

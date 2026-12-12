@@ -92,3 +92,24 @@ def render_merchant_volume(report):
             '<th scope="col">Extra alerts using both fallbacks</th></tr></thead><tbody>' + "".join(rows) +
             '</tbody></table></div><p>The locked merchant cutoff used only development alert volume. '
             'Fraud detection and false alarms require a future outcome-based evaluation.</p>')
+
+
+def render_merchant_holdout(report):
+    result = report["summary"]
+    table = []
+    for key, title in (("graph", "Graph alone"), ("amount", "Graph + amount"), ("merchant", "Graph + merchant")):
+        group = result["pooled"][key]
+        full, cold = group["overall"], group["cold"]
+        table.append(f'<tr><th scope="row">{title}</th><td>{full["tp"]:,}</td><td>{full["fp"]:,}</td>'
+                     f'<td>{cold["tp"]} / {cold["frauds"]}</td><td>{len(result["global_failures"][key])}</td></tr>')
+    n = len(report["cohorts"])
+    return (f'<h3>How did the locked merchant rule perform on mature cohorts?</h3><p>{n} fresh synthetic '
+            'populations were scored before joining mature outcomes. Each policy saw the same authorizations.</p>'
+            '<div style="overflow-x:auto"><table><thead><tr><th scope="col">Policy</th>'
+            '<th scope="col">Frauds flagged</th><th scope="col">False alarms</th>'
+            '<th scope="col">Cold frauds flagged / observed</th><th scope="col">Cohorts over a global limit</th>'
+            '</tr></thead><tbody>' + "".join(table) + '</tbody></table></div>'
+            f'<p>The merchant fallback exceeded five extra alerts per 10,000 in '
+            f'{len(result["extra_failures"]["merchant"])} cohorts. At least one merchant operating or coverage '
+            f'limit failed in {len(result["merchant_failed_seeds"])} of {n}. '
+            f'Decision: <strong>{escape(result["next_step"].upper())}</strong>.</p>')
