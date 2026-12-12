@@ -72,3 +72,23 @@ def render_cold_path(report):
             '<th scope="col">Device evidence at authorization</th><th scope="col">Mature frauds</th>'
             '<th scope="col">Mature legitimate attempts</th></tr></thead><tbody>' + "".join(rows) +
             '</tbody></table></div>')
+
+
+def render_merchant_volume(report):
+    rows = []
+    for key, title in (("calibration", "Calibration"), ("verification", "Later development")):
+        w = report[key]
+        counts = w["alert_counts"]
+        rows.append(f'<tr><th scope="row">{title}</th><td>{w["attempts"]:,}</td>'
+                    f'<td>{w["supported"]} / {w["target"]}</td><td>{counts["merchant_extra"]}</td>'
+                    f'<td>{counts["graph_plus_merchant"]}</td><td>{counts["stacked_extra"]}</td></tr>')
+    return ('<h3>How often is merchant transaction history available?</h3>'
+            '<p>The audit compares each target amount with the median of at least 20 visible amounts at '
+            'the same merchant in the preceding seven days. Target requests have no account history or '
+            'visible device link and would pass both existing gates.</p>'
+            '<div style="overflow-x:auto"><table><thead><tr><th scope="col">Window</th>'
+            '<th scope="col">Attempts</th><th scope="col">History available / target</th>'
+            '<th scope="col">Merchant alerts</th><th scope="col">Graph + merchant alerts</th>'
+            '<th scope="col">Extra alerts using both fallbacks</th></tr></thead><tbody>' + "".join(rows) +
+            '</tbody></table></div><p>The locked merchant cutoff used only development alert volume. '
+            'Fraud detection and false alarms require a future outcome-based evaluation.</p>')

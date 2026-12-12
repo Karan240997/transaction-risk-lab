@@ -232,3 +232,18 @@ Generate the [cohort scorecard and decision ledger](artifacts/deferred-reviews.j
 For the latest 24 cohorts, raw reconstruction matched each published fixture digest and gate count. Among 40 amount-ineligible frauds, one had no device, 34 had a device with no visible account link in the preceding seven days, and five had a visible link. Among 10,469 amount-ineligible legitimate attempts, the same three counts were 367, 8,542 and 1,560. Device presence alone leaves most missed frauds without prior linkage. A new eligibility study would need to evaluate an authorization-time signal that covers this population, check its legitimate-alert demand on development data, and freeze it before testing new cohorts. Historical device availability establishes neither predictive benefit nor rollout readiness.
 
 Run `python cold_path.py` and `cmp artifacts/cold-path.json build/cold-path.json`. The [diagnostic report](artifacts/cold-path.json) contains per-seed cold fraud and legitimate paths, source and fixture digests, and point-in-time device availability. Open the offline desk with `python demo.py`. The model remains on hold.
+
+### Does merchant context offer enough coverage at an affordable review volume?
+
+[Audit 016](docs/AUDIT-016.md) measured historical merchant context where both account history and device links were unavailable, the graph raised no alert, and the current amount passed the old cutoff. For each target, the new signal compares its amount with the median of at least 20 earlier amounts at the same merchant, visible at authorization within the preceding seven days. The original graph retained its training on seed 904. Neither development window supplied outcome labels to this audit.
+
+| Seed-904 development window | All attempts | Merchant history / targets | Graph only | Original amount extras | Merchant extras | Graph + merchant |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Days 100–119 · calibration | 10,000 | 199 / 207 | 71 | 5 | 5 | 76 |
+| Days 120–134 · later workload | 7,500 | 158 / 165 | 44 | 3 | 2 | 46 |
+
+The [strict cutoff of 6731/1406](https://github.com/Karan240997/transaction-risk-lab/issues/1#issuecomment-7644991514) was recorded before measuring the later window. Eight calibration targets and seven later targets lacked sufficient history; each supplied a merchant ID. The later replacement generated 2.67 additional alerts per 10,000 attempts and 61.33 total with the graph. Keeping both fallbacks would generate 6.67 extra per 10,000, exceeding the five-alert limit. Calibration graph-plus-merchant demand was 76 per 10,000, above the reference limit of 75. Only later-window demand was a preregistered workload gate.
+
+**Decision:** carry the replacement cutoff forward for prospective preregistration. Coverage and workload are development measurements from one seed. Cold-fraud recall, false-positive rate and production demand remain unmeasured for this candidate. Model release stays on hold.
+
+Run `python merchant_volume.py` and `cmp artifacts/merchant-volume.json build/merchant-volume.json`. The [scorecard](artifacts/merchant-volume.json) lists all selected IDs, device strata, eligibility denominators and separate combined budgets. To regenerate the original calibration prefix alone, use `python merchant_volume.py --calibration-only --output build/merchant-calibration.json`. View the comparison in the offline desk with `python demo.py`.

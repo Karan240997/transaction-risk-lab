@@ -41,7 +41,7 @@ class Outcome:
     available: int
 
 
-def fixture(n=100_000, seed=904):
+def fixture(n=100_000, seed=904, *, stop_day=200, outcome_stop_day=200):
     """Generate authorization and separate outcome tables. All IDs are invented."""
     rng = np.random.default_rng(seed)
     auth, outcome = [], []
@@ -49,6 +49,8 @@ def fixture(n=100_000, seed=904):
     for i in range(n):
         ts = i * 200 * DAY // n
         day = ts // DAY
+        if day >= stop_day:
+            break
         # New accounts are added over time; a persistent core creates legitimate history.
         account = int(rng.integers(1400 + 13 * day))
         burst = (i % 211) < burst_count[day]
@@ -75,7 +77,8 @@ def fixture(n=100_000, seed=904):
         label_at = ts + MATURITY + int(rng.integers(3 * DAY) if rng.random() < .08 else 0)
         row_id = f"auth_{i:06d}"
         auth.append(Authorization(row_id, ts, available, account, device, merchant, amount))
-        outcome.append(Outcome(row_id, label, label_at))
+        if day < outcome_stop_day:
+            outcome.append(Outcome(row_id, label, label_at))
     return auth, outcome
 
 
