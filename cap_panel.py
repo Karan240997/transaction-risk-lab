@@ -113,3 +113,25 @@ def render_merchant_holdout(report):
             f'{len(result["extra_failures"]["merchant"])} cohorts. At least one merchant operating or coverage '
             f'limit failed in {len(result["merchant_failed_seeds"])} of {n}. '
             f'Decision: <strong>{escape(result["next_step"].upper())}</strong>.</p>')
+
+
+def render_merchant_shift(report):
+    from fractions import Fraction
+
+    before, after = report["development"], report["holdout"]
+    contributions = report["comparison"]["contributions_per_10000"]
+    rows = []
+    for key, title in (("target_prevalence", "Targets / attempts"), ("history_coverage", "Supported / targets"),
+                       ("crossing_rate", "Alerts / supported")):
+        b = float(Fraction(before["factors"][key]))
+        a = float(Fraction(after["factors"][key]))
+        effect = float(Fraction(contributions[key]))
+        rows.append(f'<tr><th scope="row">{title}</th><td>{b:.2%}</td><td>{a:.2%}</td><td>{effect:+.3f}</td></tr>')
+    change = float(Fraction(report["comparison"]["change_per_10000"]))
+    return (f'<h3>Why did merchant alerts rise?</h3><p>Demand increased by {change:.3f} alerts per 10,000 '
+            'attempts between later development and the 24 holdouts. The last column allocates this '
+            'difference across the three observed rates, averaging over all six replacement orders.</p>'
+            '<div style="overflow-x:auto"><table><thead><tr><th scope="col">Rate</th>'
+            '<th scope="col">Later development</th><th scope="col">Holdout</th>'
+            '<th scope="col">Change in alerts / 10,000</th></tr></thead><tbody>' + "".join(rows) +
+            '</tbody></table></div><p>The development rate rests on two alerts. The comparison is descriptive.</p>')
