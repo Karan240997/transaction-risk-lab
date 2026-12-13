@@ -1,0 +1,630 @@
+{
+  "protocol": "ada607aafba14ac902ae525f71e8cf4f32532a4d",
+  "source_sha256": {
+    "merchant-volume": "a6459200990ea3976dfe522618df9f9fa4cc1c65af34329f1669559ddbf1b7f7",
+    "merchant-holdout": "df510c6a5d5567a4eb9635fc1f377de01efefe4bcd067831744c5ed18b504f99"
+  },
+  "cutoff": "6731/1406",
+  "calibration": {
+    "counts": {
+      "attempts": 10000,
+      "target": 207,
+      "supported": 199,
+      "alerts": 5
+    },
+    "factors": {
+      "target_prevalence": "207/10000",
+      "history_coverage": "199/207",
+      "crossing_rate": "5/199"
+    },
+    "alerts_per_10000": "5"
+  },
+  "development": {
+    "counts": {
+      "attempts": 7500,
+      "target": 165,
+      "supported": 158,
+      "alerts": 2
+    },
+    "factors": {
+      "target_prevalence": "11/500",
+      "history_coverage": "158/165",
+      "crossing_rate": "1/79"
+    },
+    "alerts_per_10000": "8/3"
+  },
+  "holdout": {
+    "counts": {
+      "attempts": 420000,
+      "target": 8915,
+      "supported": 8628,
+      "alerts": 219
+    },
+    "factors": {
+      "target_prevalence": "1783/84000",
+      "history_coverage": "8628/8915",
+      "crossing_rate": "73/2876"
+    },
+    "alerts_per_10000": "73/14"
+  },
+  "comparison": {
+    "change_per_10000": "107/42",
+    "contributions_per_10000": {
+      "target_prevalence": "-238807933195/1684425475656",
+      "history_coverage": "459124115/10937827764",
+      "crossing_rate": "637053892223/240632210808"
+    }
+  },
+  "cohorts": [
+    {
+      "seed": 1033,
+      "fixture_sha256": "634917330f9533bedcee5c5688df0124466cc45fb4a2f1cfa844004494c8c9f9",
+      "counts": {
+        "attempts": 17500,
+        "target": 329,
+        "supported": 314,
+        "alerts": 11
+      },
+      "factors": {
+        "target_prevalence": "47/2500",
+        "history_coverage": "314/329",
+        "crossing_rate": "11/314"
+      },
+      "alerts_per_10000": "44/7",
+      "change_per_10000": "76/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-491016464/673296855",
+        "history_coverage": "-10249996/673296855",
+        "crossing_rate": "3742624/857703"
+      },
+      "pooled_change_without_seed": "1208/483"
+    },
+    {
+      "seed": 1034,
+      "fixture_sha256": "8589aef5bc558d6d10003277759d5be3325f964903bb094d28dd5075f4824657",
+      "counts": {
+        "attempts": 17500,
+        "target": 378,
+        "supported": 372,
+        "alerts": 12
+      },
+      "factors": {
+        "target_prevalence": "27/1250",
+        "history_coverage": "62/63",
+        "crossing_rate": "1/31"
+      },
+      "alerts_per_10000": "48/7",
+      "change_per_10000": "88/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-35312/404085",
+        "history_coverage": "1101608/8485785",
+        "crossing_rate": "35199424/8485785"
+      },
+      "pooled_change_without_seed": "52/21"
+    },
+    {
+      "seed": 1035,
+      "fixture_sha256": "370e8a08ce06aa1c8f052260c7f42442976dcd20e8b2e90c032866c434d9490d",
+      "counts": {
+        "attempts": 17500,
+        "target": 347,
+        "supported": 334,
+        "alerts": 10
+      },
+      "factors": {
+        "target_prevalence": "347/17500",
+        "history_coverage": "334/347",
+        "crossing_rate": "5/167"
+      },
+      "alerts_per_10000": "40/7",
+      "change_per_10000": "64/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-782871136/1762518835",
+        "history_coverage": "10546624/480686955",
+        "crossing_rate": "2621008352/755365215"
+      },
+      "pooled_change_without_seed": "1220/483"
+    },
+    {
+      "seed": 1036,
+      "fixture_sha256": "f19ab8c5dcc278d8d59fcc0eff28f34a37cc7913b14dcab2c4b4c11368e690ac",
+      "counts": {
+        "attempts": 17500,
+        "target": 367,
+        "supported": 358,
+        "alerts": 10
+      },
+      "factors": {
+        "target_prevalence": "367/17500",
+        "history_coverage": "358/367",
+        "crossing_rate": "5/179"
+      },
+      "alerts_per_10000": "40/7",
+      "change_per_10000": "64/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-403609152/1998052595",
+        "history_coverage": "466501568/5994157785",
+        "crossing_rate": "6337411776/1998052595"
+      },
+      "pooled_change_without_seed": "1220/483"
+    },
+    {
+      "seed": 1037,
+      "fixture_sha256": "2dfe399efea413c52a696288d8dd138acb8c011f500e4c2c93f80b9aa869150e",
+      "counts": {
+        "attempts": 17500,
+        "target": 357,
+        "supported": 343,
+        "alerts": 3
+      },
+      "factors": {
+        "target_prevalence": "51/2500",
+        "history_coverage": "49/51",
+        "crossing_rate": "3/343"
+      },
+      "alerts_per_10000": "12/7",
+      "change_per_10000": "-20/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-12482648/76007085",
+        "history_coverage": "184864/25335695",
+        "crossing_rate": "-8637092/10858155"
+      },
+      "pooled_change_without_seed": "1304/483"
+    },
+    {
+      "seed": 1038,
+      "fixture_sha256": "b82460da46f68d1d4dea24bebc5050f1cddeda6f41599e9e29be1ca99a8f06bb",
+      "counts": {
+        "attempts": 17500,
+        "target": 365,
+        "supported": 358,
+        "alerts": 11
+      },
+      "factors": {
+        "target_prevalence": "73/3500",
+        "history_coverage": "358/365",
+        "crossing_rate": "11/358"
+      },
+      "alerts_per_10000": "44/7",
+      "change_per_10000": "76/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-172174136/715379049",
+        "history_coverage": "11002120/102197007",
+        "crossing_rate": "5252740/1399959"
+      },
+      "pooled_change_without_seed": "1208/483"
+    },
+    {
+      "seed": 1039,
+      "fixture_sha256": "7a2ac1b4210bf4bc49698edc46c9e5c7fbce133eae9fc7ddff7861fc8ef50891",
+      "counts": {
+        "attempts": 17500,
+        "target": 368,
+        "supported": 357,
+        "alerts": 9
+      },
+      "factors": {
+        "target_prevalence": "92/4375",
+        "history_coverage": "357/368",
+        "crossing_rate": "3/119"
+      },
+      "alerts_per_10000": "36/7",
+      "change_per_10000": "52/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-12509813/70514136",
+        "history_coverage": "305236339/5993701560",
+        "crossing_rate": "7799822243/2996850780"
+      },
+      "pooled_change_without_seed": "176/69"
+    },
+    {
+      "seed": 1040,
+      "fixture_sha256": "13c82b7d67e74d4e7d8bdd2e2cfba3aea494f8ffe43de0eec0e111f016cfcab7",
+      "counts": {
+        "attempts": 17500,
+        "target": 386,
+        "supported": 372,
+        "alerts": 14
+      },
+      "factors": {
+        "target_prevalence": "193/8750",
+        "history_coverage": "186/193",
+        "crossing_rate": "7/186"
+      },
+      "alerts_per_10000": "8",
+      "change_per_10000": "16/3",
+      "contributions_per_10000": {
+        "target_prevalence": "13571686/982653903",
+        "history_coverage": "23935436/701895645",
+        "crossing_rate": "25968697598/4913269515"
+      },
+      "pooled_change_without_seed": "1172/483"
+    },
+    {
+      "seed": 1041,
+      "fixture_sha256": "66ff7dd1440d72cabb33670258a18b937ee9e29b13958028f6eb19660afced5b",
+      "counts": {
+        "attempts": 17500,
+        "target": 362,
+        "supported": 351,
+        "alerts": 3
+      },
+      "factors": {
+        "target_prevalence": "181/8750",
+        "history_coverage": "351/362",
+        "crossing_rate": "1/117"
+      },
+      "alerts_per_10000": "12/7",
+      "change_per_10000": "-20/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-778066379/5796886095",
+        "history_coverage": "2876719/105397929",
+        "crossing_rate": "-700142438/828126585"
+      },
+      "pooled_change_without_seed": "1304/483"
+    },
+    {
+      "seed": 1042,
+      "fixture_sha256": "e56562c92ce465660163c943d47a3979698381dfb87ea274eacf8f71cc9e0972",
+      "counts": {
+        "attempts": 17500,
+        "target": 379,
+        "supported": 367,
+        "alerts": 9
+      },
+      "factors": {
+        "target_prevalence": "379/17500",
+        "history_coverage": "367/379",
+        "crossing_rate": "9/367"
+      },
+      "alerts_per_10000": "36/7",
+      "change_per_10000": "52/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-155889908/2538308157",
+        "history_coverage": "553814392/12691540785",
+        "crossing_rate": "4521758224/1813077255"
+      },
+      "pooled_change_without_seed": "176/69"
+    },
+    {
+      "seed": 1043,
+      "fixture_sha256": "85dbaf42a09e90a5be5800ce2d744bdd066c32e821a7efb87c8a690f5c8a373b",
+      "counts": {
+        "attempts": 17500,
+        "target": 386,
+        "supported": 366,
+        "alerts": 9
+      },
+      "factors": {
+        "target_prevalence": "193/8750",
+        "history_coverage": "183/193",
+        "crossing_rate": "3/122"
+      },
+      "alerts_per_10000": "36/7",
+      "change_per_10000": "52/21",
+      "contributions_per_10000": {
+        "target_prevalence": "4666262/460383165",
+        "history_coverage": "-124157059/3222682155",
+        "crossing_rate": "1614293617/644536431"
+      },
+      "pooled_change_without_seed": "176/69"
+    },
+    {
+      "seed": 1044,
+      "fixture_sha256": "a325e6406d321eb823ddf6b198ee31538a9b37d0e1b4288ca8bf140bbcdbeb68",
+      "counts": {
+        "attempts": 17500,
+        "target": 383,
+        "supported": 370,
+        "alerts": 10
+      },
+      "factors": {
+        "target_prevalence": "383/17500",
+        "history_coverage": "370/383",
+        "crossing_rate": "1/37"
+      },
+      "alerts_per_10000": "40/7",
+      "change_per_10000": "64/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-9405952/431010965",
+        "history_coverage": "9547232/258606579",
+        "crossing_rate": "560164768/184718985"
+      },
+      "pooled_change_without_seed": "1220/483"
+    },
+    {
+      "seed": 1045,
+      "fixture_sha256": "60acaf5e5eb40f57211c725341beba67034c87aca0a78c51a0746b03db914ba6",
+      "counts": {
+        "attempts": 17500,
+        "target": 371,
+        "supported": 363,
+        "alerts": 8
+      },
+      "factors": {
+        "target_prevalence": "53/2500",
+        "history_coverage": "363/371",
+        "crossing_rate": "8/363"
+      },
+      "alerts_per_10000": "32/7",
+      "change_per_10000": "40/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-708209636/5266387665",
+        "history_coverage": "410992234/5266387665",
+        "crossing_rate": "1475490286/752341095"
+      },
+      "pooled_change_without_seed": "1244/483"
+    },
+    {
+      "seed": 1046,
+      "fixture_sha256": "fb9c1aa068b085a2f139da92d9ee41e091ec57ce564ef656b70f4ebf6a155984",
+      "counts": {
+        "attempts": 17500,
+        "target": 369,
+        "supported": 355,
+        "alerts": 5
+      },
+      "factors": {
+        "target_prevalence": "369/17500",
+        "history_coverage": "355/369",
+        "crossing_rate": "1/71"
+      },
+      "alerts_per_10000": "20/7",
+      "change_per_10000": "4/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-280516448/2390527755",
+        "history_coverage": "4409236/341503965",
+        "crossing_rate": "704990416/2390527755"
+      },
+      "pooled_change_without_seed": "1280/483"
+    },
+    {
+      "seed": 1047,
+      "fixture_sha256": "a7a20f0958316011a59c2bbbbf59712d8f3c60b70f5246843cfff96c0ebf064f",
+      "counts": {
+        "attempts": 17500,
+        "target": 377,
+        "supported": 366,
+        "alerts": 12
+      },
+      "factors": {
+        "target_prevalence": "377/17500",
+        "history_coverage": "366/377",
+        "crossing_rate": "2/61"
+      },
+      "alerts_per_10000": "48/7",
+      "change_per_10000": "88/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-334816/3339567",
+        "history_coverage": "411882992/6295083795",
+        "crossing_rate": "26598643928/6295083795"
+      },
+      "pooled_change_without_seed": "52/21"
+    },
+    {
+      "seed": 1048,
+      "fixture_sha256": "6830b173c30850c1dd682a73d857f09390db3521fe516abf43b8e243e80c8c86",
+      "counts": {
+        "attempts": 17500,
+        "target": 378,
+        "supported": 362,
+        "alerts": 13
+      },
+      "factors": {
+        "target_prevalence": "27/1250",
+        "history_coverage": "181/189",
+        "crossing_rate": "13/362"
+      },
+      "alerts_per_10000": "52/7",
+      "change_per_10000": "100/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-41480734/445914315",
+        "history_coverage": "226769/445914315",
+        "crossing_rate": "61847299/12740409"
+      },
+      "pooled_change_without_seed": "1184/483"
+    },
+    {
+      "seed": 1049,
+      "fixture_sha256": "b7b90a07c98419f7528429a5f78584c5a506b6a5e14616f4cee0f846687db2c8",
+      "counts": {
+        "attempts": 17500,
+        "target": 373,
+        "supported": 356,
+        "alerts": 2
+      },
+      "factors": {
+        "target_prevalence": "373/17500",
+        "history_coverage": "356/373",
+        "crossing_rate": "1/178"
+      },
+      "alerts_per_10000": "8/7",
+      "change_per_10000": "-32/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-12099448/201937351",
+        "history_coverage": "-2704942/432722895",
+        "crossing_rate": "-19113786/13112815"
+      },
+      "pooled_change_without_seed": "188/69"
+    },
+    {
+      "seed": 1050,
+      "fixture_sha256": "1373c612614f469dbb90e8dab7b0c043cf3f370341f6f7562c1f571167abd930",
+      "counts": {
+        "attempts": 17500,
+        "target": 383,
+        "supported": 372,
+        "alerts": 9
+      },
+      "factors": {
+        "target_prevalence": "383/17500",
+        "history_coverage": "372/383",
+        "crossing_rate": "3/124"
+      },
+      "alerts_per_10000": "36/7",
+      "change_per_10000": "52/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-13210906/650011131",
+        "history_coverage": "180023647/3250055655",
+        "crossing_rate": "1133398249/464293665"
+      },
+      "pooled_change_without_seed": "176/69"
+    },
+    {
+      "seed": 1051,
+      "fixture_sha256": "a5e2bc51c557d040c7aedb98606f0eec03a69382274c2f010f4a2d9c0fa2d300",
+      "counts": {
+        "attempts": 17500,
+        "target": 380,
+        "supported": 364,
+        "alerts": 9
+      },
+      "factors": {
+        "target_prevalence": "19/875",
+        "history_coverage": "91/95",
+        "crossing_rate": "9/364"
+      },
+      "alerts_per_10000": "36/7",
+      "change_per_10000": "52/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-254822/4981977",
+        "history_coverage": "246539/189315126",
+        "crossing_rate": "478217009/189315126"
+      },
+      "pooled_change_without_seed": "176/69"
+    },
+    {
+      "seed": 1052,
+      "fixture_sha256": "8457ca9e8ae51b42d579cf5b9c7a99667d8e5debd5ed61624650e0872d0b0fe7",
+      "counts": {
+        "attempts": 17500,
+        "target": 384,
+        "supported": 375,
+        "alerts": 10
+      },
+      "factors": {
+        "target_prevalence": "96/4375",
+        "history_coverage": "125/128",
+        "crossing_rate": "2/75"
+      },
+      "alerts_per_10000": "40/7",
+      "change_per_10000": "64/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-1299397/119448000",
+        "history_coverage": "26939581/328482000",
+        "crossing_rate": "558698149/187704000"
+      },
+      "pooled_change_without_seed": "1220/483"
+    },
+    {
+      "seed": 1053,
+      "fixture_sha256": "7f56fa46e2e8aa74862330ff1312c9a469293b6c9e43e6e42b54b681cbef6ec5",
+      "counts": {
+        "attempts": 17500,
+        "target": 385,
+        "supported": 372,
+        "alerts": 16
+      },
+      "factors": {
+        "target_prevalence": "11/500",
+        "history_coverage": "372/385",
+        "crossing_rate": "4/93"
+      },
+      "alerts_per_10000": "64/7",
+      "change_per_10000": "136/21",
+      "contributions_per_10000": {
+        "target_prevalence": "0",
+        "history_coverage": "8180/154287",
+        "crossing_rate": "991012/154287"
+      },
+      "pooled_change_without_seed": "164/69"
+    },
+    {
+      "seed": 1054,
+      "fixture_sha256": "0a79738d368470a16f117e52175ee731c4e447698bb33f55fc2b5928e186e28d",
+      "counts": {
+        "attempts": 17500,
+        "target": 372,
+        "supported": 363,
+        "alerts": 5
+      },
+      "factors": {
+        "target_prevalence": "93/4375",
+        "history_coverage": "121/124",
+        "crossing_rate": "5/363"
+      },
+      "alerts_per_10000": "20/7",
+      "change_per_10000": "4/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-584769601/6160679910",
+        "history_coverage": "320966873/6160679910",
+        "crossing_rate": "718632784/3080339955"
+      },
+      "pooled_change_without_seed": "1280/483"
+    },
+    {
+      "seed": 1055,
+      "fixture_sha256": "40493498365b2482c40dd5d8b26e41aec097860ac177e061d29bb504a2f3031d",
+      "counts": {
+        "attempts": 17500,
+        "target": 366,
+        "supported": 359,
+        "alerts": 10
+      },
+      "factors": {
+        "target_prevalence": "183/8750",
+        "history_coverage": "359/366",
+        "crossing_rate": "10/359"
+      },
+      "alerts_per_10000": "40/7",
+      "change_per_10000": "64/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-1279721497/5994522765",
+        "history_coverage": "86447018/856360395",
+        "crossing_rate": "18943614131/5994522765"
+      },
+      "pooled_change_without_seed": "1220/483"
+    },
+    {
+      "seed": 1056,
+      "fixture_sha256": "dc7ab1387ecf77ac9f7251472f96372d49b181d7c130b17b8982d225dcb27ac3",
+      "counts": {
+        "attempts": 17500,
+        "target": 370,
+        "supported": 359,
+        "alerts": 9
+      },
+      "factors": {
+        "target_prevalence": "37/1750",
+        "history_coverage": "359/370",
+        "crossing_rate": "9/359"
+      },
+      "alerts_per_10000": "36/7",
+      "change_per_10000": "52/21",
+      "contributions_per_10000": {
+        "target_prevalence": "-37807375/242401467",
+        "history_coverage": "12494395/242401467",
+        "crossing_rate": "56867744/22036497"
+      },
+      "pooled_change_without_seed": "176/69"
+    }
+  ],
+  "development_count_sensitivity": [
+    {
+      "development_alerts": 1,
+      "development_per_10000": "4/3",
+      "change_per_10000": "163/42"
+    },
+    {
+      "development_alerts": 2,
+      "development_per_10000": "8/3",
+      "change_per_10000": "107/42"
+    },
+    {
+      "development_alerts": 3,
+      "development_per_10000": "4",
+      "change_per_10000": "17/14"
+    }
+  ],
+  "model_release": "hold"
+}

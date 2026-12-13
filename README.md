@@ -261,3 +261,17 @@ Run `python merchant_volume.py` and `cmp artifacts/merchant-volume.json build/me
 The merchant signal had sufficient history for 8,628 of 8,915 targeted requests, including 30 of 31 targeted frauds. All 219 merchant alerts were legitimate. The replacement lost the two cold detections from the original amount rule and raised six fewer false alarms overall. Extra merchant demand rose from 2.67 per 10,000 in later development to 5.21 on the fresh populations. Eighteen cohorts exceeded the five-extra-alert limit and 19 exceeded at least one operating limit. All 24 passed the coverage requirement.
 
 **Decision: hold.** Cold recall fell 5.56 percentage points relative to the amount rule, with a paired whole-cohort empirical 95% interval from −14.81 to 0 points. The change versus the graph was zero in every cohort. Sparse positive outcomes and one synthetic generator limit extrapolation. Run `python merchant_holdout.py` and `cmp artifacts/merchant-holdout.json build/merchant-holdout.json`. The [scorecard](artifacts/merchant-holdout.json) includes each failed seed, changed request IDs, subgroup denominators and account-bootstrap intervals. Run `python demo.py` and open `build/risk-desk.html` to compare the policies.
+
+### Why did the locked merchant rule generate more alerts on the holdout?
+
+Later development produced 2 alerts from 7,500 attempts (2.667 per 10,000). The 24 historical holdouts produced 219 from 420,000 attempts (5.214 per 10,000). The alert rate is the product of three proportions. The final column allocates the **+2.548 alerts per 10,000** difference by averaging each factor's contribution across all six possible orders of replacement.
+
+| Factor | Later development | Pooled holdout | Contribution in alerts per 10,000 |
+| --- | ---: | ---: | ---: |
+| Target requests / attempts | 165/7,500 (2.20%) | 8,915/420,000 (2.12%) | −0.142 |
+| Supported merchant histories / targets | 158/165 (95.76%) | 8,628/8,915 (96.78%) | +0.042 |
+| Cutoff crossings / supported histories | 2/158 (1.27%) | 219/8,628 (2.54%) | +2.647 |
+
+The higher crossing rate accounted for the increase, while a lower share of target requests partially offset it. The calibration window had 5 crossings in 199 supported histories (2.51%). Omitting one holdout seed at a time left a difference of +2.377 to +2.725 alerts per 10,000. Changing the later development count by one alert would put the difference between +1.214 and +3.881. These sensitivity ranges describe the influence of the observed counts. The source data do not identify a cause of the higher crossing rate. The model stays on hold.
+
+Reproduce the [exact per-seed decomposition](artifacts/merchant-volume-shift.json) with `python merchant_volume_shift.py` and `cmp artifacts/merchant-volume-shift.json build/merchant-volume-shift.json`. This calculation uses only the two pinned scorecards and the Python standard library. [Diagnostic plan](docs/DIAGNOSTIC-018.md).
