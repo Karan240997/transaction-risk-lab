@@ -275,3 +275,18 @@ Later development produced 2 alerts from 7,500 attempts (2.667 per 10,000). The 
 The higher crossing rate accounted for the increase, while a lower share of target requests partially offset it. The calibration window had 5 crossings in 199 supported histories (2.51%). Omitting one holdout seed at a time left a difference of +2.377 to +2.725 alerts per 10,000. Changing the later development count by one alert would put the difference between +1.214 and +3.881. These sensitivity ranges describe the influence of the observed counts. The source data do not identify a cause of the higher crossing rate. The model stays on hold.
 
 Reproduce the [exact per-seed decomposition](artifacts/merchant-volume-shift.json) with `python merchant_volume_shift.py` and `cmp artifacts/merchant-volume-shift.json build/merchant-volume-shift.json`. This calculation uses only the two pinned scorecards and the Python standard library. [Diagnostic plan](docs/DIAGNOSTIC-018.md).
+
+### Monitoring a sparse review stream
+
+[Experiment 019](docs/EXPERIMENT-019.md) compares two alarms at daily close. A daily budget alarm triggers above five incremental alerts per 10,000 attempts. A seven-day alarm requires 50 eligible requests and a one-sided binomial tail probability of at most 0.05. For 3,500 attempts that requires five alerts. Both alarms see only counts available by that close.
+
+Each of 64 paired synthetic streams ran for 42 days with 500 attempts per day. Control traffic had an expected rate of four alerts per 10,000 attempts. The paired injection raised it to sixteen for days 15–28, then restored the control process.
+
+| Monitor | Control days flagged / 2,688 | Control episodes | Injections detected / 64 | Median / p95 detection delay | Flagged days after shift / 896 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Daily budget | 480 | 410 | 64 | 1 / 3 days | 161 |
+| Seven-day evidence | 38 | 15 | 61 | 5 / 11 days | 143 |
+
+The seven-day monitor reduced noisy control flags but missed three injected shifts. It lacked sufficient history or exposure on 393 control days, including the first six days of every stream. Delay counts completed shift days among detections. The daily alarm was active on the previous close for six first-day detections. Overlapping windows mean the per-window tail cutoff provides no stream-level false-alarm guarantee. These simulated operating characteristics leave the fraud policy on hold.
+
+Run `python sparse_monitor.py` and `cmp artifacts/sparse-monitor.json build/sparse-monitor.json` for the [complete paired daily counts and decisions](artifacts/sparse-monitor.json). Run `python demo.py` to open the comparison in the offline desk.

@@ -135,3 +135,20 @@ def render_merchant_shift(report):
             '<th scope="col">Later development</th><th scope="col">Holdout</th>'
             '<th scope="col">Change in alerts / 10,000</th></tr></thead><tbody>' + "".join(rows) +
             '</tbody></table></div><p>The development rate rests on two alerts. The comparison is descriptive.</p>')
+
+
+def render_sparse_monitor(report):
+    rows = []
+    for name, title in (("daily", "Daily budget"), ("evidence", "Seven-day evidence")):
+        s = report["summary"][name]
+        rows.append(f'<tr><th scope="row">{title}</th><td>{s["control_flag_days"]:,}</td>'
+                    f'<td>{s["control_episodes"]}</td><td>{s["detected"]} / {s["detected"] + s["missed"]}</td>'
+                    f'<td>{s["median_delay"]}</td><td>{s["p95_delay"]}</td></tr>')
+    return ('<h3>When does a sparse workload trigger an alarm?</h3>'
+            '<p>Each of 64 paired simulations ran for 42 days. The expected alert rate rose from four '
+            'to sixteen per 10,000 attempts during a 14-day injection. Both monitors evaluated counts at day close.</p>'
+            '<div style="overflow-x:auto"><table><thead><tr><th>Monitor</th><th>Control days flagged / 2,688</th>'
+            '<th>Control episodes</th><th>Injections detected</th><th>Median delay (days)</th>'
+            '<th>P95 delay (days)</th></tr></thead><tbody>' + "".join(rows) +
+            '</tbody></table></div><p>Delay is measured among detected shifts. The seven-day rule also requires '
+            '50 eligible requests and has no verdict during initial or insufficient-exposure windows.</p>')
