@@ -290,3 +290,18 @@ Each of 64 paired synthetic streams ran for 42 days with 500 attempts per day. C
 The seven-day monitor reduced noisy control flags but missed three injected shifts. It lacked sufficient history or exposure on 393 control days, including the first six days of every stream. Delay counts completed shift days among detections. The daily alarm was active on the previous close for six first-day detections. Overlapping windows mean the per-window tail cutoff provides no stream-level false-alarm guarantee. These simulated operating characteristics leave the fraud policy on hold.
 
 Run `python sparse_monitor.py` and `cmp artifacts/sparse-monitor.json build/sparse-monitor.json` for the [complete paired daily counts and decisions](artifacts/sparse-monitor.json). Run `python demo.py` to open the comparison in the offline desk.
+
+### What did late data change for the operator?
+
+The same two monitors processed 64 new paired synthetic streams with 100–1,000 attempts per day. Five feeds per stream arrived one or two days late. Each monitor waited for the complete counts it required, retained its initial close status, and released any revised alarm on the day the data arrived.
+
+| Monitor | Feed | Control page days | Control episodes | Detected shifts / 64 | Median / p95 days to detect |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Daily budget | On time | 476 | 365 | 64 | 2 / 5 |
+| Daily budget | Delayed | 468 | 366 | 64 | 3 / 5 |
+| Seven-day evidence | On time | 51 | 15 | 58 | 5 / 12 |
+| Seven-day evidence | Delayed | 45 | 23 | 58 | 5 / 12 |
+
+Several alarms can arrive on the same day. Counting each operator page day once reduced the apparent number of page days after a delay, even as the seven-day alarms broke into more episodes. Per arm, the daily monitor revised 320 incomplete verdicts and the seven-day monitor revised 448. The seven-day control had four complete closes with too little exposure and 384 warm-up closes. All final source-day decisions matched the complete feed. Detection delay counts elapsed shift days among detections. These streams simulate count arrival and paging, without fraud labels or production traffic. The model remains on hold.
+
+Run `python late_close.py` and `cmp artifacts/late-close.json build/late-close.json` to reproduce the [per-seed measurements and first stream’s close history](artifacts/late-close.json). Open `build/risk-desk.html` after `python demo.py` to view the comparison. [Frozen protocol](docs/EXPERIMENT-020.md).

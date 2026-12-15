@@ -152,3 +152,21 @@ def render_sparse_monitor(report):
             '<th>P95 delay (days)</th></tr></thead><tbody>' + "".join(rows) +
             '</tbody></table></div><p>Delay is measured among detected shifts. The seven-day rule also requires '
             '50 eligible requests and has no verdict during initial or insufficient-exposure windows.</p>')
+
+
+def render_late_close(report):
+    rows = []
+    for rule, title in (("daily", "Daily budget"), ("evidence", "Seven-day evidence")):
+        for feed, label in (("on_time", "On time"), ("late", "Delayed")):
+            s = report["summary"][feed][rule]
+            rows.append(f'<tr><th scope="row">{title}</th><td>{label}</td><td>{s["control_page_days"]}</td>'
+                        f'<td>{s["control_episodes"]}</td><td>{s["detected"]} / {s["streams"]}</td>'
+                        f'<td>{s["median_delay_days"]} / {s["p95_delay_days"]}</td></tr>')
+    return ('<h3>What changed when a daily feed arrived late?</h3>'
+            '<p>Five delayed feeds per stream held decisions for up to two days. '
+            'Multiple alarms released at the same close counted as one page day.</p>'
+            '<div style="overflow-x:auto"><table><thead><tr><th>Monitor</th><th>Feed</th>'
+            '<th>Control page days</th><th>Control episodes</th><th>Detected shifts</th>'
+            '<th>Median / p95 delay (days)</th></tr></thead><tbody>' + "".join(rows) +
+            '</tbody></table></div><p>Final decisions matched on-time processing for every source day. '
+            'Pages and detection delays use the day a complete verdict actually became available.</p>')

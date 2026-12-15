@@ -39,16 +39,22 @@ def critical_alerts(n):
     raise ArithmeticError("Binomial distribution did not normalize")
 
 
+def daily_alarm(day):
+    return day.alerts * 2000 > day.attempts
+
+
+def evidence_alarm(window):
+    if len(window) != 7 or sum(day.eligible for day in window) < 50:
+        return None
+    return sum(day.alerts for day in window) >= critical_alerts(sum(day.attempts for day in window))
+
+
 def monitor(days):
     """Yield daily and evidence flags at each close; None indicates insufficient evidence."""
     window = deque(maxlen=7)
     for day in days:
         window.append(day)
-        daily = day.alerts * 2000 > day.attempts
-        evidence = None
-        if len(window) == 7 and sum(d.eligible for d in window) >= 50:
-            evidence = sum(d.alerts for d in window) >= critical_alerts(sum(d.attempts for d in window))
-        yield daily, evidence
+        yield daily_alarm(day), evidence_alarm(window)
 
 
 def simulate(seed):
