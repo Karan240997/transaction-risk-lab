@@ -170,3 +170,18 @@ def render_late_close(report):
             '<th>Median / p95 delay (days)</th></tr></thead><tbody>' + "".join(rows) +
             '</tbody></table></div><p>Final decisions matched on-time processing for every source day. '
             'Pages and detection delays use the day a complete verdict actually became available.</p>')
+
+
+def render_manifest_recovery(report):
+    counts = report["baseline"]
+    rows = []
+    for key, label in (("before_commit", "Before input commit"), ("after_commit", "After input commit"),
+                       ("sink_before_ack", "After receipt, before acknowledgment")):
+        case = report["scenarios"][key]
+        rows.append(f'<tr><th scope="row">{label}</th><td>{int(case["checkpoint"])}</td>'
+                    f'<td>{int(case["inputs_remaining"])}</td></tr>')
+    return ('<h3>What survived an abrupt worker restart?</h3>'
+            f'<p>The local receiver retained {int(counts["notifications"])} unique notifications. '
+            f'All {int(counts["matched_verdicts"])} final verdicts matched the uninterrupted replay.</p>'
+            '<table><thead><tr><th>Process exit</th><th>Durable input offset</th>'
+            '<th>Input records remaining</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table>')
