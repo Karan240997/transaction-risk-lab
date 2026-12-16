@@ -1,0 +1,41 @@
+{
+  "protocol": "5b06271d73d025d07e2224d95a8f92472fe05117",
+  "input_records": 1536,
+  "scenarios": {
+    "uninterrupted": {
+      "checkpoint": 0,
+      "inputs_remaining": 1536,
+      "acknowledged_before_resume": 0,
+      "sink_receipts_before_resume": 0
+    },
+    "before_commit": {
+      "checkpoint": 256,
+      "inputs_remaining": 1280,
+      "acknowledged_before_resume": 0,
+      "sink_receipts_before_resume": 0
+    },
+    "after_commit": {
+      "checkpoint": 257,
+      "inputs_remaining": 1279,
+      "acknowledged_before_resume": 0,
+      "sink_receipts_before_resume": 0
+    },
+    "sink_before_ack": {
+      "checkpoint": 1536,
+      "inputs_remaining": 0,
+      "acknowledged_before_resume": 0,
+      "sink_receipts_before_resume": 1
+    }
+  },
+  "baseline": {
+    "state_sha256": "ad3ff7c1e223cb20dc30012a246597ded391bf4814bba57c3dc1fe876cef9b52",
+    "deliveries": {
+      "accepted": 672,
+      "duplicate": 672,
+      "conflict": 192
+    },
+    "conflicts": 96,
+    "notifications": 672,
+    "matched_verdicts": 1344
+  }
+}
