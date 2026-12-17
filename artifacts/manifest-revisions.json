@@ -1,0 +1,19 @@
+{
+  "protocol": "8b29ab0d22c3cae17f746e711fc03a858688b66d",
+  "original_receipts": 672,
+  "original_verdicts": 1344,
+  "inputs": {
+    "gap": 32,
+    "unauthorized": 32,
+    "accepted": 64,
+    "duplicate": 32,
+    "stale": 32,
+    "conflict": 32
+  },
+  "changes": {
+    "daily": 44,
+    "evidence": 368
+  },
+  "unique_corrections": 380,
+  "receipt_sha256": "2bebbe516efcdd22ad7420d2b64cbf1a0de9d88085580083b3eacbaae9aa43dd"
+}

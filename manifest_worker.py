@@ -16,6 +16,8 @@ CREATE TABLE IF NOT EXISTS quarantine(stream TEXT, day INTEGER, revision INTEGER
 CREATE TABLE IF NOT EXISTS verdicts(stream TEXT, day INTEGER, rule TEXT, verdict TEXT, PRIMARY KEY(stream,day,rule));
 CREATE TABLE IF NOT EXISTS outbox(stream TEXT, day INTEGER, revision INTEGER, body TEXT, ack INTEGER DEFAULT 0,
  PRIMARY KEY(stream,day,revision));
+CREATE TABLE IF NOT EXISTS corrections(stream TEXT, day INTEGER, revision INTEGER, recipient TEXT,
+ original_day INTEGER, body TEXT, ack INTEGER DEFAULT 0, PRIMARY KEY(stream,day,revision,recipient,original_day));
 CREATE TABLE IF NOT EXISTS deliveries(offset INTEGER PRIMARY KEY, result TEXT);
 """
 
@@ -31,36 +33,67 @@ def terminate(actual, requested):
         os._exit(73)
 
 
-def consume(db, offset, key, counts, crash=None):
+def release(db, key, payload):
+    stream, day, revision = key
+    db.execute("INSERT INTO manifests VALUES (?,?,?,?,?,?)", (*key, *payload))
+    history = {}
+    for target, n, e, a in db.execute(
+            "SELECT day,n,e,a FROM manifests WHERE stream=? AND day BETWEEN ? AND ? ORDER BY day,revision",
+            (stream, day-6, day+6)):
+        history[target] = Counts(n, e, a)
+    released, grouped = [], {}
+    for target in sorted(d for d in history if d >= day):
+        for rule in (("daily", "evidence") if target == day else ("evidence",)):
+            decision = status(rule, target, history)
+            if decision == "incomplete":
+                continue
+            identity = (stream, target, rule)
+            prior = db.execute("SELECT verdict FROM verdicts WHERE stream=? AND day=? AND rule=?", identity).fetchone()
+            if prior is None:
+                released.append([target, rule, decision])
+                db.execute("INSERT INTO verdicts VALUES (?,?,?,?)", (*identity, decision))
+            elif prior[0] != decision:
+                # Original first-release receipts are immutable, including those from older worker databases.
+                origin, = db.execute(
+                    "SELECT o.day FROM outbox o, json_each(o.body) j WHERE o.stream=? AND o.revision=1 "
+                    "AND o.day BETWEEN ? AND ? AND json_extract(j.value,'$[0]')=? AND json_extract(j.value,'$[1]')=?",
+                    (stream, max(1,target-6), target, target, rule)).fetchone()
+                recipient = "risk-desk" if rule == "daily" else "monitoring-desk"
+                grouped.setdefault((recipient, origin), []).append([target, rule, prior[0], decision])
+                db.execute("UPDATE verdicts SET verdict=? WHERE stream=? AND day=? AND rule=?", (decision, *identity))
+    if revision == 1:
+        db.execute("INSERT INTO outbox(stream,day,revision,body) VALUES (?,?,?,?)",
+                   (*key, json.dumps(released, separators=(",", ":"))))
+    for (recipient, origin), changes in grouped.items():
+        db.execute("INSERT INTO corrections(stream,day,revision,recipient,original_day,body) VALUES (?,?,?,?,?,?)",
+                   (*key, recipient, origin, json.dumps(changes, separators=(",", ":"))))
+
+
+def consume(db, offset, key, counts, crash=None, *, approvals=None):
     stream, day, revision = key
     payload = counts.attempts, counts.eligible, counts.alerts
     if any(type(x) is not int for x in (offset, day, revision, *payload)):
         raise ValueError("Expected integer offset, source day, revision and counts")
-    if revision != 1 or not isinstance(stream, str) or not stream.strip() or day < 1:
-        raise ValueError("Expected a named stream, positive day and first final revision")
+    if revision < 1 or (approvals is None and revision != 1) or not isinstance(stream, str) or not stream.strip() or day < 1:
+        raise ValueError("Invalid stream, day or revision for configured worker")
     with db:
         db.execute("BEGIN IMMEDIATE")
         if offset != db.execute("SELECT last_offset+1 FROM cursor_state").fetchone()[0]:
             raise ValueError("Noncontiguous immutable input")
-        prior = db.execute("SELECT n,e,a FROM manifests WHERE stream=? AND day=? AND revision=?", key).fetchone()
-        if prior is None:
-            db.execute("INSERT INTO manifests VALUES (?,?,?,?,?,?)", (*key, *payload))
-            history = {d: Counts(n, e, a) for d, n, e, a in db.execute(
-                "SELECT day,n,e,a FROM manifests WHERE stream=? AND day BETWEEN ? AND ?", (stream, day-6, day+6))}
-            released = []
-            for target in sorted(d for d in history if d >= day):
-                for rule in (("daily", "evidence") if target == day else ("evidence",)):
-                    decision = status(rule, target, history)
-                    if decision == "incomplete":
-                        continue
-                    wrote = db.execute("INSERT OR IGNORE INTO verdicts VALUES (?,?,?,?)",
-                                       (stream, target, rule, decision)).rowcount
-                    if wrote:
-                        released.append([target, rule, decision])
-            db.execute("INSERT INTO outbox(stream,day,revision,body) VALUES (?,?,?,?)",
-                       (*key, json.dumps(released, separators=(",", ":"))))
-            result = "accepted"
-        elif prior == payload:
+        latest = db.execute("SELECT revision,n,e,a FROM manifests WHERE stream=? AND day=? "
+                            "ORDER BY revision DESC LIMIT 1", (stream, day)).fetchone()
+        current = latest[0] if latest else 0
+        if revision < current:
+            result = "stale"
+        elif revision > current + 1:
+            result = "gap"
+        elif revision == current + 1:
+            if revision > 1 and approvals.get(key) != payload:
+                result = "unauthorized"
+            else:
+                release(db, key, payload)
+                result = "accepted"
+        elif latest[1:] == payload:
             result = "duplicate"
         else:
             db.execute("INSERT OR IGNORE INTO quarantine VALUES (?,?,?,?,?,?)", (*key, *payload))
@@ -84,3 +117,21 @@ def dispatch(db, sink, crash=None):
         terminate("sink_before_ack", crash)
         with db:
             db.execute("UPDATE outbox SET ack=1 WHERE stream=? AND day=? AND revision=?", key)
+
+    sink.execute("CREATE TABLE IF NOT EXISTS correction_receipts(stream TEXT, day INTEGER, revision INTEGER, "
+                 "recipient TEXT, original_day INTEGER, body TEXT, PRIMARY KEY(stream,day,revision,recipient,original_day))")
+    for row in db.execute("SELECT stream,day,revision,recipient,original_day,body FROM corrections "
+                          "WHERE ack=0 ORDER BY rowid").fetchall():
+        stream, day, revision, recipient, origin, body = row
+        key = row[:-1]
+        where = " WHERE stream=? AND day=? AND revision=? AND recipient=? AND original_day=?"
+        with sink:
+            if not sink.execute("SELECT 1 FROM receipts WHERE stream=? AND day=? AND revision=1",
+                                (stream, origin)).fetchone():
+                raise ValueError("Original receipt unavailable")
+            sink.execute("INSERT OR IGNORE INTO correction_receipts VALUES (?,?,?,?,?,?)", row)
+            if sink.execute("SELECT body FROM correction_receipts" + where, key).fetchone() != (body,):
+                raise ValueError("Conflicting correction receipt")
+        terminate("correction_before_ack", crash)
+        with db:
+            db.execute("UPDATE corrections SET ack=1" + where, key)
