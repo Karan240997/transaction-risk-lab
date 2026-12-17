@@ -41,7 +41,22 @@ def fixture():
     return log, sorted(oracle)
 
 
-def worker(directory, source, crash):
+def read_approvals(path):
+    """Read the operator-owned local allowlist independently of the immutable delivery log."""
+    approvals = {}
+    for stream, day, revision, n, e, a in json.loads(path.read_text()):
+        if (not isinstance(stream, str) or not stream.strip()
+                or any(type(x) is not int for x in (day, revision, n, e, a)) or day < 1 or revision < 2):
+            raise ValueError("Invalid trusted approval")
+        Counts(n, e, a)
+        key = stream, day, revision
+        if key in approvals:
+            raise ValueError("Repeated approval identity")
+        approvals[key] = n, e, a
+    return approvals
+
+
+def worker(directory, source, crash, approvals=None):
     with closing(connect(directory)) as db, closing(sqlite3.connect(directory / "sink.db")) as sink:
         cursor = db.execute("SELECT last_offset FROM cursor_state").fetchone()[0]
         with source.open("rb") as f:
@@ -49,7 +64,8 @@ def worker(directory, source, crash):
             f.seek(cursor * 96)
             for offset, line in enumerate(f, cursor + 1):
                 stream, day, rev, n, e, a = json.loads(line)
-                consume(db, offset, (stream, day, rev), Counts(n, e, a), crash if offset == 257 else None)
+                consume(db, offset, (stream, day, rev), Counts(n, e, a), crash if offset == 257 else None,
+                        approvals=approvals)
         dispatch(db, sink, crash)
 
 
@@ -127,11 +143,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--worker", type=Path)
     parser.add_argument("--source", type=Path)
+    parser.add_argument("--approvals", type=Path, help="Operator-provided trusted JSON counts allowlist")
     parser.add_argument("--crash", choices=CRASHES)
     parser.add_argument("--output", type=Path, default=Path("build/manifest-recovery.json"))
     args = parser.parse_args()
     if args.worker:
-        worker(args.worker, args.source, args.crash)
+        worker(args.worker, args.source, args.crash, read_approvals(args.approvals) if args.approvals else None)
     else:
         result, timings = run(3)
         args.output.parent.mkdir(parents=True, exist_ok=True)

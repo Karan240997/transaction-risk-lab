@@ -185,3 +185,12 @@ def render_manifest_recovery(report):
             f'All {int(counts["matched_verdicts"])} final verdicts matched the uninterrupted replay.</p>'
             '<table><thead><tr><th>Process exit</th><th>Durable input offset</th>'
             '<th>Input records remaining</th></tr></thead><tbody>' + ''.join(rows) + '</tbody></table>')
+
+
+def render_manifest_revisions(report):
+    changes = report["changes"]
+    return ('<h3>Which desks received a corrected verdict?</h3>'
+            f'<p>{int(changes["daily"])} daily decisions changed for the risk desk and '
+            f'{int(changes["evidence"])} seven-day decisions changed for the monitoring desk. '
+            f'The receiver recorded {int(report["unique_corrections"])} corrections linked to the original '
+            f'notifications and retained all {int(report["original_receipts"])} original receipts.</p>')
