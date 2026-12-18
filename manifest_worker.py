@@ -118,20 +118,64 @@ def dispatch(db, sink, crash=None):
         with db:
             db.execute("UPDATE outbox SET ack=1 WHERE stream=? AND day=? AND revision=?", key)
 
-    sink.execute("CREATE TABLE IF NOT EXISTS correction_receipts(stream TEXT, day INTEGER, revision INTEGER, "
-                 "recipient TEXT, original_day INTEGER, body TEXT, PRIMARY KEY(stream,day,revision,recipient,original_day))")
-    for row in db.execute("SELECT stream,day,revision,recipient,original_day,body FROM corrections "
+    prepare_correction_sink(sink)
+    for row in db.execute("SELECT " + CORRECTION_COLUMNS + " FROM corrections "
                           "WHERE ack=0 ORDER BY rowid").fetchall():
-        stream, day, revision, recipient, origin, body = row
-        key = row[:-1]
-        where = " WHERE stream=? AND day=? AND revision=? AND recipient=? AND original_day=?"
-        with sink:
-            if not sink.execute("SELECT 1 FROM receipts WHERE stream=? AND day=? AND revision=1",
-                                (stream, origin)).fetchone():
-                raise ValueError("Original receipt unavailable")
-            sink.execute("INSERT OR IGNORE INTO correction_receipts VALUES (?,?,?,?,?,?)", row)
-            if sink.execute("SELECT body FROM correction_receipts" + where, key).fetchone() != (body,):
-                raise ValueError("Conflicting correction receipt")
+        deliver_correction(sink, row)
         terminate("correction_before_ack", crash)
         with db:
-            db.execute("UPDATE corrections SET ack=1" + where, key)
+            db.execute("UPDATE corrections SET ack=1" + CORRECTION_KEY, row[:-1])
+
+
+CORRECTION_COLUMNS = "stream,day,revision,recipient,original_day,body"
+CORRECTION_KEY = " WHERE stream=? AND day=? AND revision=? AND recipient=? AND original_day=?"
+
+
+def prepare_correction_sink(sink):
+    sink.execute("CREATE TABLE IF NOT EXISTS correction_receipts(stream TEXT, day INTEGER, revision INTEGER, "
+                 "recipient TEXT, original_day INTEGER, body TEXT, PRIMARY KEY(stream,day,revision,recipient,original_day))")
+
+
+def deliver_correction(sink, row):
+    with sink:
+        if not sink.execute("SELECT 1 FROM receipts WHERE stream=? AND day=? AND revision=1",
+                            (row[0], row[4])).fetchone():
+            raise ValueError("Original receipt unavailable")
+        sink.execute("INSERT OR IGNORE INTO correction_receipts VALUES (?,?,?,?,?,?)", row)
+        if sink.execute("SELECT body FROM correction_receipts" + CORRECTION_KEY, row[:-1]).fetchone() != (row[-1],):
+            raise ValueError("Conflicting correction receipt")
+
+
+def poll_corrections(db, deliver, tick, batch=16):
+    """Dispatch pending corrections after original receipts have been delivered.
+
+    One owner supplies nondecreasing integer ticks across restarts. A receiver
+    reports transient unavailability with ConnectionError. Other errors surface.
+    """
+    if type(tick) is not int or tick < 0 or type(batch) is not int or batch < 1:
+        raise ValueError("Expected nonnegative tick and positive batch")
+    db.execute("CREATE TABLE IF NOT EXISTS desk_retry(recipient TEXT PRIMARY KEY, delay INTEGER, due INTEGER)")
+    db.execute("CREATE INDEX IF NOT EXISTS pending_by_desk ON corrections(recipient) WHERE ack=0")
+    attempts = {}
+    for desk in ("risk-desk", "monitoring-desk"):
+        attempts[desk] = 0
+        retry = db.execute("SELECT delay,due FROM desk_retry WHERE recipient=?", (desk,)).fetchone()
+        if retry and tick < retry[1]:
+            continue
+        pending = db.execute("SELECT " + CORRECTION_COLUMNS + " FROM corrections "
+                             "WHERE ack=0 AND recipient=? ORDER BY rowid LIMIT ?", (desk, batch)).fetchall()
+        for row in pending:
+            attempts[desk] += 1
+            try:
+                deliver(row)
+            except ConnectionError:
+                delay = min(8, 2 * retry[0]) if retry else 1
+                with db:
+                    db.execute("INSERT OR REPLACE INTO desk_retry VALUES (?,?,?)", (desk, delay, tick + delay))
+                break
+            with db:
+                db.execute("UPDATE corrections SET ack=1" + CORRECTION_KEY, row[:-1])
+                if retry:
+                    db.execute("DELETE FROM desk_retry WHERE recipient=?", (desk,))
+                    retry = None
+    return attempts
