@@ -146,7 +146,7 @@ def deliver_correction(sink, row):
             raise ValueError("Conflicting correction receipt")
 
 
-def poll_corrections(db, deliver, tick, batch=16):
+def poll_corrections(db, deliver, tick, batch=16, *, desks=("risk-desk", "monitoring-desk")):
     """Dispatch pending corrections after original receipts have been delivered.
 
     One owner supplies nondecreasing integer ticks across restarts. A receiver
@@ -157,7 +157,7 @@ def poll_corrections(db, deliver, tick, batch=16):
     db.execute("CREATE TABLE IF NOT EXISTS desk_retry(recipient TEXT PRIMARY KEY, delay INTEGER, due INTEGER)")
     db.execute("CREATE INDEX IF NOT EXISTS pending_by_desk ON corrections(recipient) WHERE ack=0")
     attempts = {}
-    for desk in ("risk-desk", "monitoring-desk"):
+    for desk in desks:
         attempts[desk] = 0
         retry = db.execute("SELECT delay,due FROM desk_retry WHERE recipient=?", (desk,)).fetchone()
         if retry and tick < retry[1]:

@@ -1,0 +1,26 @@
+[
+  {
+    "phase": "before_commit",
+    "deadline_ms": 400.0,
+    "observed_stall_ms": 400.597,
+    "peer_commits_during_stall": 16,
+    "stalled_commits_before_retry": 0,
+    "requests": {
+      "risk-desk": 17,
+      "monitoring-desk": 16
+    },
+    "ordered_unique_receipts": 32
+  },
+  {
+    "phase": "after_commit",
+    "deadline_ms": 400.0,
+    "observed_stall_ms": 400.58,
+    "peer_commits_during_stall": 16,
+    "stalled_commits_before_retry": 1,
+    "requests": {
+      "risk-desk": 17,
+      "monitoring-desk": 16
+    },
+    "ordered_unique_receipts": 32
+  }
+]
