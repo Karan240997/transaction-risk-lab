@@ -1,0 +1,1130 @@
+{
+  "protocol": "https://github.com/Karan240997/transaction-risk-lab/issues/1#issuecomment-7880813385",
+  "graph_threshold": 0.5834505558013917,
+  "rule_threshold": 7.3548340797424325,
+  "development_sha256": "303c00e1a888bd50be393eb945a9c57f4727ff0b68d93d24effa77fdc92cd11a",
+  "mature_as_of_day": 735,
+  "cohorts": [
+    {
+      "seed": 1801,
+      "fixture_sha256": "c9feadce02f0becc5f29ba65c50ac153410a6ceaff078de72e0b2d86fa7a26c6",
+      "high_volume_merchants": [
+        872000014,
+        872000080,
+        872000033,
+        872000019,
+        872000021,
+        872000094,
+        872000081,
+        872000115,
+        872000084,
+        872000044,
+        872000102,
+        872000086
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 60,
+            "fp": 97,
+            "tn": 17168,
+            "fn": 175,
+            "attempts": 17500,
+            "frauds": 235,
+            "legitimate": 17265,
+            "false_alarms_per_10000_legitimate": 56.1830292499276,
+            "alerts_per_10000": 89.71428571428571,
+            "recall": 0.2553191489361702,
+            "fpr": 0.00561830292499276
+          },
+          "rule": {
+            "tp": 34,
+            "fp": 99,
+            "tn": 17166,
+            "fn": 201,
+            "attempts": 17500,
+            "frauds": 235,
+            "legitimate": 17265,
+            "false_alarms_per_10000_legitimate": 57.341442224152914,
+            "alerts_per_10000": 76.0,
+            "recall": 0.14468085106382977,
+            "fpr": 0.005734144222415291
+          },
+          "paired_frauds": {
+            "both": 19,
+            "graph_only": 41,
+            "rule_only": 15,
+            "neither": 160
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 469,
+            "fn": 2,
+            "attempts": 471,
+            "frauds": 2,
+            "legitimate": 469,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 469,
+            "fn": 2,
+            "attempts": 471,
+            "frauds": 2,
+            "legitimate": 469,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 2
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 6,
+            "fp": 12,
+            "tn": 1653,
+            "fn": 19,
+            "attempts": 1690,
+            "frauds": 25,
+            "legitimate": 1665,
+            "false_alarms_per_10000_legitimate": 72.07207207207207,
+            "alerts_per_10000": 106.50887573964496,
+            "recall": 0.24,
+            "fpr": 0.007207207207207207
+          },
+          "rule": {
+            "tp": 6,
+            "fp": 13,
+            "tn": 1652,
+            "fn": 19,
+            "attempts": 1690,
+            "frauds": 25,
+            "legitimate": 1665,
+            "false_alarms_per_10000_legitimate": 78.07807807807808,
+            "alerts_per_10000": 112.42603550295858,
+            "recall": 0.24,
+            "fpr": 0.007807807807807808
+          },
+          "paired_frauds": {
+            "both": 2,
+            "graph_only": 4,
+            "rule_only": 4,
+            "neither": 15
+          }
+        }
+      }
+    },
+    {
+      "seed": 1802,
+      "fixture_sha256": "2c23d9feb97bfd476bb91b57b2677f7d132a8a203de82c000e30e29e7cd721fa",
+      "high_volume_merchants": [
+        873000112,
+        873000087,
+        873000073,
+        873000035,
+        873000023,
+        873000004,
+        873000014,
+        873000101,
+        873000046,
+        873000090,
+        873000113,
+        873000022
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 43,
+            "fp": 85,
+            "tn": 17207,
+            "fn": 165,
+            "attempts": 17500,
+            "frauds": 208,
+            "legitimate": 17292,
+            "false_alarms_per_10000_legitimate": 49.15567892667129,
+            "alerts_per_10000": 73.14285714285714,
+            "recall": 0.20673076923076922,
+            "fpr": 0.0049155678926671295
+          },
+          "rule": {
+            "tp": 33,
+            "fp": 79,
+            "tn": 17213,
+            "fn": 175,
+            "attempts": 17500,
+            "frauds": 208,
+            "legitimate": 17292,
+            "false_alarms_per_10000_legitimate": 45.68586629655332,
+            "alerts_per_10000": 64.0,
+            "recall": 0.15865384615384615,
+            "fpr": 0.004568586629655332
+          },
+          "paired_frauds": {
+            "both": 20,
+            "graph_only": 23,
+            "rule_only": 13,
+            "neither": 152
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 438,
+            "fn": 0,
+            "attempts": 438,
+            "frauds": 0,
+            "legitimate": 438,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": null,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 438,
+            "fn": 0,
+            "attempts": 438,
+            "frauds": 0,
+            "legitimate": 438,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": null,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 0
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 2,
+            "fp": 8,
+            "tn": 1709,
+            "fn": 18,
+            "attempts": 1737,
+            "frauds": 20,
+            "legitimate": 1717,
+            "false_alarms_per_10000_legitimate": 46.592894583576005,
+            "alerts_per_10000": 57.570523891767415,
+            "recall": 0.1,
+            "fpr": 0.004659289458357601
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 8,
+            "tn": 1709,
+            "fn": 20,
+            "attempts": 1737,
+            "frauds": 20,
+            "legitimate": 1717,
+            "false_alarms_per_10000_legitimate": 46.592894583576005,
+            "alerts_per_10000": 46.05641911341393,
+            "recall": 0.0,
+            "fpr": 0.004659289458357601
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 2,
+            "rule_only": 0,
+            "neither": 18
+          }
+        }
+      }
+    },
+    {
+      "seed": 1803,
+      "fixture_sha256": "6b405b0265db235a900a6a98a9744d65bce3d95762f5d5a09c86438363949952",
+      "high_volume_merchants": [
+        874000090,
+        874000049,
+        874000098,
+        874000002,
+        874000118,
+        874000107,
+        874000009,
+        874000039,
+        874000047,
+        874000117,
+        874000019,
+        874000042
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 51,
+            "fp": 77,
+            "tn": 17194,
+            "fn": 178,
+            "attempts": 17500,
+            "frauds": 229,
+            "legitimate": 17271,
+            "false_alarms_per_10000_legitimate": 44.583405708991954,
+            "alerts_per_10000": 73.14285714285714,
+            "recall": 0.22270742358078602,
+            "fpr": 0.004458340570899195
+          },
+          "rule": {
+            "tp": 27,
+            "fp": 99,
+            "tn": 17172,
+            "fn": 202,
+            "attempts": 17500,
+            "frauds": 229,
+            "legitimate": 17271,
+            "false_alarms_per_10000_legitimate": 57.32152162584679,
+            "alerts_per_10000": 72.0,
+            "recall": 0.11790393013100436,
+            "fpr": 0.005732152162584679
+          },
+          "paired_frauds": {
+            "both": 14,
+            "graph_only": 37,
+            "rule_only": 13,
+            "neither": 165
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 447,
+            "fn": 1,
+            "attempts": 448,
+            "frauds": 1,
+            "legitimate": 447,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 447,
+            "fn": 1,
+            "attempts": 448,
+            "frauds": 1,
+            "legitimate": 447,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 1
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 5,
+            "fp": 5,
+            "tn": 1723,
+            "fn": 20,
+            "attempts": 1753,
+            "frauds": 25,
+            "legitimate": 1728,
+            "false_alarms_per_10000_legitimate": 28.935185185185187,
+            "alerts_per_10000": 57.04506560182544,
+            "recall": 0.2,
+            "fpr": 0.0028935185185185184
+          },
+          "rule": {
+            "tp": 3,
+            "fp": 8,
+            "tn": 1720,
+            "fn": 22,
+            "attempts": 1753,
+            "frauds": 25,
+            "legitimate": 1728,
+            "false_alarms_per_10000_legitimate": 46.2962962962963,
+            "alerts_per_10000": 62.749572162007986,
+            "recall": 0.12,
+            "fpr": 0.004629629629629629
+          },
+          "paired_frauds": {
+            "both": 1,
+            "graph_only": 4,
+            "rule_only": 2,
+            "neither": 18
+          }
+        }
+      }
+    },
+    {
+      "seed": 1804,
+      "fixture_sha256": "0b8ba5c08ed4ccb94666e41d7c4b2d8473e1ce23de23fe21cc08a6e28aa0c67f",
+      "high_volume_merchants": [
+        875000074,
+        875000061,
+        875000000,
+        875000058,
+        875000007,
+        875000057,
+        875000048,
+        875000077,
+        875000005,
+        875000030,
+        875000043,
+        875000071
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 54,
+            "fp": 70,
+            "tn": 17228,
+            "fn": 148,
+            "attempts": 17500,
+            "frauds": 202,
+            "legitimate": 17298,
+            "false_alarms_per_10000_legitimate": 40.467106023817784,
+            "alerts_per_10000": 70.85714285714286,
+            "recall": 0.26732673267326734,
+            "fpr": 0.004046710602381778
+          },
+          "rule": {
+            "tp": 35,
+            "fp": 92,
+            "tn": 17206,
+            "fn": 167,
+            "attempts": 17500,
+            "frauds": 202,
+            "legitimate": 17298,
+            "false_alarms_per_10000_legitimate": 53.185339345589085,
+            "alerts_per_10000": 72.57142857142857,
+            "recall": 0.17326732673267325,
+            "fpr": 0.005318533934558909
+          },
+          "paired_frauds": {
+            "both": 20,
+            "graph_only": 34,
+            "rule_only": 15,
+            "neither": 133
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 468,
+            "fn": 4,
+            "attempts": 472,
+            "frauds": 4,
+            "legitimate": 468,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 468,
+            "fn": 4,
+            "attempts": 472,
+            "frauds": 4,
+            "legitimate": 468,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 4
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 8,
+            "fp": 7,
+            "tn": 1733,
+            "fn": 20,
+            "attempts": 1768,
+            "frauds": 28,
+            "legitimate": 1740,
+            "false_alarms_per_10000_legitimate": 40.229885057471265,
+            "alerts_per_10000": 84.84162895927602,
+            "recall": 0.2857142857142857,
+            "fpr": 0.004022988505747126
+          },
+          "rule": {
+            "tp": 6,
+            "fp": 8,
+            "tn": 1732,
+            "fn": 22,
+            "attempts": 1768,
+            "frauds": 28,
+            "legitimate": 1740,
+            "false_alarms_per_10000_legitimate": 45.97701149425287,
+            "alerts_per_10000": 79.18552036199095,
+            "recall": 0.21428571428571427,
+            "fpr": 0.004597701149425287
+          },
+          "paired_frauds": {
+            "both": 3,
+            "graph_only": 5,
+            "rule_only": 3,
+            "neither": 17
+          }
+        }
+      }
+    },
+    {
+      "seed": 1805,
+      "fixture_sha256": "45bb22b9075d2f87b9b1ae0c2b5bb572781852ee47434eed1b1cc8ded13170b8",
+      "high_volume_merchants": [
+        876000037,
+        876000101,
+        876000081,
+        876000021,
+        876000059,
+        876000076,
+        876000104,
+        876000111,
+        876000061,
+        876000028,
+        876000092,
+        876000010
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 36,
+            "fp": 68,
+            "tn": 17242,
+            "fn": 154,
+            "attempts": 17500,
+            "frauds": 190,
+            "legitimate": 17310,
+            "false_alarms_per_10000_legitimate": 39.28365106874639,
+            "alerts_per_10000": 59.42857142857143,
+            "recall": 0.18947368421052632,
+            "fpr": 0.003928365106874639
+          },
+          "rule": {
+            "tp": 19,
+            "fp": 80,
+            "tn": 17230,
+            "fn": 171,
+            "attempts": 17500,
+            "frauds": 190,
+            "legitimate": 17310,
+            "false_alarms_per_10000_legitimate": 46.21606008087811,
+            "alerts_per_10000": 56.57142857142857,
+            "recall": 0.1,
+            "fpr": 0.00462160600808781
+          },
+          "paired_frauds": {
+            "both": 11,
+            "graph_only": 25,
+            "rule_only": 8,
+            "neither": 146
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 446,
+            "fn": 0,
+            "attempts": 446,
+            "frauds": 0,
+            "legitimate": 446,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": null,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 446,
+            "fn": 0,
+            "attempts": 446,
+            "frauds": 0,
+            "legitimate": 446,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": null,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 0
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 3,
+            "fp": 4,
+            "tn": 1720,
+            "fn": 8,
+            "attempts": 1735,
+            "frauds": 11,
+            "legitimate": 1724,
+            "false_alarms_per_10000_legitimate": 23.201856148491878,
+            "alerts_per_10000": 40.345821325648416,
+            "recall": 0.2727272727272727,
+            "fpr": 0.002320185614849188
+          },
+          "rule": {
+            "tp": 1,
+            "fp": 8,
+            "tn": 1716,
+            "fn": 10,
+            "attempts": 1735,
+            "frauds": 11,
+            "legitimate": 1724,
+            "false_alarms_per_10000_legitimate": 46.403712296983755,
+            "alerts_per_10000": 51.873198847262245,
+            "recall": 0.09090909090909091,
+            "fpr": 0.004640371229698376
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 3,
+            "rule_only": 1,
+            "neither": 7
+          }
+        }
+      }
+    },
+    {
+      "seed": 1806,
+      "fixture_sha256": "d3f946278ecaa47875e536cd9888f58c1ce3d9214af5ca89b9c22a3c39ac604e",
+      "high_volume_merchants": [
+        877000031,
+        877000088,
+        877000066,
+        877000111,
+        877000085,
+        877000093,
+        877000116,
+        877000044,
+        877000087,
+        877000020,
+        877000058,
+        877000021
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 59,
+            "fp": 72,
+            "tn": 17219,
+            "fn": 150,
+            "attempts": 17500,
+            "frauds": 209,
+            "legitimate": 17291,
+            "false_alarms_per_10000_legitimate": 41.64015962061188,
+            "alerts_per_10000": 74.85714285714286,
+            "recall": 0.2822966507177033,
+            "fpr": 0.004164015962061188
+          },
+          "rule": {
+            "tp": 36,
+            "fp": 99,
+            "tn": 17192,
+            "fn": 173,
+            "attempts": 17500,
+            "frauds": 209,
+            "legitimate": 17291,
+            "false_alarms_per_10000_legitimate": 57.25521947834133,
+            "alerts_per_10000": 77.14285714285714,
+            "recall": 0.1722488038277512,
+            "fpr": 0.005725521947834133
+          },
+          "paired_frauds": {
+            "both": 19,
+            "graph_only": 40,
+            "rule_only": 17,
+            "neither": 133
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 455,
+            "fn": 0,
+            "attempts": 455,
+            "frauds": 0,
+            "legitimate": 455,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": null,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 455,
+            "fn": 0,
+            "attempts": 455,
+            "frauds": 0,
+            "legitimate": 455,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": null,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 0
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 5,
+            "fp": 13,
+            "tn": 1818,
+            "fn": 17,
+            "attempts": 1853,
+            "frauds": 22,
+            "legitimate": 1831,
+            "false_alarms_per_10000_legitimate": 70.999453850355,
+            "alerts_per_10000": 97.13977334052888,
+            "recall": 0.22727272727272727,
+            "fpr": 0.0070999453850355
+          },
+          "rule": {
+            "tp": 5,
+            "fp": 9,
+            "tn": 1822,
+            "fn": 17,
+            "attempts": 1853,
+            "frauds": 22,
+            "legitimate": 1831,
+            "false_alarms_per_10000_legitimate": 49.15346805024577,
+            "alerts_per_10000": 75.55315704263357,
+            "recall": 0.22727272727272727,
+            "fpr": 0.004915346805024577
+          },
+          "paired_frauds": {
+            "both": 2,
+            "graph_only": 3,
+            "rule_only": 3,
+            "neither": 14
+          }
+        }
+      }
+    },
+    {
+      "seed": 1807,
+      "fixture_sha256": "f29f36dd28d4bf844fa3afdcc1868f53baa516842fa47f84129047fe877a9b2a",
+      "high_volume_merchants": [
+        878000064,
+        878000003,
+        878000019,
+        878000084,
+        878000116,
+        878000093,
+        878000017,
+        878000022,
+        878000088,
+        878000024,
+        878000014,
+        878000097
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 31,
+            "fp": 74,
+            "tn": 17252,
+            "fn": 143,
+            "attempts": 17500,
+            "frauds": 174,
+            "legitimate": 17326,
+            "false_alarms_per_10000_legitimate": 42.71037746739005,
+            "alerts_per_10000": 60.0,
+            "recall": 0.1781609195402299,
+            "fpr": 0.004271037746739005
+          },
+          "rule": {
+            "tp": 19,
+            "fp": 73,
+            "tn": 17253,
+            "fn": 155,
+            "attempts": 17500,
+            "frauds": 174,
+            "legitimate": 17326,
+            "false_alarms_per_10000_legitimate": 42.13321020431721,
+            "alerts_per_10000": 52.57142857142857,
+            "recall": 0.10919540229885058,
+            "fpr": 0.004213321020431721
+          },
+          "paired_frauds": {
+            "both": 10,
+            "graph_only": 21,
+            "rule_only": 9,
+            "neither": 134
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 472,
+            "fn": 2,
+            "attempts": 474,
+            "frauds": 2,
+            "legitimate": 472,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 472,
+            "fn": 2,
+            "attempts": 474,
+            "frauds": 2,
+            "legitimate": 472,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 2
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 2,
+            "fp": 11,
+            "tn": 1699,
+            "fn": 8,
+            "attempts": 1720,
+            "frauds": 10,
+            "legitimate": 1710,
+            "false_alarms_per_10000_legitimate": 64.32748538011695,
+            "alerts_per_10000": 75.5813953488372,
+            "recall": 0.2,
+            "fpr": 0.006432748538011696
+          },
+          "rule": {
+            "tp": 1,
+            "fp": 10,
+            "tn": 1700,
+            "fn": 9,
+            "attempts": 1720,
+            "frauds": 10,
+            "legitimate": 1710,
+            "false_alarms_per_10000_legitimate": 58.47953216374269,
+            "alerts_per_10000": 63.95348837209303,
+            "recall": 0.1,
+            "fpr": 0.005847953216374269
+          },
+          "paired_frauds": {
+            "both": 1,
+            "graph_only": 1,
+            "rule_only": 0,
+            "neither": 8
+          }
+        }
+      }
+    },
+    {
+      "seed": 1808,
+      "fixture_sha256": "b1066bb9b045edb670f098f0e9c6e7d4a5fb28ae755bf5b99783e0907411e25d",
+      "high_volume_merchants": [
+        879000069,
+        879000111,
+        879000083,
+        879000110,
+        879000041,
+        879000103,
+        879000080,
+        879000097,
+        879000019,
+        879000068,
+        879000007,
+        879000010
+      ],
+      "groups": {
+        "overall": {
+          "graph": {
+            "tp": 39,
+            "fp": 85,
+            "tn": 17224,
+            "fn": 152,
+            "attempts": 17500,
+            "frauds": 191,
+            "legitimate": 17309,
+            "false_alarms_per_10000_legitimate": 49.10740077416373,
+            "alerts_per_10000": 70.85714285714286,
+            "recall": 0.20418848167539266,
+            "fpr": 0.004910740077416373
+          },
+          "rule": {
+            "tp": 25,
+            "fp": 97,
+            "tn": 17212,
+            "fn": 166,
+            "attempts": 17500,
+            "frauds": 191,
+            "legitimate": 17309,
+            "false_alarms_per_10000_legitimate": 56.04021029522214,
+            "alerts_per_10000": 69.71428571428571,
+            "recall": 0.13089005235602094,
+            "fpr": 0.0056040210295222135
+          },
+          "paired_frauds": {
+            "both": 10,
+            "graph_only": 29,
+            "rule_only": 15,
+            "neither": 137
+          }
+        },
+        "cold": {
+          "graph": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 461,
+            "fn": 2,
+            "attempts": 463,
+            "frauds": 2,
+            "legitimate": 461,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 0,
+            "tn": 461,
+            "fn": 2,
+            "attempts": 463,
+            "frauds": 2,
+            "legitimate": 461,
+            "false_alarms_per_10000_legitimate": 0.0,
+            "alerts_per_10000": 0.0,
+            "recall": 0.0,
+            "fpr": 0.0
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 0,
+            "rule_only": 0,
+            "neither": 2
+          }
+        },
+        "high_volume": {
+          "graph": {
+            "tp": 4,
+            "fp": 9,
+            "tn": 1746,
+            "fn": 14,
+            "attempts": 1773,
+            "frauds": 18,
+            "legitimate": 1755,
+            "false_alarms_per_10000_legitimate": 51.282051282051285,
+            "alerts_per_10000": 73.32205301748449,
+            "recall": 0.2222222222222222,
+            "fpr": 0.005128205128205128
+          },
+          "rule": {
+            "tp": 0,
+            "fp": 13,
+            "tn": 1742,
+            "fn": 18,
+            "attempts": 1773,
+            "frauds": 18,
+            "legitimate": 1755,
+            "false_alarms_per_10000_legitimate": 74.07407407407408,
+            "alerts_per_10000": 73.32205301748449,
+            "recall": 0.0,
+            "fpr": 0.007407407407407408
+          },
+          "paired_frauds": {
+            "both": 0,
+            "graph_only": 4,
+            "rule_only": 0,
+            "neither": 14
+          }
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "overall": {
+      "graph": {
+        "tp": 373,
+        "fp": 628,
+        "tn": 137734,
+        "fn": 1265,
+        "attempts": 140000,
+        "frauds": 1638,
+        "legitimate": 138362,
+        "false_alarms_per_10000_legitimate": 45.388184617163674,
+        "alerts_per_10000": 71.5,
+        "recall": 0.2277167277167277,
+        "fpr": 0.004538818461716367
+      },
+      "rule": {
+        "tp": 228,
+        "fp": 718,
+        "tn": 137644,
+        "fn": 1410,
+        "attempts": 140000,
+        "frauds": 1638,
+        "legitimate": 138362,
+        "false_alarms_per_10000_legitimate": 51.89286075656611,
+        "alerts_per_10000": 67.57142857142857,
+        "recall": 0.1391941391941392,
+        "fpr": 0.005189286075656611
+      },
+      "paired_frauds": {
+        "both": 123,
+        "graph_only": 250,
+        "rule_only": 105,
+        "neither": 1160
+      },
+      "recall_delta": 0.08852258852258853,
+      "recall_delta_95": [
+        0.07301980198019802,
+        0.10187836069486148
+      ],
+      "undefined_bootstraps": 0,
+      "seeds_with_fraud": 8,
+      "sparse": false
+    },
+    "high_volume": {
+      "graph": {
+        "tp": 35,
+        "fp": 69,
+        "tn": 13801,
+        "fn": 124,
+        "attempts": 14029,
+        "frauds": 159,
+        "legitimate": 13870,
+        "false_alarms_per_10000_legitimate": 49.74765681326604,
+        "alerts_per_10000": 74.1321548221541,
+        "recall": 0.22012578616352202,
+        "fpr": 0.004974765681326604
+      },
+      "rule": {
+        "tp": 22,
+        "fp": 77,
+        "tn": 13793,
+        "fn": 137,
+        "attempts": 14029,
+        "frauds": 159,
+        "legitimate": 13870,
+        "false_alarms_per_10000_legitimate": 55.5155010814708,
+        "alerts_per_10000": 70.56810891724285,
+        "recall": 0.13836477987421383,
+        "fpr": 0.00555155010814708
+      },
+      "paired_frauds": {
+        "both": 9,
+        "graph_only": 26,
+        "rule_only": 13,
+        "neither": 111
+      },
+      "recall_delta": 0.08176100628930817,
+      "recall_delta_95": [
+        0.03723404255319149,
+        0.1366611862136158
+      ],
+      "undefined_bootstraps": 0,
+      "seeds_with_fraud": 8,
+      "sparse": false
+    },
+    "cold": {
+      "graph": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3656,
+        "fn": 11,
+        "attempts": 3667,
+        "frauds": 11,
+        "legitimate": 3656,
+        "false_alarms_per_10000_legitimate": 0.0,
+        "alerts_per_10000": 0.0,
+        "recall": 0.0,
+        "fpr": 0.0
+      },
+      "rule": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 3656,
+        "fn": 11,
+        "attempts": 3667,
+        "frauds": 11,
+        "legitimate": 3656,
+        "false_alarms_per_10000_legitimate": 0.0,
+        "alerts_per_10000": 0.0,
+        "recall": 0.0,
+        "fpr": 0.0
+      },
+      "paired_frauds": {
+        "both": 0,
+        "graph_only": 0,
+        "rule_only": 0,
+        "neither": 11
+      },
+      "recall_delta": 0.0,
+      "recall_delta_95": [
+        0.0,
+        0.0
+      ],
+      "undefined_bootstraps": 1,
+      "seeds_with_fraud": 5,
+      "sparse": true
+    }
+  },
+  "failed_seeds": {
+    "graph": [
+      1801
+    ],
+    "rule": [
+      1801,
+      1803,
+      1804,
+      1806,
+      1808
+    ]
+  },
+  "decision": {
+    "graph": "hold",
+    "rule": "hold"
+  },
+  "model_release": "hold"
+}

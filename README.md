@@ -335,3 +335,25 @@ Run `python deadline_drill.py` to start two disposable loopback TCP receivers an
 In both [local trials](artifacts/receiver-deadline.json), all 16 healthy-desk corrections committed while its peer was still waiting. At the 400 ms deadline the sender disconnected. The stalled desk had persisted zero receipts in the pre-commit arm and one in the post-commit arm. Each retry restored the full 32 ordered receipts across both desks. The latter arm verified that the receiver could commit successfully even though the sender saw a timeout.
 
 The trial uses trusted loopback endpoints, a single queue owner, in-order local SQLite writes and a fixed receipt set. The observed stall is receiver-side elapsed time from reading a request to observing disconnection. It excludes queue waiting and covers one observation per arm. Scheduler delays can extend observed wall time. A poll returns once both desk batches finish. This experiment measures notification delivery. The existing model release decision remains on hold.
+
+### Do frozen graph and velocity thresholds meet the same merchant-cohort limits?
+
+Run `python merchant_threshold_study.py` with the pinned CPU dependencies and compare
+`build/merchant-threshold-study.json` with the [published scorecard](artifacts/merchant-threshold-study.json).
+The [prospective protocol](https://github.com/Karan240997/transaction-risk-lab/issues/1#issuecomment-7880813385)
+fixed eight fresh, disjoint populations, the estimator training recipe, both thresholds, label cutoff,
+segments, uncertainty calculation and operating gates before evaluation.
+
+| Mature synthetic cohort | Attempts | Frauds | Graph caught / false alarms | Velocity caught / false alarms | Paired recall gain (95% cohort-bootstrap interval) |
+| --- | ---: | ---: | ---: | ---: | --- |
+| All | 140,000 | 1,638 | 373 / 628 | 228 / 718 | +8.85 percentage points (7.30 to 10.19) |
+| Top 12 prior-volume merchants per seed | 14,029 | 159 | 35 / 69 | 22 / 77 | +8.18 points (3.72 to 13.67) |
+| Cold accounts | 3,667 | 11 | 0 / 0 | 0 / 0 | Sparse: 11 positives across five seeds |
+
+The graph policy caught 250 frauds missed by velocity and missed 105 caught by velocity.
+It sent 71.50 alerts per 10,000 attempts with a 0.454% pooled false-positive rate. Velocity sent
+67.57 alerts per 10,000 with a 0.519% false-positive rate. The graph policy breached at least
+one operating gate on one seed and velocity on five. Both remain on hold under the requirement
+to pass every cohort. The segments may overlap. Merchant ranks use only historical rows visible
+before the evaluation window. Merchant IDs in this generator are sampled uniformly, so a top-volume
+rank here measures realized historical traffic. The intervals resample eight synthetic populations.
