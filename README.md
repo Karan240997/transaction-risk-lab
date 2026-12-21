@@ -357,3 +357,29 @@ one operating gate on one seed and velocity on five. Both remain on hold under t
 to pass every cohort. The segments may overlap. Merchant ranks use only historical rows visible
 before the evaluation window. Merchant IDs in this generator are sampled uniformly, so a top-volume
 rank here measures realized historical traffic. The intervals resample eight synthetic populations.
+
+### Can a shared review desk keep up when one merchant's traffic arrives early?
+
+Run `python merchant_capacity_study.py` in the pinned CPU environment. Compare
+`build/merchant-capacity-study.json` with the [published scorecard](artifacts/merchant-capacity-study.json).
+The [prospective protocol](docs/MERCHANT-CAPACITY-PROTOCOL.md) locked four fresh seeds and both
+thresholds before outcome analysis. Each traffic arm contains the same 70,000 attempts and
+797 mature frauds. In the stress arm, 34,849 attempts belong to one merchant per cohort
+and arrive during the first hour of their respective day. Scoring uses the shifted
+point-in-time history. Each policy gets one shared FIFO review slot per six-hour interval.
+
+| Traffic | Threshold | Raw alerts | Reviewed fraud / false alerts | Dropped fraud / false alerts | Reviewed frauds / all frauds |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Ordinary | Graph | 472 | 69 / 125 | 106 / 172 | 69 / 797 |
+| Ordinary | Velocity | 410 | 50 / 195 | 44 / 121 | 50 / 797 |
+| Concentrated | Graph | 602 | 54 / 111 | 132 / 305 | 54 / 797 |
+| Concentrated | Velocity | 787 | 25 / 178 | 74 / 510 | 25 / 797 |
+
+Under concentration the graph policy flagged 186 frauds; the desk had capacity to review
+54 of them. Its raw false-positive rate was 0.601% and demand was 86.0 alerts per 10,000.
+Velocity reached 0.994% and 112.43 alerts per 10,000. Each policy breached at least one
+raw operating limit in all four concentrated cohorts. The model stays on hold.
+The ledger includes each merchant's attempts, demand, reviewed and dropped outcomes,
+yield and effective recall; the column names are in `merchant_columns`. Slots expire
+at bucket end. The paired stress combines merchant reassignment and clock compression,
+holds outcomes fixed, and models one synthetic service discipline.
