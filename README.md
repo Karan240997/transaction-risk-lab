@@ -412,3 +412,31 @@ deadline. The scorecard records each merchant's served counts, queue and served
 wait totals in simulated seconds, and per-cohort raw false-positive rates and
 review demand. Both thresholds breached an operating limit in all four concentrated
 cohorts. The model remains on hold. Capacity and patience are fixed assumptions.
+
+### What changes if one staffed review moves to the merchant peak?
+
+The [study protocol](docs/PEAK-SLOT-PROTOCOL.md) fixed both service clocks before
+measurement. Both use four slots a day, the same scores, and the same four-hour
+expiry. One moves the 06:00 UTC slot to 01:00 UTC, the end of the generator's
+known merchant burst. At each slot the scheduler takes the highest-scoring
+eligible alert. Run `python peak_slot_study.py` and compare
+`build/peak-slot-study.json` with the [published scorecard](artifacts/peak-slot-study.json).
+
+Four paired synthetic cohorts contained 70,000 attempts and 811 mature frauds
+in each traffic arm. Each table entry sums four independent queues with 560
+staffed slots in total. False reviews are legitimate transactions sent to review.
+
+| Traffic | Score | Even clock, fraud / false reviews | Peak clock, fraud / false reviews |
+| --- | --- | ---: | ---: |
+| Ordinary | Graph | 55 / 97 | 59 / 92 |
+| Concentrated | Graph | 21 / 37 | 55 / 112 |
+| Ordinary | Velocity | 42 / 148 | 41 / 131 |
+| Concentrated | Velocity | 14 / 49 | 35 / 152 |
+
+For concentrated graph alerts, 37 frauds were reviewed only on the peak clock
+and three only on the even clock. Outside the dominant merchant, frauds reviewed
+rose from 21 to 22. Under velocity scoring that count fell from 14 to nine.
+The graph threshold breached a raw operating limit in three of four concentrated
+cohorts, and velocity did so in all four. The model stays on hold. The peak time
+is known by construction. These simulated queues measure review allocation
+under fixed patience and staffing, without measuring fraud losses or analyst speed.

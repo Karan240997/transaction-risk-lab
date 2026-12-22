@@ -1,0 +1,7 @@
+# Fixed review budget at the merchant peak
+
+Prespecify synthetic cohort seeds 1831–1834; use seed 904 for training, existing namespace offsets, 500-day shift, 17,500 attempts per cohort in [665,700) and labels mature by day 735. Pair the existing ordinary and concentrated-merchant arms with identical IDs and eventual labels. Retain the published graph and velocity thresholds. No changes after examining outcomes.
+
+For each score and traffic arm compare two clocks. Even service runs at 06:00, 12:00, 18:00 and 24:00 UTC each day. The peak clock moves only the 06:00 slot to 01:00, the known end of the concentrated traffic generator's burst. Four staffed slots per day, 140 per cohort and schedule. Each service selects the highest score among previously arrived, still pending alerts, using event time then ID for ties. An arrival exactly at service waits for the next slot. Age exactly four hours is eligible. Every unserved alert expires at age four hours, including after the last staffed slot. Pending competitors may persist until expiry; unused service does not accrue. All labels are hidden during scheduling.
+
+Report staffed and used slots, reviewed and expired fraud/legitimate counts, review wait seconds by merchant, served recall and per-cohort raw operating gates (0.50% FPR and 75 alerts/10,000). Compare paired gains and losses and call out effects outside the dominant merchant. Preserve historical model hold. Simulated UTC service and fixed patience do not measure reviewer productivity or fraud losses.

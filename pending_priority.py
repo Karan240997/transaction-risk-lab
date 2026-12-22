@@ -64,11 +64,10 @@ def compare(rows, scores, cut, labels):
                                                      for m,c in sorted(ledger.items())])
 
 
-def evaluate(seed, model):
+def scored_arms(seed, model):
     offset = (seed - 929) * WIDTH
     original, truth, digest = isolated_fixture(seed, 500, entity_offset=offset)
     verify_namespace(original, seed, offset)
-    arms = {}
     reference = None
     for arm in ("ordinary", "concentrated"):
         auth, outcomes = (original, truth) if arm == "ordinary" else concentrate(original, truth, offset)
@@ -79,8 +78,13 @@ def evaluate(seed, model):
             raise ValueError("Unequal paired cohort")
         reference = labels
         x = np.asarray([vectors[r.id] for r in rows], dtype=np.float32)
-        arms[arm] = dict(graph=compare(rows, np.asarray(model(x), dtype=float), CUT, labels),
-                         velocity=compare(rows, velocity(x), RULE, labels))
+        yield arm, digest, rows, labels, np.asarray(model(x), dtype=float), velocity(x)
+
+
+def evaluate(seed, model):
+    arms = {}
+    for arm, digest, rows, labels, graph, rule in scored_arms(seed, model):
+        arms[arm] = dict(graph=compare(rows, graph, CUT, labels), velocity=compare(rows, rule, RULE, labels))
     return dict(seed=seed, fixture_sha256=digest, arms=arms)
 
 
