@@ -383,3 +383,32 @@ The ledger includes each merchant's attempts, demand, reviewed and dropped outco
 yield and effective recall; the column names are in `merchant_columns`. Slots expire
 at bucket end. The paired stress combines merchant reassignment and clock compression,
 holds outcomes fixed, and models one synthetic service discipline.
+
+### Does score priority improve review at the same capacity?
+
+Run `python pending_priority.py` and compare `build/pending-priority.json` with
+the [published scorecard](artifacts/pending-priority.json). The
+[protocol](docs/PENDING-PRIORITY-PROTOCOL.md) fixed four fresh synthetic seeds,
+the earlier graph and velocity thresholds, and one review per six-hour bucket.
+Both schedulers choose at bucket close. Alerts more than four hours old expire.
+FIFO chooses the earliest eligible alert; priority chooses the highest eligible
+score with chronological tie-breaking. Labels are used only for evaluation.
+
+Each traffic arm contains the same 70,000 attempts and 839 mature frauds.
+Counts below sum four separate cohort queues.
+
+| Traffic | Score | Occupied slots per scheduler | FIFO fraud / false | Priority fraud / false | Frauds expired |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Ordinary | Graph | 151 | 59 / 92 | 62 / 89 | 47 |
+| Concentrated | Graph | 62 | 25 / 37 | 24 / 38 | 149 |
+| Ordinary | Velocity | 195 | 43 / 152 | 46 / 149 | 36 |
+| Concentrated | Velocity | 74 | 22 / 52 | 25 / 49 | 95 |
+
+Under ordinary graph scoring, 24 frauds were reviewed only by score priority
+and 21 only by FIFO. Under concentration those counts fell to two and three.
+The concentrated arm moves traffic into the first hour of the day. At the first
+six-hour service boundary those requests have already exceeded their four-hour
+deadline. The scorecard records each merchant's served counts, queue and served
+wait totals in simulated seconds, and per-cohort raw false-positive rates and
+review demand. Both thresholds breached an operating limit in all four concentrated
+cohorts. The model remains on hold. Capacity and patience are fixed assumptions.
