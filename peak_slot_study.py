@@ -28,7 +28,7 @@ def serve(alerts, slots):
     return served
 
 
-def compare(rows, scores, cut, labels, dominant):
+def compare(rows, scores, cut, labels, dominant, *, clocks=None):
     alerts = [(row, score) for row, score in zip(rows, scores, strict=True) if score >= cut]
     eligible_fraud = sum(labels[r.id] for r, _ in alerts)
     fraud = sum(labels.values())
@@ -36,8 +36,12 @@ def compare(rows, scores, cut, labels, dominant):
                   raw_fpr=(len(alerts)-eligible_fraud)/(len(rows)-fraud),
                   alerts_per_10000=len(alerts)*10000/len(rows))
     winners = {}
-    for name, hour in (("even", 6), ("peak", 1)):
-        slots = [day*DAY + h*3600 for day in range(START, STOP) for h in (hour, 12, 18, 24)]
+    days = range(START, STOP)
+    if clocks is None:
+        clocks = {"even": [6] * len(days), "peak": [1] * len(days)}
+    for name, hours in clocks.items():
+        slots = [day*DAY + h*3600 for day, hour in zip(days, hours, strict=True)
+                 for h in (hour, 12, 18, 24)]
         served = serve(alerts, slots)
         winners[name] = set(served)
         merchants = {r.merchant: Counter() for r in rows}
@@ -54,7 +58,8 @@ def compare(rows, scores, cut, labels, dominant):
                             outside_dominant_tp=total["served_tp"]-merchants.get(dominant, {}).get("served_tp", 0),
                             merchants=[[m, *(c[k] for k in COLUMNS)] for m,c in sorted(merchants.items())])
     result["discordant"] = {}
-    for a,b in (("even","peak"),("peak","even")):
+    first, second = clocks
+    for a,b in ((first, second), (second, first)):
         only = winners[a] - winners[b]
         tp = sum(labels[key] for key in only)
         result["discordant"][a] = dict(tp=tp, fp=len(only)-tp)

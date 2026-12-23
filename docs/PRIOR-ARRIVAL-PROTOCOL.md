@@ -1,0 +1,7 @@
+# Prior-arrival review clock
+
+Freeze this protocol before replay. Use development seed 904 and four fresh 500-attempt-per-day synthetic cohorts (1841–1844), the existing mature-label horizon and the frozen graph and velocity thresholds. Apply the existing concentrated merchant fixture, then move its first-hour burst eight hours later starting on evaluation day 10, 14, 18 or 22 respectively. Preserve identity, within-day order inside the burst and availability delays. Recompute point-in-time features after the shift.
+
+At each evaluation midnight, inspect only authorizations from the preceding three full UTC event days whose availability timestamp is strictly before midnight. Count all merchants' arrivals by event hour. Select the end of the busiest hour among 00:00–11:00 UTC (hours 0 through 10), breaking ties toward the earliest, and use 06:00 when the window is empty. The other three slots stay at 12:00, 18:00 and 24:00. Compare against fixed 06:00 at the same capacity with score-priority service and a four-hour expiry. The scheduler cannot inspect outcomes, scores or future events when choosing the movable slot.
+
+Record the daily choices, fixed/adaptive fraud and legitimate review counts, outcomes outside the concentrated merchant, and raw operating-limit breaches. Report each cohort and pool counts. Verify strictly prior availability, off-window exclusion and ties independently. The historical model stays on hold. This synthetic schedule tests adaptation to one sustained shift, without estimating loss prevention or operator productivity.
