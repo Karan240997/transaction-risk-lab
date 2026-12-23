@@ -440,3 +440,25 @@ The graph threshold breached a raw operating limit in three of four concentrated
 cohorts, and velocity did so in all four. The model stays on hold. The peak time
 is known by construction. These simulated queues measure review allocation
 under fixed patience and staffing, without measuring fraud losses or analyst speed.
+
+### Can staffing follow a changed merchant peak using only past arrivals?
+
+Run `python prior_arrival_clock.py`. The [frozen protocol](docs/PRIOR-ARRIVAL-PROTOCOL.md)
+selects one movable slot from the prior three days of available authorizations.
+Three other slots and the graph and velocity thresholds stay fixed. Four fresh
+synthetic cohorts contained 70,000 attempts and 783 mature frauds in total.
+After an eight-hour shift, each adaptive clock moved from 01:00 to 09:00 UTC
+after two complete days at the new peak.
+
+| Policy and schedule | Staffed slots | Frauds reviewed | Legitimate reviews | Frauds reviewed outside dominant merchant |
+| --- | ---: | ---: | ---: | ---: |
+| Graph, fixed | 560 | 36 | 67 | 15 |
+| Graph, adaptive | 560 | 58 | 106 | 14 |
+| Velocity, fixed | 560 | 14 | 106 | 7 |
+| Velocity, adaptive | 560 | 26 | 205 | 8 |
+
+Graph remained inside both raw operating limits on these four cohorts.
+Velocity breached a limit on each. Earlier cohorts and the drop in graph
+coverage outside the dominant merchant support retaining the hold.
+This study measures review allocation under a sustained synthetic shift.
+[Daily clocks, fixture hashes and complete scorecard](artifacts/prior-arrival-clock.json)
