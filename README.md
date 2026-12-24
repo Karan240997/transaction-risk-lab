@@ -462,3 +462,29 @@ Velocity breached a limit on each. Earlier cohorts and the drop in graph
 coverage outside the dominant merchant support retaining the hold.
 This study measures review allocation under a sustained synthetic shift.
 [Daily clocks, fixture hashes and complete scorecard](artifacts/prior-arrival-clock.json)
+
+### What does a movable slot reserved for other merchants buy?
+
+Run `python merchant_coverage.py` and compare `build/merchant-coverage.json`
+with the [scorecard](artifacts/merchant-coverage.json). The
+[protocol](docs/MERCHANT-COVERAGE-PROTOCOL.md) fixed four unseen synthetic
+cohorts and two week-long displacements of the main merchant's burst.
+Both schedules select the same four service times daily. At the movable slot,
+coverage prefers a visible alert outside that merchant when available.
+
+Across 70,000 attempts with 833 mature fraud outcomes, each policy had 560
+staffed slots. Counts below show frauds reviewed / legitimate reviews.
+
+| Score and allocation | Dominant merchant | Other merchants | Total |
+| --- | ---: | ---: | ---: |
+| Graph, standard priority | 22 / 63 | 20 / 31 | 42 / 94 |
+| Graph, coverage preference | 20 / 60 | 20 / 36 | 40 / 96 |
+| Velocity, standard priority | 20 / 129 | 9 / 35 | 29 / 164 |
+| Velocity, coverage preference | 20 / 114 | 11 / 48 | 31 / 162 |
+
+The graph preference overrode five slot decisions. It reviewed five more
+legitimate transactions outside the dominant merchant and found the same
+20 frauds there. Velocity gained two frauds there with 13 more legitimate
+reviews. Raw threshold limits were breached in one graph cohort and all four
+velocity cohorts. Retain the model hold. These results use a known synthetic
+dominant merchant, fixed staffing and delayed mature labels.
