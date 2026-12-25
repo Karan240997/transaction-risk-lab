@@ -27,17 +27,24 @@ def repeated_shift(rows, outcomes, dominant):
 
 
 def allocate(alerts, slots, dominant, prefer_outside):
+    preferences = ((time, dominant if movable and prefer_outside else None)
+                   for time, movable in slots)
+    return allocate_slots(alerts, preferences)
+
+
+def allocate_slots(alerts, preferences):
+    """A slot may prefer an eligible merchant other than its supplied ID."""
     served = set()
     overrides = 0
     # Static score ordering is shared by the ordinary and fallback paths.
     ranked = sorted(alerts, key=lambda a: (-a[1], a[0].ts, a[0].id))
-    for time, movable in slots:
+    for time, dominant in preferences:
         eligible = [r for r, _ in ranked if r.id not in served and 0 < time-r.ts <= TTL
                     and r.available < time]
         if not eligible:
             continue
         winner = eligible[0]
-        if prefer_outside and movable and winner.merchant == dominant:
+        if dominant is not None and winner.merchant == dominant:
             winner = next((r for r in eligible if r.merchant != dominant), winner)
             overrides += int(winner.merchant != dominant)
         served.add(winner.id)

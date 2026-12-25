@@ -488,3 +488,24 @@ legitimate transactions outside the dominant merchant and found the same
 reviews. Raw threshold limits were breached in one graph cohort and all four
 velocity cohorts. Retain the model hold. These results use a known synthetic
 dominant merchant, fixed staffing and delayed mature labels.
+
+### Can the review queue track a new dominant merchant?
+
+Run `python merchant_rotation.py` and compare `build/merchant-rotation.json`
+with the [published scorecard](artifacts/merchant-rotation.json). Four fresh
+synthetic cohorts covered 70,000 authorizations with 799 mature fraud labels.
+After swapping merchant identities, the three-day arrival estimator identified
+the new dominant merchant after two completed days in all four cohorts.
+Each allocation had 560 staffed slots across the entire holdout.
+
+| Post-rotation reviews | Fixed preference, fraud / legitimate | Inferred preference, fraud / legitimate |
+| --- | ---: | ---: |
+| Graph, outside current dominant merchant | 5 / 13 | 6 / 17 |
+| Graph, inside current dominant merchant | 20 / 47 | 20 / 42 |
+| Velocity, outside current dominant merchant | 5 / 20 | 5 / 30 |
+| Velocity, inside current dominant merchant | 14 / 68 | 8 / 64 |
+
+Raw graph alerts included 367 false alarms among 535 alerts. Three of four
+graph cohorts and all four velocity cohorts breached a raw operating limit.
+The release stays on hold. The [preregistered protocol](docs/MERCHANT-ROTATION-PROTOCOL.md)
+covers one abrupt identity swap with a fixed burst hour and a fixed review budget.
