@@ -509,3 +509,28 @@ Raw graph alerts included 367 false alarms among 535 alerts. Three of four
 graph cohorts and all four velocity cohorts breached a raw operating limit.
 The release stays on hold. The [preregistered protocol](docs/MERCHANT-ROTATION-PROTOCOL.md)
 covers one abrupt identity swap with a fixed burst hour and a fixed review budget.
+
+### Does requiring a minimum lead help identify near-tied merchants?
+
+Run `python merchant_lead.py` and compare `build/merchant-lead.json` with
+the [scorecard](artifacts/merchant-lead.json). Two synthetic merchants split
+burst traffic with fixed 52/48 generating probabilities. Their roles swap
+after 14 holdout days. The daily estimator uses only three completed days of
+visible arrivals. One version switches to the count leader immediately. The
+other requires a lead of ten arrivals. Both have 560 staffed slots across four
+fresh cohorts with 70,000 synthetic authorizations and 874 mature frauds.
+
+| Metric | Immediate | Ten-arrival lead |
+| --- | ---: | ---: |
+| Identity switches | 22 | 20 |
+| Switches to the wrong designated merchant | 9 | 8 |
+| Days with the wrong estimate out of 140 | 33 | 36 |
+| First correct post-rotation estimate, days by cohort | 1, 3, 2, 2 | 1, 3, 2, 3 |
+| Post-rotation graph fraud / legitimate reviews outside designated merchant | 22 / 42 | 22 / 40 |
+
+The lead prevented one incorrect switch, but total wrong days rose by three.
+Both frozen scoring policies breached a raw operating limit in every cohort.
+The graph model produced 640 raw alerts including 424 false alarms. Retain
+the release hold. The designated identity describes the generator's underlying
+share, which can differ from the busiest merchant observed on any one day.
+[Preregistered protocol](docs/MINIMUM-LEAD-PROTOCOL.md)

@@ -89,22 +89,27 @@ def cohort(seed, model):
                 velocity=evaluate(holdout, labels, velocity(x), RULE, slots, offset, second))
 
 
-def run():
-    dev, truth, digest = isolated_fixture(904, 0)
-    model = fit_frozen_model(dev, truth)
-    cohorts = [cohort(seed, model) for seed in range(1861, 1865)]
+def pool_reviews(cohorts, schedules):
     pooled = {}
     for policy in ("graph", "velocity"):
         records = [c[policy] for c in cohorts]
         totals = {k: sum(r[k] for r in records) for k in ("attempts", "frauds", "raw_alerts", "raw_fp")}
         totals["breached"] = [c["seed"] for c in cohorts if c[policy]["raw_fpr"] > .005
                               or c[policy]["alerts_per_10000"] > 75]
-        for name in ("priority", "fixed", "inferred"):
+        for name in schedules:
             totals[name] = {k: sum(r[name][k] for r in records) for k in ("staffed", "overrides")}
             for period in ("before", "after"):
                 totals[name][period] = {k: sum(r[name][period][k] for r in records)
                                         for k in records[0][name][period]}
         pooled[policy] = totals
+    return pooled
+
+
+def run():
+    dev, truth, digest = isolated_fixture(904, 0)
+    model = fit_frozen_model(dev, truth)
+    cohorts = [cohort(seed, model) for seed in range(1861, 1865)]
+    pooled = pool_reviews(cohorts, ("priority", "fixed", "inferred"))
     return dict(protocol=PLAN, development_sha256=digest, rotate_day=ROTATE, maturity_day=LABEL_AS_OF,
                 thresholds=dict(graph=CUT, velocity=RULE), cohorts=cohorts, pooled=pooled, release="hold")
 
