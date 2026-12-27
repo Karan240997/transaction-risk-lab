@@ -1,0 +1,5 @@
+# Abstaining from merchant preference near a tie
+
+Compare immediate top-count preference with abstaining when the top count minus the runner-up is below ten arrivals. No history yields no preference. For a sole observed merchant the runner-up count is zero. When abstaining, keep the movable slot and serve the ordinary priority queue. At each midnight use only the previous three completed days and arrivals already visible. Keep the other three daily slots preference-free.
+
+Use four fresh isolated seeds 1881–1884, 500 namespace offset parameter, the prior 52/48 burst fixture with the generating identities swapped after 14 holdout days, unchanged maturity cutoff, frozen model, velocity rule, capacity and expiry. Use numeric merchant ID for tie-breaking in the immediate control. Publish daily top two counts, preferences, abstention slots, fraud/legitimate reviews, missed mature fraud, and raw alerts and limit failures. Compare both arms on identical events. The scorecard is descriptive; queue reallocation alone cannot clear an exceeded raw operating gate.
