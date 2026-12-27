@@ -534,3 +534,31 @@ The graph model produced 640 raw alerts including 424 false alarms. Retain
 the release hold. The designated identity describes the generator's underlying
 share, which can differ from the busiest merchant observed on any one day.
 [Preregistered protocol](docs/MINIMUM-LEAD-PROTOCOL.md)
+
+### What happens when the review desk abstains near a merchant tie?
+
+At the movable daily slot the desk ordinarily prefers an eligible alert
+outside the busiest merchant. When the two highest visible counts over the
+prior three completed days differed by fewer than ten arrivals, the new arm
+served the highest-priority eligible alert regardless of merchant. It did
+this on 29 of 140 movable slots. Both arms offered 560 slots overall.
+
+| Frozen scorer and routing | Fraud reviewed | Legitimate reviewed | Mature fraud missed | Unused slots |
+| --- | ---: | ---: | ---: | ---: |
+| Graph, immediate preference | 35 | 119 | 815 | 406 |
+| Graph, abstain near a tie | 37 | 117 | 813 | 406 |
+| Velocity, immediate preference | 20 | 164 | 830 | 376 |
+| Velocity, abstain near a tie | 20 | 164 | 830 | 376 |
+
+Four fresh synthetic cohorts contained 70,000 authorizations and 850 mature
+frauds. Both frozen scorers exceeded a raw operating limit in all four. The
+graph cutoff generated 630 alerts including 441 false alarms, independent
+of how the queue was served. Retain the release hold. These counts describe
+one margin, one traffic split and a four-hour queue expiry.
+
+Run `python merchant_abstention.py` and
+`cmp build/merchant-abstention.json artifacts/merchant-abstention.json`.
+See the [protocol](docs/MERCHANT-ABSTENTION-PROTOCOL.md) and
+[daily counts and cohort outcomes](artifacts/merchant-abstention.json).
+The shared fixture uses a 500-day time offset and a distinct merchant
+namespace for each seed.

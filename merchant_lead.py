@@ -42,11 +42,19 @@ def choose(counts, incumbent, margin):
 
 
 def schedule(rows, first, second):
+    return make_schedule(rows, first, second, MARGINS, lead_estimates)
+
+
+def lead_estimates(counts, previous):
+    return {name: choose(counts, previous[name], margin) for name, margin in MARGINS.items()}, {}
+
+
+def make_schedule(rows, first, second, policies, estimate):
     by_day = defaultdict(list)
     for row in rows:
         by_day[row.ts // DAY].append(row)
-    slots = {name: [] for name in MARGINS}
-    estimates = dict.fromkeys(MARGINS)
+    slots = {name: [] for name in policies}
+    estimates = dict.fromkeys(policies)
     days = []
     for day in range(START, STOP):
         midnight = day * DAY
@@ -54,13 +62,13 @@ def schedule(rows, first, second):
                  if row.available < midnight]
         counts = Counter(row.merchant for row in prior)
         hour = select_hour(prior, midnight)
-        for name, margin in MARGINS.items():
-            estimates[name] = choose(counts, estimates[name], margin)
+        estimates, diagnostics = estimate(counts, estimates)
+        for name in policies:
             slots[name].extend((midnight + h * HOUR, estimates[name] if h == hour else None)
                                for h in (hour, 12, 18, 24))
         days.append(dict(day=day, designated=first if day < ROTATE else second,
                          first_count=counts[first], second_count=counts[second],
-                         estimates=estimates.copy(), movable_hour=hour))
+                         estimates=estimates.copy(), movable_hour=hour, **diagnostics))
     return days, slots
 
 
@@ -76,19 +84,25 @@ def switches(days, policy):
 
 
 def cohort(seed, model):
+    result = evaluate_cohort(seed, model, schedule)
+    return dict(seed=seed, original_sha256=result["original_sha256"], days=result["days"],
+                estimates={name: switches(result["days"], name) for name in MARGINS},
+                graph=result["graph"], velocity=result["velocity"])
+
+
+def evaluate_cohort(seed, model, scheduler):
     first = (seed - 929) * WIDTH
     second = first + WIDTH - 1
     rows, outcomes, digest = isolated_fixture(seed, 500, entity_offset=first)
     verify_namespace(rows, seed, first)
     rows, outcomes = concentrate(rows, outcomes, first)
     rows = split_burst(rows, first, second)
-    days, slots = schedule(rows, first, second)
+    days, slots = scheduler(rows, first, second)
     vectors = features(rows)
     holdout = [row for row in rows if START * DAY <= row.ts < STOP * DAY]
     labels = mature_labels(holdout, outcomes)
     x = np.asarray([vectors[row.id] for row in holdout], dtype=np.float32)
     return dict(seed=seed, original_sha256=digest, days=days,
-                estimates={name: switches(days, name) for name in MARGINS},
                 graph=evaluate(holdout, labels, model(x), CUT, slots, first, second),
                 velocity=evaluate(holdout, labels, velocity(x), RULE, slots, first, second))
 
