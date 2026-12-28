@@ -34,16 +34,20 @@ def review_outcomes(record, name):
 
 
 def run():
+    return replay(range(1881, 1885), PROTOCOL)
+
+
+def replay(seeds, protocol, *, include_fraud_ids=False):
     dev, truth, digest = isolated_fixture(904, 0)
     model = fit_frozen_model(dev, truth)
-    cohorts = [evaluate_cohort(seed, model, schedule) for seed in range(1881, 1885)]
+    cohorts = [evaluate_cohort(seed, model, schedule, include_fraud_ids=include_fraud_ids) for seed in seeds]
     pooled = pool_reviews(cohorts, POLICIES)
     for record in pooled.values():
         for name in POLICIES:
             record[name].update(review_outcomes(record, name))
     ordinary = {name: sum(d["estimates"][name] is None for c in cohorts for d in c["days"])
                 for name in POLICIES}
-    return dict(protocol=PROTOCOL, development_sha256=digest, maturity_day=LABEL_AS_OF,
+    return dict(protocol=protocol, development_sha256=digest, maturity_day=LABEL_AS_OF,
                 thresholds=dict(graph=CUT, velocity=RULE), minimum_lead=MIN_LEAD, cohorts=cohorts,
                 preference_free_movable_slots=ordinary, pooled=pooled,
                 release="hold" if any(record["breached"] for record in pooled.values()) else "research_only")
