@@ -562,3 +562,30 @@ See the [protocol](docs/MERCHANT-ABSTENTION-PROTOCOL.md) and
 [daily counts and cohort outcomes](artifacts/merchant-abstention.json).
 The shared fixture uses a 500-day time offset and a distinct merchant
 namespace for each seed.
+
+### Did the graph result repeat on independent cohorts?
+
+No. The first study found two additional frauds in the graph review queue
+when the desk abstained near a merchant tie. With four fresh synthetic
+cohorts, the same routing rule lost one graph fraud and gained none.
+Both arms reviewed 142 graph alerts. They shared 49 fraud IDs. Abstention
+routed 15 of 140 movable slots by ordinary priority.
+
+| Cohort seed | Graph fraud IDs gained / lost | Velocity fraud IDs gained / lost |
+| --- | ---: | ---: |
+| 1891 | 0 / 1 | 0 / 0 |
+| 1892 | 0 / 0 | 1 / 0 |
+| 1893 | 0 / 0 | 0 / 0 |
+| 1894 | 0 / 0 | 1 / 0 |
+
+These cohorts contain 70,000 authorizations and 768 mature frauds. The graph
+scorer produced 353 false alarms in 501 raw alerts and exceeded a raw
+operating limit on two cohorts. Velocity exceeded a limit on all four.
+The few changed fraud IDs do not establish a reliable routing benefit.
+Retain the release hold.
+
+Run `python abstention_replication.py` and
+`cmp build/abstention-replication.json artifacts/abstention-replication.json`.
+The [protocol](docs/ABSTENTION-REPLICATION-PROTOCOL.md) fixes the positive-direction
+test before measurement. The [scorecard](artifacts/abstention-replication.json)
+lists the paired IDs and reconciles review yield and missed fraud for each cohort.

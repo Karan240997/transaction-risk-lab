@@ -49,7 +49,7 @@ def schedule(rows, first, second):
     return days, slots
 
 
-def evaluate(rows, labels, scores, cut, slots, first, second):
+def evaluate(rows, labels, scores, cut, slots, first, second, *, include_fraud_ids=False):
     alerts = [(r, s) for r, s in zip(rows, scores, strict=True) if s >= cut]
     frauds = sum(labels.values())
     fp = sum(1 - labels[r.id] for r, _ in alerts)
@@ -67,6 +67,8 @@ def evaluate(rows, labels, scores, cut, slots, first, second):
                 counts["before" if before else "after"][group + ("_tp" if labels[r.id] else "_fp")] += 1
         assert sum(sum(period.values()) for period in counts.values()) == len(served) <= len(services)
         result[name] = dict(**counts, staffed=len(services), overrides=overrides)
+        if include_fraud_ids:
+            result[name]["fraud_ids"] = sorted(case for case in served if labels[case])
     return result
 
 
