@@ -589,3 +589,30 @@ Run `python abstention_replication.py` and
 The [protocol](docs/ABSTENTION-REPLICATION-PROTOCOL.md) fixes the positive-direction
 test before measurement. The [scorecard](artifacts/abstention-replication.json)
 lists the paired IDs and reconciles review yield and missed fraud for each cohort.
+
+### Why did three fraud cases change review status?
+
+Each case had exactly one eligible staffed slot before its four-hour expiry.
+In the graph queue, the merchant preference selected the second-ranked
+alert. Abstaining sent the first-ranked alert to review and the fraud expired.
+In both velocity cases the fraud ranked first. Abstaining sent it to review
+while merchant preference selected a different alert.
+
+| Seed / scorer | Eligible alerts | Fraud rank | Arm serving fraud | Seconds from expiry to next slot |
+| --- | ---: | ---: | --- | ---: |
+| 1891 / graph | 4 | 2 | Immediate preference | 28,052 |
+| 1892 / velocity | 8 | 1 | Abstention | 26,064 |
+| 1894 / velocity | 5 | 1 | Abstention | 25,892 |
+
+All three differences were permanent within the replay. In the two velocity
+cohorts, earlier slots had already diverged three and eighteen days before
+the target's only review opportunity. The audit reconciles all eight
+scorer/cohort comparisons against the published replication, including
+the cohort with no discordant fraud IDs. It adds no independent observations
+and leaves the release hold in place.
+
+Run `python slot_divergence.py` and
+`cmp build/slot-divergence.json artifacts/slot-divergence.json`.
+The [case timelines](artifacts/slot-divergence.json) record availability,
+priority rank, winning IDs and expiry. The [audit protocol](docs/SLOT-DIVERGENCE-PROTOCOL.md)
+defines permanent displacement and right-censored cases.
