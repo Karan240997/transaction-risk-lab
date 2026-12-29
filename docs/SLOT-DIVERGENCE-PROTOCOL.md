@@ -1,0 +1,5 @@
+# Diagnostic protocol for discordant review slots
+
+Use only the four previously published cohorts 1891–1894 and their locked cutoffs, schedules and four-hour expiry. This is a retrospective mechanism audit, using 42ab2c65 and its abstention-replication scorecard as the reference. Reconstruct both arms with the ordinary queue allocator and reconcile all paired fraud sets before explaining differences. Trace every published discordant fraud ID, including the no-difference cohort as a check.
+
+Report the first slot where winners differ for each affected cohort/scorer and the first divergent slot while the target is eligible. Include the target's event/availability time and expiry, both preferences, queue ranks, eligible counts, winners, subsequent review time in each arm and next staffed slot after expiry. Classify as delayed when served by both at different times, permanently displaced when only one serves it and observation extends past expiry, and unresolved when the replay ends early. Keep the previous release decision and all thresholds. Small, selected synthetic cases describe queue mechanics only.
