@@ -1,0 +1,254 @@
+{
+  "protocol": "95efb0236b6b0165d2de54e38281670c1fdcb00e",
+  "source_sha256": "74c15bdc487857f633867c02455d3991c7692cd65b12243625dea75c6a3506e7",
+  "checks": [
+    {
+      "seed": 1891,
+      "scorer": "graph",
+      "slots": 140,
+      "paired": {
+        "both": 16,
+        "gained": [],
+        "lost": [
+          "s1891:auth_090104"
+        ]
+      }
+    },
+    {
+      "seed": 1891,
+      "scorer": "velocity",
+      "slots": 140,
+      "paired": {
+        "both": 11,
+        "gained": [],
+        "lost": []
+      }
+    },
+    {
+      "seed": 1892,
+      "scorer": "graph",
+      "slots": 140,
+      "paired": {
+        "both": 11,
+        "gained": [],
+        "lost": []
+      }
+    },
+    {
+      "seed": 1892,
+      "scorer": "velocity",
+      "slots": 140,
+      "paired": {
+        "both": 7,
+        "gained": [
+          "s1892:auth_085880"
+        ],
+        "lost": []
+      }
+    },
+    {
+      "seed": 1893,
+      "scorer": "graph",
+      "slots": 140,
+      "paired": {
+        "both": 11,
+        "gained": [],
+        "lost": []
+      }
+    },
+    {
+      "seed": 1893,
+      "scorer": "velocity",
+      "slots": 140,
+      "paired": {
+        "both": 10,
+        "gained": [],
+        "lost": []
+      }
+    },
+    {
+      "seed": 1894,
+      "scorer": "graph",
+      "slots": 140,
+      "paired": {
+        "both": 11,
+        "gained": [],
+        "lost": []
+      }
+    },
+    {
+      "seed": 1894,
+      "scorer": "velocity",
+      "slots": 140,
+      "paired": {
+        "both": 9,
+        "gained": [
+          "s1894:auth_097904"
+        ],
+        "lost": []
+      }
+    }
+  ],
+  "cases": [
+    {
+      "seed": 1891,
+      "scorer": "graph",
+      "change": "lost",
+      "id": "s1891:auth_090104",
+      "merchant": 962999999,
+      "event_time": 58752748,
+      "available": 58752748,
+      "expires": 58767148,
+      "first_cohort_divergence": {
+        "time": 58755600,
+        "immediate": {
+          "preference": 962000000,
+          "eligible_count": 4,
+          "target_rank": 2,
+          "first_priority": "s1891:auth_090310",
+          "winner": "s1891:auth_090104"
+        },
+        "abstain": {
+          "preference": null,
+          "eligible_count": 4,
+          "target_rank": 2,
+          "first_priority": "s1891:auth_090310",
+          "winner": "s1891:auth_090310"
+        }
+      },
+      "first_eligible_divergence": 58755600,
+      "opportunities": [
+        {
+          "time": 58755600,
+          "immediate": {
+            "preference": 962000000,
+            "eligible_count": 4,
+            "target_rank": 2,
+            "first_priority": "s1891:auth_090310",
+            "winner": "s1891:auth_090104"
+          },
+          "abstain": {
+            "preference": null,
+            "eligible_count": 4,
+            "target_rank": 2,
+            "first_priority": "s1891:auth_090310",
+            "winner": "s1891:auth_090310"
+          }
+        }
+      ],
+      "served": {
+        "immediate": 58755600,
+        "abstain": null
+      },
+      "next_slot_after_expiry": 58795200,
+      "outcome": "permanently_displaced"
+    },
+    {
+      "seed": 1892,
+      "scorer": "velocity",
+      "change": "gained",
+      "id": "s1892:auth_085880",
+      "merchant": 963000000,
+      "event_time": 57977136,
+      "available": 57977136,
+      "expires": 57991536,
+      "first_cohort_divergence": {
+        "time": 57718800,
+        "immediate": {
+          "preference": 963999999,
+          "eligible_count": 8,
+          "target_rank": null,
+          "first_priority": "s1892:auth_084400",
+          "winner": "s1892:auth_084389"
+        },
+        "abstain": {
+          "preference": null,
+          "eligible_count": 8,
+          "target_rank": null,
+          "first_priority": "s1892:auth_084400",
+          "winner": "s1892:auth_084400"
+        }
+      },
+      "first_eligible_divergence": 57978000,
+      "opportunities": [
+        {
+          "time": 57978000,
+          "immediate": {
+            "preference": 963000000,
+            "eligible_count": 8,
+            "target_rank": 1,
+            "first_priority": "s1892:auth_085880",
+            "winner": "s1892:auth_085879"
+          },
+          "abstain": {
+            "preference": null,
+            "eligible_count": 8,
+            "target_rank": 1,
+            "first_priority": "s1892:auth_085880",
+            "winner": "s1892:auth_085880"
+          }
+        }
+      ],
+      "served": {
+        "immediate": null,
+        "abstain": 57978000
+      },
+      "next_slot_after_expiry": 58017600,
+      "outcome": "permanently_displaced"
+    },
+    {
+      "seed": 1894,
+      "scorer": "velocity",
+      "change": "gained",
+      "id": "s1894:auth_097904",
+      "merchant": 965999999,
+      "event_time": 60050908,
+      "available": 60050938,
+      "expires": 60065308,
+      "first_cohort_divergence": {
+        "time": 58496400,
+        "immediate": {
+          "preference": 965000000,
+          "eligible_count": 5,
+          "target_rank": null,
+          "first_priority": "s1894:auth_088806",
+          "winner": "s1894:auth_088518"
+        },
+        "abstain": {
+          "preference": null,
+          "eligible_count": 5,
+          "target_rank": null,
+          "first_priority": "s1894:auth_088806",
+          "winner": "s1894:auth_088806"
+        }
+      },
+      "first_eligible_divergence": 60051600,
+      "opportunities": [
+        {
+          "time": 60051600,
+          "immediate": {
+            "preference": 965999999,
+            "eligible_count": 5,
+            "target_rank": 1,
+            "first_priority": "s1894:auth_097904",
+            "winner": "s1894:auth_097694"
+          },
+          "abstain": {
+            "preference": null,
+            "eligible_count": 5,
+            "target_rank": 1,
+            "first_priority": "s1894:auth_097904",
+            "winner": "s1894:auth_097904"
+          }
+        }
+      ],
+      "served": {
+        "immediate": null,
+        "abstain": 60051600
+      },
+      "next_slot_after_expiry": 60091200,
+      "outcome": "permanently_displaced"
+    }
+  ],
+  "release": "hold"
+}

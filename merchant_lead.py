@@ -90,7 +90,7 @@ def cohort(seed, model):
                 graph=result["graph"], velocity=result["velocity"])
 
 
-def evaluate_cohort(seed, model, scheduler, *, include_fraud_ids=False):
+def prepare_cohort(seed, scheduler):
     first = (seed - 929) * WIDTH
     second = first + WIDTH - 1
     rows, outcomes, digest = isolated_fixture(seed, 500, entity_offset=first)
@@ -102,6 +102,11 @@ def evaluate_cohort(seed, model, scheduler, *, include_fraud_ids=False):
     holdout = [row for row in rows if START * DAY <= row.ts < STOP * DAY]
     labels = mature_labels(holdout, outcomes)
     x = np.asarray([vectors[row.id] for row in holdout], dtype=np.float32)
+    return first, second, digest, days, slots, holdout, labels, x
+
+
+def evaluate_cohort(seed, model, scheduler, *, include_fraud_ids=False):
+    first, second, digest, days, slots, holdout, labels, x = prepare_cohort(seed, scheduler)
     return dict(seed=seed, original_sha256=digest, days=days,
                 graph=evaluate(holdout, labels, model(x), CUT, slots, first, second,
                                include_fraud_ids=include_fraud_ids),
