@@ -1,0 +1,945 @@
+{
+  "protocol": "53fc4f81a6d68d03e29436b06125692214b504f8",
+  "development_sha256": "303c00e1a888bd50be393eb945a9c57f4727ff0b68d93d24effa77fdc92cd11a",
+  "maturity_day": 735,
+  "thresholds": {
+    "graph": 0.5834505558013917,
+    "velocity": 7.3548340797424325
+  },
+  "cohorts": [
+    {
+      "seed": 1901,
+      "source_sha256": "85c01f689984a626d56845ede15b5aba802ccf51e4f798c39b11127a79ce12f0",
+      "attempts": 17500,
+      "fraud": 215,
+      "days_changed": 35,
+      "original_hours": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "graph": {
+        "raw": {
+          "fraud": 55,
+          "legitimate": 78
+        },
+        "raw_fpr": 0.004512583164593578,
+        "alerts_per_10000": 76.0,
+        "breached": true,
+        "original": {
+          "staffed": 140,
+          "unused": 99,
+          "stages": {
+            "served": {
+              "fraud": 20,
+              "legitimate": 21
+            },
+            "eligible_unserved": {
+              "fraud": 29,
+              "legitimate": 49
+            },
+            "expired_without_opportunity": {
+              "fraud": 6,
+              "legitimate": 8
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 100,
+          "stages": {
+            "served": {
+              "fraud": 19,
+              "legitimate": 21
+            },
+            "eligible_unserved": {
+              "fraud": 33,
+              "legitimate": 50
+            },
+            "expired_without_opportunity": {
+              "fraud": 3,
+              "legitimate": 7
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 3,
+              "legitimate": 1
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 0,
+              "legitimate": 0
+            },
+            "lost": {
+              "fraud": 1,
+              "legitimate": 0
+            }
+          }
+        }
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 28,
+          "legitimate": 168
+        },
+        "raw_fpr": 0.009719409892970784,
+        "alerts_per_10000": 112.0,
+        "breached": true,
+        "original": {
+          "staffed": 140,
+          "unused": 98,
+          "stages": {
+            "served": {
+              "fraud": 11,
+              "legitimate": 31
+            },
+            "eligible_unserved": {
+              "fraud": 15,
+              "legitimate": 111
+            },
+            "expired_without_opportunity": {
+              "fraud": 2,
+              "legitimate": 26
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 98,
+          "stages": {
+            "served": {
+              "fraud": 11,
+              "legitimate": 31
+            },
+            "eligible_unserved": {
+              "fraud": 15,
+              "legitimate": 116
+            },
+            "expired_without_opportunity": {
+              "fraud": 2,
+              "legitimate": 21
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 0,
+              "legitimate": 5
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 0,
+              "legitimate": 1
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1902,
+      "source_sha256": "de9357443d34c1e71ebe95194bfca686a43c73046acaa63b456fde9b55633ae2",
+      "attempts": 17500,
+      "fraud": 201,
+      "days_changed": 35,
+      "original_hours": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "graph": {
+        "raw": {
+          "fraud": 37,
+          "legitimate": 83
+        },
+        "raw_fpr": 0.004797965200300595,
+        "alerts_per_10000": 68.57142857142857,
+        "breached": false,
+        "original": {
+          "staffed": 140,
+          "unused": 98,
+          "stages": {
+            "served": {
+              "fraud": 12,
+              "legitimate": 30
+            },
+            "eligible_unserved": {
+              "fraud": 19,
+              "legitimate": 42
+            },
+            "expired_without_opportunity": {
+              "fraud": 6,
+              "legitimate": 11
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 99,
+          "stages": {
+            "served": {
+              "fraud": 10,
+              "legitimate": 31
+            },
+            "eligible_unserved": {
+              "fraud": 23,
+              "legitimate": 47
+            },
+            "expired_without_opportunity": {
+              "fraud": 4,
+              "legitimate": 5
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 2,
+              "legitimate": 6
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 0,
+              "legitimate": 2
+            },
+            "lost": {
+              "fraud": 2,
+              "legitimate": 1
+            }
+          }
+        }
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 21,
+          "legitimate": 173
+        },
+        "raw_fpr": 0.010000578068096422,
+        "alerts_per_10000": 110.85714285714286,
+        "breached": true,
+        "original": {
+          "staffed": 140,
+          "unused": 97,
+          "stages": {
+            "served": {
+              "fraud": 4,
+              "legitimate": 39
+            },
+            "eligible_unserved": {
+              "fraud": 13,
+              "legitimate": 112
+            },
+            "expired_without_opportunity": {
+              "fraud": 4,
+              "legitimate": 22
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 97,
+          "stages": {
+            "served": {
+              "fraud": 6,
+              "legitimate": 37
+            },
+            "eligible_unserved": {
+              "fraud": 14,
+              "legitimate": 124
+            },
+            "expired_without_opportunity": {
+              "fraud": 1,
+              "legitimate": 12
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 3,
+              "legitimate": 10
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 2,
+              "legitimate": 4
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 6
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1903,
+      "source_sha256": "c6a804a3775460a3dc03f7b77051b6412c97c45482177a22f478522f4069b4c0",
+      "attempts": 17500,
+      "fraud": 193,
+      "days_changed": 35,
+      "original_hours": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "graph": {
+        "raw": {
+          "fraud": 36,
+          "legitimate": 92
+        },
+        "raw_fpr": 0.005315768186283007,
+        "alerts_per_10000": 73.14285714285714,
+        "breached": true,
+        "original": {
+          "staffed": 140,
+          "unused": 105,
+          "stages": {
+            "served": {
+              "fraud": 7,
+              "legitimate": 28
+            },
+            "eligible_unserved": {
+              "fraud": 26,
+              "legitimate": 47
+            },
+            "expired_without_opportunity": {
+              "fraud": 3,
+              "legitimate": 17
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 104,
+          "stages": {
+            "served": {
+              "fraud": 9,
+              "legitimate": 27
+            },
+            "eligible_unserved": {
+              "fraud": 26,
+              "legitimate": 55
+            },
+            "expired_without_opportunity": {
+              "fraud": 1,
+              "legitimate": 10
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 2,
+              "legitimate": 7
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 2,
+              "legitimate": 2
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 3
+            }
+          }
+        }
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 21,
+          "legitimate": 154
+        },
+        "raw_fpr": 0.008898133703125902,
+        "alerts_per_10000": 100.0,
+        "breached": true,
+        "original": {
+          "staffed": 140,
+          "unused": 95,
+          "stages": {
+            "served": {
+              "fraud": 9,
+              "legitimate": 36
+            },
+            "eligible_unserved": {
+              "fraud": 10,
+              "legitimate": 98
+            },
+            "expired_without_opportunity": {
+              "fraud": 2,
+              "legitimate": 20
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 94,
+          "stages": {
+            "served": {
+              "fraud": 10,
+              "legitimate": 36
+            },
+            "eligible_unserved": {
+              "fraud": 10,
+              "legitimate": 105
+            },
+            "expired_without_opportunity": {
+              "fraud": 1,
+              "legitimate": 13
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 1,
+              "legitimate": 7
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 1,
+              "legitimate": 1
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 1
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1904,
+      "source_sha256": "596d0037a0299e85764e2f162b3a8a67e5a37de27322e677ac1725f20d774b7c",
+      "attempts": 17500,
+      "fraud": 176,
+      "days_changed": 35,
+      "original_hours": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "graph": {
+        "raw": {
+          "fraud": 41,
+          "legitimate": 102
+        },
+        "raw_fpr": 0.005887785730778111,
+        "alerts_per_10000": 81.71428571428571,
+        "breached": true,
+        "original": {
+          "staffed": 140,
+          "unused": 100,
+          "stages": {
+            "served": {
+              "fraud": 15,
+              "legitimate": 25
+            },
+            "eligible_unserved": {
+              "fraud": 20,
+              "legitimate": 65
+            },
+            "expired_without_opportunity": {
+              "fraud": 6,
+              "legitimate": 12
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 100,
+          "stages": {
+            "served": {
+              "fraud": 15,
+              "legitimate": 25
+            },
+            "eligible_unserved": {
+              "fraud": 24,
+              "legitimate": 69
+            },
+            "expired_without_opportunity": {
+              "fraud": 2,
+              "legitimate": 8
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 4,
+              "legitimate": 4
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 1,
+              "legitimate": 2
+            },
+            "lost": {
+              "fraud": 1,
+              "legitimate": 2
+            }
+          }
+        }
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 29,
+          "legitimate": 188
+        },
+        "raw_fpr": 0.010851997229277302,
+        "alerts_per_10000": 124.0,
+        "breached": true,
+        "original": {
+          "staffed": 140,
+          "unused": 95,
+          "stages": {
+            "served": {
+              "fraud": 6,
+              "legitimate": 39
+            },
+            "eligible_unserved": {
+              "fraud": 18,
+              "legitimate": 125
+            },
+            "expired_without_opportunity": {
+              "fraud": 5,
+              "legitimate": 24
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "later": {
+          "staffed": 140,
+          "unused": 95,
+          "stages": {
+            "served": {
+              "fraud": 5,
+              "legitimate": 40
+            },
+            "eligible_unserved": {
+              "fraud": 20,
+              "legitimate": 136
+            },
+            "expired_without_opportunity": {
+              "fraud": 4,
+              "legitimate": 12
+            },
+            "censored_without_opportunity": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          }
+        },
+        "paired": {
+          "opportunity": {
+            "gained": {
+              "fraud": 1,
+              "legitimate": 12
+            },
+            "lost": {
+              "fraud": 0,
+              "legitimate": 0
+            }
+          },
+          "review": {
+            "gained": {
+              "fraud": 0,
+              "legitimate": 4
+            },
+            "lost": {
+              "fraud": 1,
+              "legitimate": 3
+            }
+          }
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "graph": {
+      "raw": {
+        "fraud": 169,
+        "legitimate": 355
+      },
+      "breached": [
+        1901,
+        1903,
+        1904
+      ],
+      "original": {
+        "staffed": 560,
+        "unused": 402,
+        "stages": {
+          "served": {
+            "fraud": 54,
+            "legitimate": 104
+          },
+          "eligible_unserved": {
+            "fraud": 94,
+            "legitimate": 203
+          },
+          "expired_without_opportunity": {
+            "fraud": 21,
+            "legitimate": 48
+          },
+          "censored_without_opportunity": {
+            "fraud": 0,
+            "legitimate": 0
+          }
+        }
+      },
+      "later": {
+        "staffed": 560,
+        "unused": 403,
+        "stages": {
+          "served": {
+            "fraud": 53,
+            "legitimate": 104
+          },
+          "eligible_unserved": {
+            "fraud": 106,
+            "legitimate": 221
+          },
+          "expired_without_opportunity": {
+            "fraud": 10,
+            "legitimate": 30
+          },
+          "censored_without_opportunity": {
+            "fraud": 0,
+            "legitimate": 0
+          }
+        }
+      },
+      "paired": {
+        "opportunity": {
+          "gained": {
+            "fraud": 11,
+            "legitimate": 18
+          },
+          "lost": {
+            "fraud": 0,
+            "legitimate": 0
+          }
+        },
+        "review": {
+          "gained": {
+            "fraud": 3,
+            "legitimate": 6
+          },
+          "lost": {
+            "fraud": 4,
+            "legitimate": 6
+          }
+        }
+      }
+    },
+    "velocity": {
+      "raw": {
+        "fraud": 99,
+        "legitimate": 683
+      },
+      "breached": [
+        1901,
+        1902,
+        1903,
+        1904
+      ],
+      "original": {
+        "staffed": 560,
+        "unused": 385,
+        "stages": {
+          "served": {
+            "fraud": 30,
+            "legitimate": 145
+          },
+          "eligible_unserved": {
+            "fraud": 56,
+            "legitimate": 446
+          },
+          "expired_without_opportunity": {
+            "fraud": 13,
+            "legitimate": 92
+          },
+          "censored_without_opportunity": {
+            "fraud": 0,
+            "legitimate": 0
+          }
+        }
+      },
+      "later": {
+        "staffed": 560,
+        "unused": 384,
+        "stages": {
+          "served": {
+            "fraud": 32,
+            "legitimate": 144
+          },
+          "eligible_unserved": {
+            "fraud": 59,
+            "legitimate": 481
+          },
+          "expired_without_opportunity": {
+            "fraud": 8,
+            "legitimate": 58
+          },
+          "censored_without_opportunity": {
+            "fraud": 0,
+            "legitimate": 0
+          }
+        }
+      },
+      "paired": {
+        "opportunity": {
+          "gained": {
+            "fraud": 5,
+            "legitimate": 34
+          },
+          "lost": {
+            "fraud": 0,
+            "legitimate": 0
+          }
+        },
+        "review": {
+          "gained": {
+            "fraud": 3,
+            "legitimate": 10
+          },
+          "lost": {
+            "fraud": 1,
+            "legitimate": 11
+          }
+        }
+      }
+    }
+  },
+  "release": "hold"
+}

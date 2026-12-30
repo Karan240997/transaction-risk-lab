@@ -616,3 +616,31 @@ Run `python slot_divergence.py` and
 The [case timelines](artifacts/slot-divergence.json) record availability,
 priority rank, winning IDs and expiry. The [audit protocol](docs/SLOT-DIVERGENCE-PROTOCOL.md)
 defines permanent displacement and right-censored cases.
+
+### Can a later review slot reach more fraud alerts before they expire?
+
+Across four fresh synthetic cohorts, delaying the movable daily slot gave
+11 additional graph fraud alerts and five additional velocity fraud alerts
+a review opportunity. Neither scorer lost an opportunity. Actual graph fraud
+reviews fell from 54 to 53; velocity fraud reviews rose from 30 to 32.
+
+| Scorer and clock | Expired before any slot, fraud / legitimate | Eligible but unserved, fraud / legitimate | Reviewed, fraud / legitimate |
+| --- | ---: | ---: | ---: |
+| Graph, original | 21 / 48 | 94 / 203 | 54 / 104 |
+| Graph, later | 10 / 30 | 106 / 221 | 53 / 104 |
+| Velocity, original | 13 / 92 | 56 / 446 | 30 / 145 |
+| Velocity, later | 8 / 58 | 59 / 481 | 32 / 144 |
+
+There were 70,000 attempts and 785 mature frauds. Both arms offered 560
+slots. Only the movable slot changed, on all 140 cohort-days; the later
+clock added two hours, capped at 11:00. Both arms used the same merchant
+preference and four-hour expiry. More alerts were eligible to compete for the
+same slots. At frozen cutoffs graph generated 355 false alarms among 524
+alerts, breaching a raw operating limit on three cohorts. Velocity breached
+on all four. Retain the hold.
+
+Run `python movable_slot_expiry.py` and
+`cmp build/movable-slot-expiry.json artifacts/movable-slot-expiry.json`.
+The [prespecified protocol](docs/MOVABLE-SLOT-EXPIRY-PROTOCOL.md) defines the
+end-of-observation rule. The [scorecard](artifacts/movable-slot-expiry.json)
+includes paired gains and losses by label and cohort.
