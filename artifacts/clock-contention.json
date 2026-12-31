@@ -1,0 +1,799 @@
+{
+  "protocol": "7ee53503d6bcfa746452cd3d6ace89e8ce32181a",
+  "source_sha256": "cf1dbf3b2ee8f131e0a858b6bda3770bdca182e2d80bf047f4e619c0f144adf6",
+  "cohorts": [
+    {
+      "seed": 1901,
+      "arms": {
+        "original_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 20,
+            "legitimate": 21
+          }
+        },
+        "original_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 16,
+            "legitimate": 25
+          }
+        },
+        "later_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 19,
+            "legitimate": 21
+          }
+        },
+        "later_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 15,
+            "legitimate": 25
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "s1901:auth_085033",
+          "event": 57893702,
+          "available": 57893702,
+          "expires": 57908102,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 20,
+              "arms": {
+                "original_preference": {
+                  "time": 57891600,
+                  "winner_fraud": 0,
+                  "preference": 972000000,
+                  "eligible_count": 3,
+                  "target_rank": null,
+                  "first_priority": "s1901:auth_085249",
+                  "winner": "s1901:auth_085249"
+                },
+                "original_ordinary": {
+                  "time": 57891600,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 3,
+                  "target_rank": null,
+                  "first_priority": "s1901:auth_085249",
+                  "winner": "s1901:auth_085249"
+                },
+                "later_preference": {
+                  "time": 57898800,
+                  "winner_fraud": 0,
+                  "preference": 972000000,
+                  "eligible_count": 4,
+                  "target_rank": 4,
+                  "first_priority": "s1901:auth_085249",
+                  "winner": "s1901:auth_085249"
+                },
+                "later_ordinary": {
+                  "time": 57898800,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 4,
+                  "target_rank": 4,
+                  "first_priority": "s1901:auth_085249",
+                  "winner": "s1901:auth_085249"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1901:auth_090521",
+          "event": 58842028,
+          "available": 58842028,
+          "expires": 58856428,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 64,
+              "arms": {
+                "original_preference": {
+                  "time": 58842000,
+                  "winner_fraud": 0,
+                  "preference": 972999999,
+                  "eligible_count": 1,
+                  "target_rank": null,
+                  "first_priority": "s1901:auth_090943",
+                  "winner": "s1901:auth_090943"
+                },
+                "original_ordinary": {
+                  "time": 58842000,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 1,
+                  "target_rank": null,
+                  "first_priority": "s1901:auth_090943",
+                  "winner": "s1901:auth_090943"
+                },
+                "later_preference": {
+                  "time": 58849200,
+                  "winner_fraud": 0,
+                  "preference": 972999999,
+                  "eligible_count": 2,
+                  "target_rank": 2,
+                  "first_priority": "s1901:auth_090943",
+                  "winner": "s1901:auth_090943"
+                },
+                "later_ordinary": {
+                  "time": 58849200,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 2,
+                  "target_rank": 2,
+                  "first_priority": "s1901:auth_090943",
+                  "winner": "s1901:auth_090943"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1901:auth_098538",
+          "event": 60227366,
+          "available": 60227366,
+          "expires": 60241766,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 128,
+              "arms": {
+                "original_preference": {
+                  "time": 60224400,
+                  "winner_fraud": 0,
+                  "preference": 972999999,
+                  "eligible_count": 9,
+                  "target_rank": null,
+                  "first_priority": "s1901:auth_098748",
+                  "winner": "s1901:auth_098962"
+                },
+                "original_ordinary": {
+                  "time": 60224400,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 9,
+                  "target_rank": null,
+                  "first_priority": "s1901:auth_098748",
+                  "winner": "s1901:auth_098748"
+                },
+                "later_preference": {
+                  "time": 60231600,
+                  "winner_fraud": 0,
+                  "preference": 972999999,
+                  "eligible_count": 10,
+                  "target_rank": 7,
+                  "first_priority": "s1901:auth_098748",
+                  "winner": "s1901:auth_098962"
+                },
+                "later_ordinary": {
+                  "time": 60231600,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 10,
+                  "target_rank": 7,
+                  "first_priority": "s1901:auth_098748",
+                  "winner": "s1901:auth_098748"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1902,
+      "arms": {
+        "original_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 12,
+            "legitimate": 30
+          }
+        },
+        "original_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 12,
+            "legitimate": 30
+          }
+        },
+        "later_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 10,
+            "legitimate": 31
+          }
+        },
+        "later_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 10,
+            "legitimate": 31
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "s1902:auth_090523",
+          "event": 58842374,
+          "available": 58842374,
+          "expires": 58856774,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 64,
+              "arms": {
+                "original_preference": {
+                  "time": 58842000,
+                  "winner_fraud": 0,
+                  "preference": 973999999,
+                  "eligible_count": 1,
+                  "target_rank": null,
+                  "first_priority": "s1902:auth_090942",
+                  "winner": "s1902:auth_090942"
+                },
+                "original_ordinary": {
+                  "time": 58842000,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 1,
+                  "target_rank": null,
+                  "first_priority": "s1902:auth_090942",
+                  "winner": "s1902:auth_090942"
+                },
+                "later_preference": {
+                  "time": 58849200,
+                  "winner_fraud": 0,
+                  "preference": 973999999,
+                  "eligible_count": 3,
+                  "target_rank": 3,
+                  "first_priority": "s1902:auth_090942",
+                  "winner": "s1902:auth_090942"
+                },
+                "later_ordinary": {
+                  "time": 58849200,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 3,
+                  "target_rank": 3,
+                  "first_priority": "s1902:auth_090942",
+                  "winner": "s1902:auth_090942"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1902:auth_097486",
+          "event": 59965099,
+          "available": 59965339,
+          "expires": 59979499,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 116,
+              "arms": {
+                "original_preference": {
+                  "time": 59965200,
+                  "winner_fraud": 1,
+                  "preference": 973999999,
+                  "eligible_count": 3,
+                  "target_rank": null,
+                  "first_priority": "s1902:auth_097272",
+                  "winner": "s1902:auth_097272"
+                },
+                "original_ordinary": {
+                  "time": 59965200,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 3,
+                  "target_rank": null,
+                  "first_priority": "s1902:auth_097272",
+                  "winner": "s1902:auth_097272"
+                },
+                "later_preference": {
+                  "time": 59972400,
+                  "winner_fraud": 1,
+                  "preference": 973999999,
+                  "eligible_count": 5,
+                  "target_rank": 3,
+                  "first_priority": "s1902:auth_097272",
+                  "winner": "s1902:auth_097272"
+                },
+                "later_ordinary": {
+                  "time": 59972400,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 5,
+                  "target_rank": 3,
+                  "first_priority": "s1902:auth_097272",
+                  "winner": "s1902:auth_097272"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1903,
+      "arms": {
+        "original_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 7,
+            "legitimate": 28
+          }
+        },
+        "original_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 8,
+            "legitimate": 27
+          }
+        },
+        "later_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 9,
+            "legitimate": 27
+          }
+        },
+        "later_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 9,
+            "legitimate": 27
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "s1903:auth_094530",
+          "event": 59534784,
+          "available": 59534814,
+          "expires": 59549184,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": true,
+            "later_ordinary": true
+          },
+          "later_outcome": "both",
+          "slots": [
+            {
+              "ordinal": 96,
+              "arms": {
+                "original_preference": {
+                  "time": 59533200,
+                  "winner_fraud": 0,
+                  "preference": 974000000,
+                  "eligible_count": 2,
+                  "target_rank": null,
+                  "first_priority": "s1903:auth_094739",
+                  "winner": "s1903:auth_094739"
+                },
+                "original_ordinary": {
+                  "time": 59533200,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 2,
+                  "target_rank": null,
+                  "first_priority": "s1903:auth_094739",
+                  "winner": "s1903:auth_094739"
+                },
+                "later_preference": {
+                  "time": 59540400,
+                  "winner_fraud": 1,
+                  "preference": 974000000,
+                  "eligible_count": 3,
+                  "target_rank": 1,
+                  "first_priority": "s1903:auth_094530",
+                  "winner": "s1903:auth_094530"
+                },
+                "later_ordinary": {
+                  "time": 59540400,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 3,
+                  "target_rank": 1,
+                  "first_priority": "s1903:auth_094530",
+                  "winner": "s1903:auth_094530"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1903:auth_098538",
+          "event": 60227366,
+          "available": 60227366,
+          "expires": 60241766,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": true,
+            "later_ordinary": false
+          },
+          "later_outcome": "preference_only",
+          "slots": [
+            {
+              "ordinal": 128,
+              "arms": {
+                "original_preference": {
+                  "time": 60224400,
+                  "winner_fraud": 0,
+                  "preference": 974999999,
+                  "eligible_count": 6,
+                  "target_rank": null,
+                  "first_priority": "s1903:auth_098752",
+                  "winner": "s1903:auth_098754"
+                },
+                "original_ordinary": {
+                  "time": 60224400,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 6,
+                  "target_rank": null,
+                  "first_priority": "s1903:auth_098752",
+                  "winner": "s1903:auth_098752"
+                },
+                "later_preference": {
+                  "time": 60231600,
+                  "winner_fraud": 1,
+                  "preference": 974999999,
+                  "eligible_count": 10,
+                  "target_rank": 5,
+                  "first_priority": "s1903:auth_098752",
+                  "winner": "s1903:auth_098538"
+                },
+                "later_ordinary": {
+                  "time": 60231600,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 10,
+                  "target_rank": 5,
+                  "first_priority": "s1903:auth_098752",
+                  "winner": "s1903:auth_098752"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 1904,
+      "arms": {
+        "original_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 15,
+            "legitimate": 25
+          }
+        },
+        "original_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 16,
+            "legitimate": 24
+          }
+        },
+        "later_preference": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 15,
+            "legitimate": 25
+          }
+        },
+        "later_ordinary": {
+          "staffed": 140,
+          "reviewed": {
+            "fraud": 15,
+            "legitimate": 25
+          }
+        }
+      },
+      "cases": [
+        {
+          "id": "s1904:auth_085035",
+          "event": 57894048,
+          "available": 57894078,
+          "expires": 57908448,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 20,
+              "arms": {
+                "original_preference": {
+                  "time": 57891600,
+                  "winner_fraud": 0,
+                  "preference": 975000000,
+                  "eligible_count": 9,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_085041",
+                  "winner": "s1904:auth_085249"
+                },
+                "original_ordinary": {
+                  "time": 57891600,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 9,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_085041",
+                  "winner": "s1904:auth_085041"
+                },
+                "later_preference": {
+                  "time": 57898800,
+                  "winner_fraud": 0,
+                  "preference": 975000000,
+                  "eligible_count": 12,
+                  "target_rank": 10,
+                  "first_priority": "s1904:auth_085040",
+                  "winner": "s1904:auth_085040"
+                },
+                "later_ordinary": {
+                  "time": 57898800,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 12,
+                  "target_rank": 10,
+                  "first_priority": "s1904:auth_085040",
+                  "winner": "s1904:auth_085040"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1904:auth_094528",
+          "event": 59534438,
+          "available": 59534438,
+          "expires": 59548838,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 96,
+              "arms": {
+                "original_preference": {
+                  "time": 59533200,
+                  "winner_fraud": 0,
+                  "preference": 975999999,
+                  "eligible_count": 2,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_094740",
+                  "winner": "s1904:auth_094740"
+                },
+                "original_ordinary": {
+                  "time": 59533200,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 2,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_094740",
+                  "winner": "s1904:auth_094740"
+                },
+                "later_preference": {
+                  "time": 59540400,
+                  "winner_fraud": 0,
+                  "preference": 975999999,
+                  "eligible_count": 3,
+                  "target_rank": 3,
+                  "first_priority": "s1904:auth_094740",
+                  "winner": "s1904:auth_094740"
+                },
+                "later_ordinary": {
+                  "time": 59540400,
+                  "winner_fraud": 0,
+                  "preference": null,
+                  "eligible_count": 3,
+                  "target_rank": 3,
+                  "first_priority": "s1904:auth_094740",
+                  "winner": "s1904:auth_094740"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1904:auth_098537",
+          "event": 60227193,
+          "available": 60227193,
+          "expires": 60241593,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": true,
+            "later_ordinary": false
+          },
+          "later_outcome": "preference_only",
+          "slots": [
+            {
+              "ordinal": 128,
+              "arms": {
+                "original_preference": {
+                  "time": 60224400,
+                  "winner_fraud": 0,
+                  "preference": 975999999,
+                  "eligible_count": 5,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098963"
+                },
+                "original_ordinary": {
+                  "time": 60224400,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 5,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098755"
+                },
+                "later_preference": {
+                  "time": 60231600,
+                  "winner_fraud": 1,
+                  "preference": 975999999,
+                  "eligible_count": 7,
+                  "target_rank": 3,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098537"
+                },
+                "later_ordinary": {
+                  "time": 60231600,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 7,
+                  "target_rank": 3,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098755"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "s1904:auth_098544",
+          "event": 60228403,
+          "available": 60228643,
+          "expires": 60242803,
+          "reviewed": {
+            "original_preference": false,
+            "original_ordinary": false,
+            "later_preference": false,
+            "later_ordinary": false
+          },
+          "later_outcome": "neither",
+          "slots": [
+            {
+              "ordinal": 128,
+              "arms": {
+                "original_preference": {
+                  "time": 60224400,
+                  "winner_fraud": 0,
+                  "preference": 975999999,
+                  "eligible_count": 5,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098963"
+                },
+                "original_ordinary": {
+                  "time": 60224400,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 5,
+                  "target_rank": null,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098755"
+                },
+                "later_preference": {
+                  "time": 60231600,
+                  "winner_fraud": 1,
+                  "preference": 975999999,
+                  "eligible_count": 7,
+                  "target_rank": 7,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098537"
+                },
+                "later_ordinary": {
+                  "time": 60231600,
+                  "winner_fraud": 1,
+                  "preference": null,
+                  "eligible_count": 7,
+                  "target_rank": 7,
+                  "first_priority": "s1904:auth_098755",
+                  "winner": "s1904:auth_098755"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "total": {
+    "original_preference": {
+      "staffed": 560,
+      "reviewed": {
+        "fraud": 54,
+        "legitimate": 104
+      }
+    },
+    "original_ordinary": {
+      "staffed": 560,
+      "reviewed": {
+        "fraud": 52,
+        "legitimate": 106
+      }
+    },
+    "later_preference": {
+      "staffed": 560,
+      "reviewed": {
+        "fraud": 53,
+        "legitimate": 104
+      }
+    },
+    "later_ordinary": {
+      "staffed": 560,
+      "reviewed": {
+        "fraud": 49,
+        "legitimate": 108
+      }
+    }
+  },
+  "subset": {
+    "both": 1,
+    "preference_only": 2,
+    "ordinary_only": 0,
+    "neither": 8
+  },
+  "release": "hold"
+}

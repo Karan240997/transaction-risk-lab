@@ -644,3 +644,29 @@ Run `python movable_slot_expiry.py` and
 The [prespecified protocol](docs/MOVABLE-SLOT-EXPIRY-PROTOCOL.md) defines the
 end-of-observation rule. The [scorecard](artifacts/movable-slot-expiry.json)
 includes paired gains and losses by label and cohort.
+
+### Did merchant preference keep newly reachable graph fraud out of review?
+
+On the previously measured four cohorts, each of the 11 newly reachable
+frauds competed at just one later slot. Both routing rules served the case
+ranked first. Merchant preference additionally served cases ranked third and
+fifth. Ordinary priority served no additional case. The remaining eight
+ranked second through tenth and lost under both rules.
+
+| Service clock | Merchant preference, fraud / legitimate reviewed | Ordinary priority, fraud / legitimate reviewed |
+| --- | ---: | ---: |
+| Original | 54 / 104 | 52 / 106 |
+| Later | 53 / 104 | 49 / 108 |
+
+The table covers the full graph queue, with 560 staffed slots per cell. Moving
+the slot reduced total fraud reviews by one with preference and by three with
+ordinary priority. All 11 targets gained eligibility on the later clock under
+both routing rules. This retrospective replay explains the prior study;
+the raw scoring thresholds and release hold still apply.
+
+Run `python clock_contention.py` and
+`cmp build/clock-contention.json artifacts/clock-contention.json`.
+The [case traces](artifacts/clock-contention.json) pair the original and later
+slots with ranked candidates and competing winner IDs. The
+[audit protocol](docs/CLOCK-PREFERENCE-CONTENTION-PROTOCOL.md) fixes cohort
+selection and the four comparisons.

@@ -35,8 +35,9 @@ def labels_count(ids, labels):
     return dict(fraud=fraud, legitimate=len(ids) - fraud)
 
 
-def account(alerts, slots, labels):
-    trace = []
+def account(alerts, slots, labels, *, trace=None):
+    if trace is None:
+        trace = []
     served, _ = allocate_slots(alerts, slots, trace=trace)
     eligible = {key for slot in trace for key in slot["eligible"]}
     close = slots[-1][0]
