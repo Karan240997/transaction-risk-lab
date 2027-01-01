@@ -1,0 +1,384 @@
+{
+  "protocol": "77ff31a45db10d7f067929054eadaae7b3a6897b",
+  "development_sha256": "303c00e1a888bd50be393eb945a9c57f4727ff0b68d93d24effa77fdc92cd11a",
+  "thresholds": {
+    "graph": 0.5834505558013917,
+    "velocity": 7.3548340797424325
+  },
+  "maturity_day": 735,
+  "max_rank": 3,
+  "window_seconds": 3600,
+  "cohorts": [
+    {
+      "seed": 1911,
+      "fixture_sha256": "fd3647bcc0750b16870d5aec8614ddef66c59b84fe04304b1889381b77e89572",
+      "attempts": 17500,
+      "fraud": 187,
+      "graph": {
+        "raw": {
+          "fraud": 47,
+          "legitimate": 97
+        },
+        "raw_fpr": 0.005602726275053428,
+        "alerts_per_10000": 82.28571428571429,
+        "breached": true,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 14,
+          "legitimate": 24
+        },
+        "promoted": {
+          "fraud": 13,
+          "legitimate": 25
+        },
+        "unused_ordinary": 102,
+        "unused_promoted": 102,
+        "gained": {
+          "fraud": 0,
+          "legitimate": 1
+        },
+        "lost": {
+          "fraud": 1,
+          "legitimate": 0
+        },
+        "overrides": [
+          {
+            "time": 60458400,
+            "chosen": "s1911:auth_099803",
+            "top": "s1911:auth_099810",
+            "rank": 2,
+            "seconds_left": 1958
+          }
+        ]
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 26,
+          "legitimate": 170
+        },
+        "raw_fpr": 0.009819210997516318,
+        "alerts_per_10000": 112.0,
+        "breached": true,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 7,
+          "legitimate": 38
+        },
+        "promoted": {
+          "fraud": 7,
+          "legitimate": 38
+        },
+        "unused_ordinary": 95,
+        "unused_promoted": 95,
+        "gained": {
+          "fraud": 0,
+          "legitimate": 0
+        },
+        "lost": {
+          "fraud": 0,
+          "legitimate": 0
+        },
+        "overrides": []
+      }
+    },
+    {
+      "seed": 1912,
+      "fixture_sha256": "3decd1d964dd7670c9280b59eefd5fbab908ad2b2e9b5d18d352a96efcf20f3d",
+      "attempts": 17500,
+      "fraud": 204,
+      "graph": {
+        "raw": {
+          "fraud": 40,
+          "legitimate": 120
+        },
+        "raw_fpr": 0.006938020351526364,
+        "alerts_per_10000": 91.42857142857143,
+        "breached": true,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 9,
+          "legitimate": 28
+        },
+        "promoted": {
+          "fraud": 9,
+          "legitimate": 28
+        },
+        "unused_ordinary": 103,
+        "unused_promoted": 103,
+        "gained": {
+          "fraud": 0,
+          "legitimate": 2
+        },
+        "lost": {
+          "fraud": 0,
+          "legitimate": 2
+        },
+        "overrides": [
+          {
+            "time": 58233600,
+            "chosen": "s1912:auth_086936",
+            "top": "s1912:auth_086937",
+            "rank": 3,
+            "seconds_left": 3340
+          },
+          {
+            "time": 59108400,
+            "chosen": "s1912:auth_091997",
+            "top": "s1912:auth_092224",
+            "rank": 3,
+            "seconds_left": 3081
+          }
+        ]
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 24,
+          "legitimate": 174
+        },
+        "raw_fpr": 0.01006012950971323,
+        "alerts_per_10000": 113.14285714285714,
+        "breached": true,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 8,
+          "legitimate": 37
+        },
+        "promoted": {
+          "fraud": 8,
+          "legitimate": 37
+        },
+        "unused_ordinary": 95,
+        "unused_promoted": 95,
+        "gained": {
+          "fraud": 0,
+          "legitimate": 0
+        },
+        "lost": {
+          "fraud": 0,
+          "legitimate": 0
+        },
+        "overrides": []
+      }
+    },
+    {
+      "seed": 1913,
+      "fixture_sha256": "524370b7fdcac75d9bfd72289f675d152ac0846bfff26ee5fb2ae6996356e58c",
+      "attempts": 17500,
+      "fraud": 209,
+      "graph": {
+        "raw": {
+          "fraud": 40,
+          "legitimate": 112
+        },
+        "raw_fpr": 0.006477358163206292,
+        "alerts_per_10000": 86.85714285714286,
+        "breached": true,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 12,
+          "legitimate": 33
+        },
+        "promoted": {
+          "fraud": 12,
+          "legitimate": 33
+        },
+        "unused_ordinary": 95,
+        "unused_promoted": 95,
+        "gained": {
+          "fraud": 0,
+          "legitimate": 1
+        },
+        "lost": {
+          "fraud": 0,
+          "legitimate": 1
+        },
+        "overrides": [
+          {
+            "time": 58417200,
+            "chosen": "s1913:auth_087990",
+            "top": "s1913:auth_087993",
+            "rank": 2,
+            "seconds_left": 1872
+          }
+        ]
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 26,
+          "legitimate": 171
+        },
+        "raw_fpr": 0.009889537909895321,
+        "alerts_per_10000": 112.57142857142857,
+        "breached": true,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 9,
+          "legitimate": 39
+        },
+        "promoted": {
+          "fraud": 10,
+          "legitimate": 38
+        },
+        "unused_ordinary": 92,
+        "unused_promoted": 92,
+        "gained": {
+          "fraud": 1,
+          "legitimate": 0
+        },
+        "lost": {
+          "fraud": 0,
+          "legitimate": 1
+        },
+        "overrides": [
+          {
+            "time": 60058800,
+            "chosen": "s1913:auth_097484",
+            "top": "s1913:auth_097953",
+            "rank": 2,
+            "seconds_left": 835
+          }
+        ]
+      }
+    },
+    {
+      "seed": 1914,
+      "fixture_sha256": "1beb0b9386a454bc462f461dd2f4f5e3439ad899d676572a426f835694b65449",
+      "attempts": 17500,
+      "fraud": 208,
+      "graph": {
+        "raw": {
+          "fraud": 32,
+          "legitimate": 81
+        },
+        "raw_fpr": 0.004684247050659264,
+        "alerts_per_10000": 64.57142857142857,
+        "breached": false,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 11,
+          "legitimate": 24
+        },
+        "promoted": {
+          "fraud": 11,
+          "legitimate": 24
+        },
+        "unused_ordinary": 105,
+        "unused_promoted": 105,
+        "gained": {
+          "fraud": 1,
+          "legitimate": 0
+        },
+        "lost": {
+          "fraud": 1,
+          "legitimate": 0
+        },
+        "overrides": [
+          {
+            "time": 58233600,
+            "chosen": "s1914:auth_086933",
+            "top": "s1914:auth_086935",
+            "rank": 2,
+            "seconds_left": 2822
+          }
+        ]
+      },
+      "velocity": {
+        "raw": {
+          "fraud": 20,
+          "legitimate": 170
+        },
+        "raw_fpr": 0.009831135785334259,
+        "alerts_per_10000": 108.57142857142857,
+        "breached": true,
+        "staffed": 140,
+        "ordinary": {
+          "fraud": 8,
+          "legitimate": 37
+        },
+        "promoted": {
+          "fraud": 8,
+          "legitimate": 37
+        },
+        "unused_ordinary": 95,
+        "unused_promoted": 95,
+        "gained": {
+          "fraud": 0,
+          "legitimate": 0
+        },
+        "lost": {
+          "fraud": 0,
+          "legitimate": 0
+        },
+        "overrides": []
+      }
+    }
+  ],
+  "pooled": {
+    "graph": {
+      "raw": {
+        "fraud": 159,
+        "legitimate": 410
+      },
+      "ordinary": {
+        "fraud": 46,
+        "legitimate": 109
+      },
+      "promoted": {
+        "fraud": 45,
+        "legitimate": 110
+      },
+      "gained": {
+        "fraud": 1,
+        "legitimate": 4
+      },
+      "lost": {
+        "fraud": 2,
+        "legitimate": 3
+      },
+      "staffed": 560,
+      "unused_ordinary": 405,
+      "unused_promoted": 405,
+      "overrides": 5,
+      "fraud_review_change": -1,
+      "breached": [
+        1911,
+        1912,
+        1913
+      ]
+    },
+    "velocity": {
+      "raw": {
+        "fraud": 96,
+        "legitimate": 685
+      },
+      "ordinary": {
+        "fraud": 32,
+        "legitimate": 151
+      },
+      "promoted": {
+        "fraud": 33,
+        "legitimate": 150
+      },
+      "gained": {
+        "fraud": 1,
+        "legitimate": 0
+      },
+      "lost": {
+        "fraud": 0,
+        "legitimate": 1
+      },
+      "staffed": 560,
+      "unused_ordinary": 377,
+      "unused_promoted": 377,
+      "overrides": 1,
+      "fraud_review_change": 1,
+      "breached": [
+        1911,
+        1912,
+        1913,
+        1914
+      ]
+    }
+  },
+  "release": "hold"
+}

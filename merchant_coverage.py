@@ -32,7 +32,7 @@ def allocate(alerts, slots, dominant, prefer_outside):
     return allocate_slots(alerts, preferences)
 
 
-def allocate_slots(alerts, preferences, *, trace=None):
+def allocate_slots(alerts, preferences, *, trace=None, priority=None):
     """A slot may prefer an eligible merchant other than its supplied ID."""
     served = set()
     overrides = 0
@@ -41,7 +41,11 @@ def allocate_slots(alerts, preferences, *, trace=None):
     for time, dominant in preferences:
         eligible = [r for r, _ in ranked if r.id not in served and 0 < time-r.ts <= TTL
                     and r.available < time]
+        if priority is not None and dominant is not None:
+            raise ValueError("A slot cannot combine custom priority with a merchant preference")
         winner = eligible[0] if eligible else None
+        if winner is not None and priority is not None:
+            winner = priority(eligible, time)
         if winner is not None and dominant is not None and winner.merchant == dominant:
             winner = next((r for r in eligible if r.merchant != dominant), winner)
             overrides += int(winner.merchant != dominant)
