@@ -670,3 +670,28 @@ The [case traces](artifacts/clock-contention.json) pair the original and later
 slots with ranked candidates and competing winner IDs. The
 [audit protocol](docs/CLOCK-PREFERENCE-CONTENTION-PROTOCOL.md) fixes cohort
 selection and the four comparisons.
+
+### Does promoting near-expiry alerts improve fraud review yield?
+
+Across four fresh synthetic cohorts, the queue promoted the earliest-expiring
+alert among the top three eligible candidates when it had no more than one
+hour left. The graph queue changed five selections, gaining one fraud review
+and displacing two. The velocity queue changed one selection, gaining one
+fraud review and displacing one legitimate review.
+
+| Scorer | Ordinary reviews, fraud / legitimate | Promotion reviews, fraud / legitimate | Fraud gained / displaced | Unused slots per arm |
+| --- | ---: | ---: | ---: | ---: |
+| Graph | 46 / 109 | 45 / 110 | 1 / 2 | 405 |
+| Velocity | 32 / 151 | 33 / 150 | 1 / 0 | 377 |
+
+The trial covered 70,000 authorizations and 808 mature frauds, with 560
+staffed slots per arm. The clock, raw thresholds and four-hour expiry were
+fixed. Graph generated 410 false alarms among 569 raw alerts and exceeded
+a raw operating limit on three cohorts. Velocity exceeded a limit on all four.
+The small, opposite changes in review yield leave the release hold in place.
+
+Run `python bounded_expiry.py` and
+`cmp build/bounded-expiry.json artifacts/bounded-expiry.json`. The
+[trial protocol](docs/BOUNDED-EXPIRY-PROTOCOL.md) defines the promotion window
+and tie rules. The [scorecard](artifacts/bounded-expiry.json) lists each
+overridden winner, its replacement, original rank and seconds to expiry.
