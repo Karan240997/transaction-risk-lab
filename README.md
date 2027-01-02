@@ -695,3 +695,27 @@ Run `python bounded_expiry.py` and
 [trial protocol](docs/BOUNDED-EXPIRY-PROTOCOL.md) defines the promotion window
 and tie rules. The [scorecard](artifacts/bounded-expiry.json) lists each
 overridden winner, its replacement, original rank and seconds to expiry.
+
+### Which bound limited near-expiry promotion?
+
+The one-hour window limited more decisions than the top-three rank bound
+on the recorded queues. Removing the time bound changed the local winner
+in 56 of 103 contested graph slots and 92 of 137 contested velocity slots.
+Removing the rank bound alone changed one graph winner and no velocity winners.
+
+| Recorded queue | Staffed / nonempty / contested slots | Eligible candidate appearances | Within one hour, rank 4+ | Over one hour, ranks 1–3 |
+| --- | ---: | ---: | ---: | ---: |
+| Graph | 560 / 155 / 103 | 543 | 1 | 319 |
+| Velocity | 560 / 183 / 137 | 721 | 0 | 422 |
+
+An alert can appear at multiple slots. There were 536 distinct eligible
+graph alerts and 718 distinct eligible velocity alerts across the four original
+cohorts. Each comparison fixes the candidate list at that slot; measuring
+downstream fraud gained or displaced requires a separate policy replay.
+The release remains on hold.
+
+Run `python expiry_bound_support.py` and
+`cmp build/expiry-bound-support.json artifacts/expiry-bound-support.json`.
+The [scorecard](artifacts/expiry-bound-support.json) separates the first-ranked
+candidate from ranks two and three for each seed. The
+[protocol](docs/EXPIRY-BOUND-SUPPORT-PROTOCOL.md) defines all denominators.

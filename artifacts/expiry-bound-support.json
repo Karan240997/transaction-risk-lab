@@ -1,0 +1,261 @@
+{
+  "protocol": "20f4b65584c26541347fbe8118b9fada7ee301bd",
+  "source_sha256": "2ae0491c79b42a42494a42c2d0a8ff3cf9f8ba6abe85026a94e9cc9e6adf6814",
+  "cohorts": [
+    {
+      "seed": 1911,
+      "graph": {
+        "staffed": 140,
+        "nonempty": 38,
+        "contested": 26,
+        "appearances": 136,
+        "unique_eligible": 135,
+        "actual_overrides": 1,
+        "changed_without_rank_bound": 1,
+        "changed_without_window": 13,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 2,
+            "over_hour": 36
+          },
+          "second_third": {
+            "within_hour": 1,
+            "over_hour": 42
+          },
+          "fourth_or_lower": {
+            "within_hour": 1,
+            "over_hour": 54
+          }
+        }
+      },
+      "velocity": {
+        "staffed": 140,
+        "nonempty": 45,
+        "contested": 34,
+        "appearances": 180,
+        "unique_eligible": 180,
+        "actual_overrides": 0,
+        "changed_without_rank_bound": 0,
+        "changed_without_window": 19,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 1,
+            "over_hour": 44
+          },
+          "second_third": {
+            "within_hour": 0,
+            "over_hour": 63
+          },
+          "fourth_or_lower": {
+            "within_hour": 0,
+            "over_hour": 72
+          }
+        }
+      }
+    },
+    {
+      "seed": 1912,
+      "graph": {
+        "staffed": 140,
+        "nonempty": 37,
+        "contested": 30,
+        "appearances": 152,
+        "unique_eligible": 151,
+        "actual_overrides": 2,
+        "changed_without_rank_bound": 0,
+        "changed_without_window": 15,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 2,
+            "over_hour": 35
+          },
+          "second_third": {
+            "within_hour": 2,
+            "over_hour": 52
+          },
+          "fourth_or_lower": {
+            "within_hour": 0,
+            "over_hour": 61
+          }
+        }
+      },
+      "velocity": {
+        "staffed": 140,
+        "nonempty": 45,
+        "contested": 32,
+        "appearances": 180,
+        "unique_eligible": 180,
+        "actual_overrides": 0,
+        "changed_without_rank_bound": 0,
+        "changed_without_window": 25,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 1,
+            "over_hour": 44
+          },
+          "second_third": {
+            "within_hour": 0,
+            "over_hour": 60
+          },
+          "fourth_or_lower": {
+            "within_hour": 0,
+            "over_hour": 75
+          }
+        }
+      }
+    },
+    {
+      "seed": 1913,
+      "graph": {
+        "staffed": 140,
+        "nonempty": 45,
+        "contested": 28,
+        "appearances": 148,
+        "unique_eligible": 143,
+        "actual_overrides": 1,
+        "changed_without_rank_bound": 0,
+        "changed_without_window": 20,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 7,
+            "over_hour": 38
+          },
+          "second_third": {
+            "within_hour": 2,
+            "over_hour": 51
+          },
+          "fourth_or_lower": {
+            "within_hour": 0,
+            "over_hour": 50
+          }
+        }
+      },
+      "velocity": {
+        "staffed": 140,
+        "nonempty": 48,
+        "contested": 35,
+        "appearances": 181,
+        "unique_eligible": 178,
+        "actual_overrides": 1,
+        "changed_without_rank_bound": 0,
+        "changed_without_window": 22,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 5,
+            "over_hour": 43
+          },
+          "second_third": {
+            "within_hour": 2,
+            "over_hour": 61
+          },
+          "fourth_or_lower": {
+            "within_hour": 0,
+            "over_hour": 70
+          }
+        }
+      }
+    },
+    {
+      "seed": 1914,
+      "graph": {
+        "staffed": 140,
+        "nonempty": 35,
+        "contested": 19,
+        "appearances": 107,
+        "unique_eligible": 107,
+        "actual_overrides": 1,
+        "changed_without_rank_bound": 0,
+        "changed_without_window": 8,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 3,
+            "over_hour": 32
+          },
+          "second_third": {
+            "within_hour": 1,
+            "over_hour": 33
+          },
+          "fourth_or_lower": {
+            "within_hour": 0,
+            "over_hour": 38
+          }
+        }
+      },
+      "velocity": {
+        "staffed": 140,
+        "nonempty": 45,
+        "contested": 36,
+        "appearances": 180,
+        "unique_eligible": 180,
+        "actual_overrides": 0,
+        "changed_without_rank_bound": 0,
+        "changed_without_window": 26,
+        "candidate_appearances": {
+          "first": {
+            "within_hour": 3,
+            "over_hour": 42
+          },
+          "second_third": {
+            "within_hour": 0,
+            "over_hour": 65
+          },
+          "fourth_or_lower": {
+            "within_hour": 0,
+            "over_hour": 70
+          }
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "graph": {
+      "staffed": 560,
+      "nonempty": 155,
+      "contested": 103,
+      "appearances": 543,
+      "unique_eligible": 536,
+      "actual_overrides": 5,
+      "changed_without_rank_bound": 1,
+      "changed_without_window": 56,
+      "candidate_appearances": {
+        "first": {
+          "within_hour": 14,
+          "over_hour": 141
+        },
+        "second_third": {
+          "within_hour": 6,
+          "over_hour": 178
+        },
+        "fourth_or_lower": {
+          "within_hour": 1,
+          "over_hour": 203
+        }
+      }
+    },
+    "velocity": {
+      "staffed": 560,
+      "nonempty": 183,
+      "contested": 137,
+      "appearances": 721,
+      "unique_eligible": 718,
+      "actual_overrides": 1,
+      "changed_without_rank_bound": 0,
+      "changed_without_window": 92,
+      "candidate_appearances": {
+        "first": {
+          "within_hour": 10,
+          "over_hour": 173
+        },
+        "second_third": {
+          "within_hour": 2,
+          "over_hour": 249
+        },
+        "fourth_or_lower": {
+          "within_hour": 0,
+          "over_hour": 287
+        }
+      }
+    }
+  },
+  "release": "hold"
+}
