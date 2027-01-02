@@ -1,0 +1,5 @@
+# Diagnostic of the two expiry-promotion bounds
+
+Reconstruct the bounded-promotion queue for seeds 1911–1914 and both scorers. Verify each replay against the published cohort record before reporting new diagnostics. Keep the later clock, 140 staffed slots per cohort per scorer, frozen cutoffs, four-hour TTL, top-three ranking and one-hour window.
+
+Report every eligible candidate-slot appearance by rank (first, second/third, fourth or lower) and time left (at most one hour or more). Count staffed, nonempty and contested slots; include unique eligible alerts. Use candidate appearances as the denominator for the rank/window table. For each recorded slot, separately remove the rank limit or the one-hour limit, retaining the other bound and the realized queue. Count how often the chosen winner differs from the actual bounded winner, both overall and among contested slots. Preserve score-rank tie breaking. Comparisons share the realized queue and do not simulate subsequent service or forecast fraud gains. Report each seed, pooled counts and release decision; do not select new thresholds using mature outcomes.
