@@ -19,11 +19,12 @@ def promote(eligible, now):
     return min(near, key=lambda row: row.ts, default=eligible[0])
 
 
-def compare(rows, scores, cut, labels, slots):
+def compare(rows, scores, cut, labels, slots, *, trace=None):
     alerts = [(row, score) for row, score in zip(rows, scores, strict=True) if score >= cut]
     by_id = {row.id: row for row, _ in alerts}
     control, _ = allocate_slots(alerts, slots)
-    trace = []
+    if trace is None:
+        trace = []
     challenger, _ = allocate_slots(alerts, slots, trace=trace, priority=promote)
     overrides = []
     for slot in trace:
